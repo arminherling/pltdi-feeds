@@ -1,3 +1,19 @@
 [
-  { "name": "Caracal Blog", "url": "https://caracal-lang.org/blog/feed.xml" }
+  { "name": "Caracal Blog", "url": "https://caracal-lang.org/blog/feed.xml" },
+  { "name": "SIGPLAN blog", "url": "https://blog.sigplan.org/feed/" },
+  { "name": "LLVM blog", "url": "https://blog.llvm.org/index.xml" },
+  { "name": "Rust blog", "url": "https://blog.rust-lang.org/feed.xml" },
+  { "name": "Go blog", "url": "https://go.dev/blog/feed.atom" },
+  { "name": "Swift.org", "url": "https://www.swift.org/atom.xml" },
+  { "name": "OCaml.org", "url": "https://ocaml.org/feed.xml" },
+  { "name": "Zig news", "url": "https://ziglang.org/news/index.xml" },
+  { "name": "Odin newsletter", "url": "https://odin-lang.org/categories/newsletter/index.xml" },
+  { "name": "Gleam", "url": "https://gleam.run/feed.xml" },
+  { "name": "Max Bernstein", "url": "https://bernsteinbear.com/feed.xml" },
+  { "name": "Bob Nystrom", "url": "https://journal.stuffwithstuff.com/rss.xml" },
+  { "name": "isocpp.org", "url": "https://isocpp.org/blog/rss" },
+  { "name": "Ruby news", "url": "https://www.ruby-lang.org/en/feeds/news.rss" },
+  { "name": "Python blog", "url": "https://blog.python.org/rss.xml" },
+  { "name": "Crystal blog", "url": "https://crystal-lang.org/feed.xml" },
+  { "name": "D blog", "url": "https://blog.dlang.org/feed.xml" }
 ]

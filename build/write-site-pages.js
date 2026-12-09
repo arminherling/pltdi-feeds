@@ -1,21 +1,11 @@
 import { cp, mkdir, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 import { escapeHtml, renderEntry } from "../web/js/entry-markup.js";
+import { utcDatetimeText, utcMinuteText } from "../web/js/format.js";
 
 const siteName = "PLTDI Feeds";
 const sitePath = "/pltdi-feeds/";
 const feedListUrl = "https://github.com/arminherling/pltdi-feeds/blob/main/feeds.json";
-
-// 2026-12-09T14:01:12Z, without milliseconds
-function datetimeAttributeText(date) {
-    return date.toISOString().slice(0, 19) + "Z";
-}
-
-// 2026-12-09 14:01 UTC
-function formatBuildTime(date) {
-    const isoText = date.toISOString();
-    return `${isoText.slice(0, 10)} ${isoText.slice(11, 16)} UTC`;
-}
 
 function feedCountText(feedCount) {
     if (feedCount === 1) {
@@ -49,7 +39,7 @@ ${renderNavigationLink("feeds.json", feedListUrl, false)}
 function renderFooter({ builtAt, feedCount }) {
     return `<footer class="site-footer">
 <div class="site-footer-inner">
-<p>Built <time datetime="${datetimeAttributeText(builtAt)}">${formatBuildTime(builtAt)}</time> from ${feedCountText(feedCount)}.</p>
+<p>Built <time datetime="${utcDatetimeText(builtAt)}">${utcMinuteText(builtAt)}</time> from ${feedCountText(feedCount)}.</p>
 </div>
 </footer>`;
 }
@@ -79,7 +69,7 @@ ${renderFooter({ builtAt, feedCount })}
 function renderIndexPage({ entries, builtAt, feedCount }) {
     let mainMarkup = `<p class="empty-list">No entries yet.</p>`;
     if (entries.length > 0) {
-        const entryMarkup = entries.map((entry, index) => renderEntry(entry, index + 1));
+        const entryMarkup = entries.map((entry, index) => renderEntry(entry, index + 1, builtAt));
         mainMarkup = `<ol class="entry-list">\n${entryMarkup.join("\n")}\n</ol>`;
     }
     return renderPage({ title: siteName, linkPrefix: "", currentPage: "latest", mainMarkup, builtAt, feedCount });

@@ -8,7 +8,7 @@ import { copyWebFiles, writeSitePages } from "../build/write-site-pages.js";
 
 const builtAtText = "2026-12-09T14:01:12Z";
 const builtAt = new Date(builtAtText);
-const oneEntry = [{ title: "Devlog #5 Three-ish years of Caracal", link: "https://caracal-lang.org/blog/devlog-5/" }];
+const oneEntry = [{ title: "Devlog #5 Three-ish years of Caracal", link: "https://caracal-lang.org/blog/devlog-5/", published: "2026-08-02T00:00:00Z" }];
 
 async function writeAndReadSitePages({ entries = [], feedCount = 1 } = {}) {
     const outputDirectory = await mkdtemp(join(tmpdir(), "pltdi-feeds-"));
@@ -62,7 +62,7 @@ test("the front page without entries says no entries yet", async () => {
 
 test("angle brackets in a title are HTML encoded", async () => {
     const page = await writeAndReadIndexPage([
-        { title: "Generic <T> & Box<U>", link: "https://example.com/generics" },
+        { title: "Generic <T> & Box<U>", link: "https://example.com/generics", published: "2026-12-01T00:00:00Z" },
     ]);
 
     assert.match(page, />Generic &lt;T&gt; &amp; Box&lt;U&gt;</);
@@ -71,7 +71,7 @@ test("angle brackets in a title are HTML encoded", async () => {
 
 test("a quote in a link is HTML encoded", async () => {
     const page = await writeAndReadIndexPage([
-        { title: "A quote in the link", link: "https://example.com/\"onmouseover=\"alert(1)" },
+        { title: "A quote in the link", link: "https://example.com/\"onmouseover=\"alert(1)", published: "2026-12-01T00:00:00Z" },
     ]);
 
     assert.match(page, /href="https:\/\/example\.com\/&quot;onmouseover=&quot;alert\(1\)"/);

@@ -1,7 +1,9 @@
 // downloads a feed and keeps its first N items or entries
-// node tools/save-feed-fixture.js --url <feed url> --items <count> --path <file>
+// node tools/save-feed-fixture.js --url <feed url> --items <count> --path <file> [--gzip]
+// --gzip writes the kept bytes gzip compressed
 
 import { writeFile } from "node:fs/promises";
+import { gzipSync } from "node:zlib";
 import { parseArgs } from "node:util";
 import { Parser } from "htmlparser2";
 
@@ -10,11 +12,12 @@ const { values: options } = parseArgs({
         url: { type: "string" },
         items: { type: "string" },
         path: { type: "string" },
+        gzip: { type: "boolean" },
     },
 });
 
 if (options.url === undefined || options.items === undefined || options.path === undefined) {
-    console.error("usage: node tools/save-feed-fixture.js --url <feed url> --items <count> --path <file>");
+    console.error("usage: node tools/save-feed-fixture.js --url <feed url> --items <count> --path <file> [--gzip]");
     process.exit(2);
 }
 
@@ -65,6 +68,10 @@ if (itemRanges.length > keptItemCount) {
     const cutStart = itemRanges[keptItemCount - 1].end;
     const cutEnd = itemRanges[itemRanges.length - 1].end;
     fixture = Buffer.concat([body.subarray(0, cutStart), body.subarray(cutEnd)]);
+}
+
+if (options.gzip) {
+    fixture = gzipSync(fixture);
 }
 
 await writeFile(options.path, fixture);

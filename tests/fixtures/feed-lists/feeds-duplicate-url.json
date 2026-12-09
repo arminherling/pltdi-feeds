@@ -1,0 +1,5 @@
+[
+  { "name": "Swift.org", "url": "https://www.swift.org/atom.xml" },
+  { "name": "Rust blog", "url": "https://blog.rust-lang.org/feed.xml" },
+  { "name": "Swift blog", "url": "https://swift.org/atom.xml" }
+]

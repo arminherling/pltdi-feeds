@@ -5,6 +5,7 @@
     --bg-header: #1b1e24;
     --text: #e6e8ec;
     --text-muted: #99a1ae;
+    --text-faint: #79818f;
     --link: #7fb2ec;
     --link-hover: #a6cbf5;
     --border: #2a2e36;
@@ -144,12 +145,36 @@ a:hover {
     font-variant-numeric: tabular-nums;
 }
 
+.entry-line {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+}
+
+.entry-heading {
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
 .entry-list a {
     font-weight: 500;
 }
 
 .entry-list a:visited {
     color: var(--text-muted);
+}
+
+.entry-domain {
+    margin-left: 6px;
+    font-size: 12px;
+    color: var(--text-faint);
+}
+
+.entry-age {
+    flex: none;
+    font-size: 12px;
+    color: var(--text-muted);
+    white-space: nowrap;
 }
 
 .empty-list {
@@ -191,5 +216,13 @@ a:hover {
 
     .site-navigation a {
         min-height: 44px;
+    }
+
+    .entry-line {
+        flex-wrap: wrap;
+    }
+
+    .entry-age {
+        margin-left: auto;
     }
 }

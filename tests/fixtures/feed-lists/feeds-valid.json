@@ -1,0 +1,5 @@
+[
+  { "name": "Caracal Blog", "url": "https://caracal-lang.org/blog/feed.xml" },
+  { "name": "Rust blog", "url": "https://blog.rust-lang.org/feed.xml" },
+  { "name": "arXiv cs.PL", "url": "https://rss.arxiv.org/rss/cs.PL" }
+]

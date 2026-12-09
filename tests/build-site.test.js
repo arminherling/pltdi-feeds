@@ -8,6 +8,7 @@ import { startLocalHttpServer } from "./support/local-http-server.js";
 
 const builtAt = new Date("2026-12-09T14:01:12Z");
 const caracalFixture = new URL("fixtures/feeds/caracal-blog.rss", import.meta.url);
+const rustFixture = new URL("fixtures/feeds/rust-blog.atom", import.meta.url);
 
 async function buildWithFeedList(feeds) {
     const workDirectory = await mkdtemp(join(tmpdir(), "pltdi-feeds-"));
@@ -22,18 +23,25 @@ async function buildWithFeedList(feeds) {
     }
 }
 
-test("the front page lists the titles of the first feed in feeds json", async () => {
-    const feedBody = await readFile(caracalFixture);
+test("the front page lists the titles of all feeds in feeds json newest first", async () => {
+    const feedBodies = {
+        "/caracal.rss": await readFile(caracalFixture),
+        "/rust.atom": await readFile(rustFixture),
+    };
     const server = await startLocalHttpServer((request, response) => {
-        response.writeHead(200, { "Content-Type": "application/rss+xml" });
-        response.end(feedBody);
+        response.writeHead(200, { "Content-Type": "application/xml" });
+        response.end(feedBodies[request.url]);
     });
     try {
-        const page = await buildWithFeedList([{ name: "Caracal Blog", url: `${server.url}/feed.rss` }]);
+        const page = await buildWithFeedList([
+            { name: "Caracal Blog", url: `${server.url}/caracal.rss` },
+            { name: "Rust blog", url: `${server.url}/rust.atom` },
+        ]);
 
-        const titles = [...page.matchAll(/<li\b[^>]*>\s*<a\s[^>]*>([^<]*)<\/a>/g)].map((match) => match[1]);
-        assert.equal(titles.length, 5);
-        assert.equal(titles[0], "Devlog #5 Three-ish years of Caracal");
+        const titles = [...page.matchAll(/<li\b[^>]*>.*?<a\s[^>]*>([^<]*)<\/a>/g)].map((match) => match[1]);
+        assert.equal(titles.length, 9);
+        assert.equal(titles[0], "Announcing Rust 1.100.1");
+        assert.equal(titles[4], "Devlog #5 Three-ish years of Caracal");
     } finally {
         await server.close();
     }
