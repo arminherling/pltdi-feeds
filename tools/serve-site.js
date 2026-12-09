@@ -35,6 +35,21 @@ function sendNotFound(response) {
     response.end("404 Not Found\n");
 }
 
+async function sendSiteNotFoundPage(response) {
+    let body;
+    try {
+        body = await readFile(join(siteDirectory, "404.html"));
+    } catch (error) {
+        if (error.code === "ENOENT") {
+            sendNotFound(response);
+            return;
+        }
+        throw error;
+    }
+    response.writeHead(404, { "Content-Type": contentTypes[".html"] });
+    response.end(body);
+}
+
 function siteFilePath(requestPath) {
     let relativePath = decodeURIComponent(requestPath.slice(sitePrefix.length));
     if (relativePath === "" || relativePath.endsWith("/")) {
@@ -62,7 +77,7 @@ async function handleRequest(request, response) {
 
     const filePath = siteFilePath(requestPath);
     if (filePath === undefined) {
-        sendNotFound(response);
+        await sendSiteNotFoundPage(response);
         return;
     }
 
@@ -82,7 +97,7 @@ async function handleRequest(request, response) {
         response.end(body);
     } catch (error) {
         if (error.code === "ENOENT") {
-            sendNotFound(response);
+            await sendSiteNotFoundPage(response);
             return;
         }
         throw error;

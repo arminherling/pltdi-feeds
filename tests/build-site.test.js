@@ -22,7 +22,7 @@ async function buildWithFeedList(feeds) {
     }
 }
 
-test("build loads the feeds from feeds json", async () => {
+test("the front page lists the titles of the first feed in feeds json", async () => {
     const feedBody = await readFile(caracalFixture);
     const server = await startLocalHttpServer((request, response) => {
         response.writeHead(200, { "Content-Type": "application/rss+xml" });

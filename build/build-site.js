@@ -3,9 +3,10 @@ import { parseArgs } from "node:util";
 import { fetchFeed } from "./fetch-feeds.js";
 import { parseFeedText } from "./parse-feed.js";
 import { readFeedList } from "./read-feed-list.js";
-import { writeSitePages } from "./write-site-pages.js";
+import { copyWebFiles, writeSitePages } from "./write-site-pages.js";
 
 const repositoryFeedListPath = fileURLToPath(new URL("../feeds.json", import.meta.url));
+const repositoryWebDirectory = fileURLToPath(new URL("../web", import.meta.url));
 
 export async function buildSite({ feedListPath, builtAt, outputDirectory }) {
     const [feed, ...skippedFeeds] = await readFeedList(feedListPath);
@@ -14,7 +15,8 @@ export async function buildSite({ feedListPath, builtAt, outputDirectory }) {
         throw new Error(`the feed ${feed.url} failed: ${response.reason}`);
     }
     const entries = parseFeedText(response.body.toString("utf8"));
-    await writeSitePages({ entries, builtAt, outputDirectory });
+    await writeSitePages({ entries, builtAt, feedCount: 1, outputDirectory });
+    await copyWebFiles({ webDirectory: repositoryWebDirectory, outputDirectory });
     return { feed, entryCount: entries.length, skippedFeeds };
 }
 
