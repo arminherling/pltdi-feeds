@@ -1,5 +1,6 @@
 import { mkdir, writeFile } from "node:fs/promises";
 import { join } from "node:path";
+import { renderEntry } from "../web/js/entry-markup.js";
 
 const siteName = "PLTDI Feeds";
 
@@ -19,7 +20,8 @@ function renderIndexPage({ entries, builtAt }) {
     if (entries.length === 0) {
         listMarkup = "<p>No entries yet.</p>";
     } else {
-        throw new Error("rendering entries is not implemented, only an empty list is rendered");
+        const entryMarkup = entries.map((entry, index) => renderEntry(entry, index + 1));
+        listMarkup = `<ol>\n${entryMarkup.join("\n")}\n</ol>`;
     }
 
     return `<!DOCTYPE html>

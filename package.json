@@ -11,6 +11,10 @@
   "scripts": {
     "build": "node build/build-site.js --output site",
     "test": "node --test",
-    "serve": "node tools/serve-site.js --directory site --port 8000"
+    "serve": "node tools/serve-site.js --directory site --port 8000",
+    "fixture": "node tools/save-feed-fixture.js"
+  },
+  "dependencies": {
+    "htmlparser2": "^12.0.0"
   }
 }

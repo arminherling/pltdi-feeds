@@ -29,3 +29,21 @@ test("an index page without entries shows no entries yet and the build time", as
     assert.equal(buildTime[1], builtAtText);
     assert.equal(buildTime[2], "2026-12-09 14:01 UTC");
 });
+
+test("a title with angle brackets is HTML encoded in the page", async () => {
+    const page = await writeAndReadIndexPage([
+        { title: "Generic <T> & Box<U>", link: "https://example.com/generics" },
+    ]);
+
+    assert.match(page, />Generic &lt;T&gt; &amp; Box&lt;U&gt;</);
+    assert.doesNotMatch(page, /<T>/);
+});
+
+test("a link with a quote is HTML encoded in the page", async () => {
+    const page = await writeAndReadIndexPage([
+        { title: "A quote in the link", link: "https://example.com/\"onmouseover=\"alert(1)" },
+    ]);
+
+    assert.match(page, /href="https:\/\/example\.com\/&quot;onmouseover=&quot;alert\(1\)"/);
+    assert.doesNotMatch(page, /"onmouseover="/);
+});
