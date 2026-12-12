@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { fetchSiteIcon } from "../build/fetch-feeds.js";
+import { fetchFeed, fetchSiteIcon } from "../build/fetch-feeds.js";
 import { startLocalHttpServer } from "./support/local-http-server.js";
 
 const svgIcon = Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"><circle cx="8" cy="8" r="8"/></svg>`);
@@ -85,4 +85,23 @@ test("an icon larger than 64 KB gives no icon", async () => {
     });
 
     assert.equal(icon.status, "none");
+});
+
+test("the feed request and the icon requests send the user agent with the repo url", async () => {
+    const userAgentByPath = {};
+    const server = await startLocalHttpServer((request, response) => {
+        userAgentByPath[request.url] = request.headers["user-agent"];
+        response.writeHead(404, { "Content-Type": "text/html" });
+        response.end("<p>not found</p>");
+    });
+
+    try {
+        await fetchFeed({ name: "Local", url: `${server.url}/feed.xml` });
+        await fetchSiteIcon(`${server.url}/`);
+    } finally {
+        await server.close();
+    }
+
+    const userAgent = "pltdi-feeds (+https://github.com/arminherling/pltdi-feeds)";
+    assert.deepEqual(userAgentByPath, { "/feed.xml": userAgent, "/": userAgent, "/favicon.ico": userAgent });
 });

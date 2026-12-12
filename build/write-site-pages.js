@@ -1,7 +1,7 @@
 import { cp, mkdir, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 import { entriesPerPage, escapeHtml, pageFileName, renderEntry, renderMoreArea } from "../web/js/entry-markup.js";
-import { utcDatetimeText, utcMinuteText } from "../web/js/format.js";
+import { relativeTime, utcDatetimeText, utcMinuteText } from "../web/js/format.js";
 
 const siteName = "PLTDI Feeds";
 const sitePath = "/pltdi-feeds/";
@@ -23,7 +23,7 @@ function renderNavigationLink(label, href, isCurrentPage) {
 }
 
 // currentPage is "latest", "sources" or undefined
-function renderHeader({ linkPrefix, currentPage }) {
+function renderHeader({ linkPrefix, currentPage, builtAt }) {
     return `<header class="site-header">
 <div class="site-header-inner">
 <a class="site-name" href="${linkPrefix}index.html"><img src="${linkPrefix}favicon.svg" alt="" width="18" height="18">${siteName}</a>
@@ -32,6 +32,7 @@ ${renderNavigationLink("latest", `${linkPrefix}index.html`, currentPage === "lat
 ${renderNavigationLink("by source", `${linkPrefix}sources.html`, currentPage === "sources")}
 ${renderNavigationLink("feeds.json", feedListUrl, false)}
 </nav>
+<p class="site-updated">updated <time class="site-age" datetime="${utcDatetimeText(builtAt)}" title="${utcMinuteText(builtAt)}">${relativeTime(builtAt, builtAt)}</time></p>
 </div>
 </header>`;
 }
@@ -53,11 +54,12 @@ function renderPage({ title, linkPrefix, currentPage, mainMarkup, builtAt, feedC
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${escapeHtml(title)}</title>
 <link rel="stylesheet" href="${linkPrefix}css/style.css">
-<link rel="icon" href="${linkPrefix}favicon.svg" type="image/svg+xml">${scriptMarkup}
+<link rel="icon" href="${linkPrefix}favicon.svg" type="image/svg+xml">
+<script type="module" src="${linkPrefix}js/ages.js"></script>${scriptMarkup}
 </head>
 <body>
 <a class="skip-link" href="#content">Skip to the content</a>
-${renderHeader({ linkPrefix, currentPage })}
+${renderHeader({ linkPrefix, currentPage, builtAt })}
 <main id="content" class="site-main">
 ${mainMarkup}
 </main>

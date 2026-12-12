@@ -133,6 +133,17 @@ test("the footer shows the feed count and the build time in UTC", async () => {
     }
 });
 
+test("the header says updated just now at the build time", async () => {
+    const pages = await writeAndReadSitePages({ entries: oneEntry });
+    const [header] = findElements(pages["index.html"], "header");
+
+    assert.match(plainText(header), /updated just now$/);
+    const [buildAge] = DomUtils.getElementsByTagName("time", header);
+    assert.ok(buildAge !== undefined, "the header has no time element");
+    assert.equal(buildAge.attribs.datetime, builtAtText);
+    assert.equal(buildAge.attribs.title, "2026-12-09 14:01 UTC");
+});
+
 test("every link on the 404 page starts with the site path", async () => {
     const pages = await writeAndReadSitePages();
     const notFoundPage = pages["404.html"];

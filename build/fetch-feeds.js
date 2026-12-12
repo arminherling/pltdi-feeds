@@ -1,5 +1,7 @@
 import { DomUtils, parseDocument } from "htmlparser2";
 
+const requestHeaders = { "User-Agent": "pltdi-feeds (+https://github.com/arminherling/pltdi-feeds)" };
+
 function failureReason(error) {
     let innermostError = error;
     while (innermostError.cause instanceof Error) {
@@ -14,7 +16,7 @@ function failureReason(error) {
 export async function fetchFeed(feed) {
     let response;
     try {
-        response = await fetch(feed.url);
+        response = await fetch(feed.url, { headers: requestHeaders });
     } catch (error) {
         return { feed, status: "failed", reason: failureReason(error) };
     }
@@ -46,7 +48,7 @@ function isIconLink(element) {
 async function iconCandidateUrls(homeUrl) {
     const candidateUrls = [];
     try {
-        const response = await fetch(homeUrl, { signal: AbortSignal.timeout(iconTimeoutMilliseconds) });
+        const response = await fetch(homeUrl, { headers: requestHeaders, signal: AbortSignal.timeout(iconTimeoutMilliseconds) });
         if (response.ok) {
             const document = parseDocument(await response.text());
             for (const link of DomUtils.getElementsByTagName("link", document, true).filter(isIconLink)) {
@@ -71,7 +73,7 @@ function hasSvgScript(svgText) {
 
 async function downloadIcon(iconUrl) {
     try {
-        const response = await fetch(iconUrl, { signal: AbortSignal.timeout(iconTimeoutMilliseconds) });
+        const response = await fetch(iconUrl, { headers: requestHeaders, signal: AbortSignal.timeout(iconTimeoutMilliseconds) });
         const contentType = (response.headers.get("content-type") ?? "").split(";")[0].trim().toLowerCase();
         const extension = iconExtensionByContentType[contentType];
         if (!response.ok || extension === undefined) {

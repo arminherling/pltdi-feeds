@@ -1,3 +1,4 @@
+import { updateAgesIn } from "./ages.js";
 import { entriesPerPage, renderEntry, renderMoreArea } from "./entry-markup.js";
 
 export function moreAction({ loadResult, shownCount, pageBuiltAt }) {
@@ -41,6 +42,7 @@ async function showMoreEntries(event) {
 
     const firstNewIndex = list.children.length;
     list.insertAdjacentHTML("beforeend", action.entryMarkup);
+    updateAgesIn(list);
     moreLink.closest(".more-area").outerHTML = action.moreAreaMarkup;
     list.children[firstNewIndex].querySelector("a").focus({ preventScroll: true });
 }

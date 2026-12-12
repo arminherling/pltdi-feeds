@@ -60,3 +60,13 @@ test("an entry with an icon displays it between the rank and the title", () => {
 
     assert.match(markup, /^<li value="1"><div class="entry-line"><span class="entry-heading"><img class="entry-icon" src="icons\/www\.swift\.org\.ico" [^>]*alt=""[^>]*><a href=/);
 });
+
+test("the time element of an entry has a title with the full date in UTC", () => {
+    const markup = renderEntry(
+        { title: "Ruby 4.0.10 Released", link: "https://www.ruby-lang.org/en/news/2026/11/19/ruby-4-0-10-released/", published: "2026-11-19T09:30:00Z", preview: "", icon: "" },
+        1,
+        builtAt,
+    );
+
+    assert.match(markup, /<time class="entry-age" datetime="2026-11-19T09:30:00Z" title="2026-11-19 09:30 UTC">20 d ago<\/time>/);
+});

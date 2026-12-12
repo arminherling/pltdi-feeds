@@ -1,4 +1,4 @@
-import { hostname, relativeTime, utcDatetimeText } from "./format.js";
+import { hostname, relativeTime, utcDatetimeText, utcMinuteText } from "./format.js";
 
 export const entriesPerPage = 30;
 
@@ -17,7 +17,7 @@ export function escapeHtml(text) {
 export function renderEntry(entry, rank, now) {
     const titleMarkup = `<a href="${escapeHtml(entry.link)}">${escapeHtml(entry.title)}</a>`;
     const domainMarkup = `<span class="entry-domain">(${escapeHtml(hostname(entry.link))})</span>`;
-    const ageMarkup = `<time class="entry-age" datetime="${escapeHtml(entry.published)}">${relativeTime(entry.published, now)}</time>`;
+    const ageMarkup = `<time class="entry-age" datetime="${escapeHtml(entry.published)}" title="${utcMinuteText(new Date(entry.published))}">${relativeTime(entry.published, now)}</time>`;
     
     // entries without icons have leading space before the title
     let iconMarkup = `<span class="entry-icon"></span>`;
