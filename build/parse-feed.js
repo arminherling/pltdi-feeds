@@ -20,7 +20,28 @@ function atomLink(entryElement) {
     return alternateLink.attribs.href.trim();
 }
 
-function readAtomEntry(entryElement) {
+// content type="xhtml" holds one div element, not escaped text
+// the inner markup of the div comes from the feed text at the source positions of the parser
+function atomContentHtml(entryElement, feedText) {
+    const contentElement = DomUtils.getElementsByTagName("content", entryElement.children, false, 1)[0];
+    if (contentElement === undefined) {
+        return "";
+    }
+    if (contentElement.attribs.type !== "xhtml") {
+        return DomUtils.textContent(contentElement).trim();
+    }
+
+    const wrapperElement = contentElement.children.find((node) => node.type === "tag");
+    if (wrapperElement === undefined || wrapperElement.children.length === 0) {
+        return "";
+    }
+
+    const firstInnerNode = wrapperElement.children[0];
+    const lastInnerNode = wrapperElement.children[wrapperElement.children.length - 1];
+    return feedText.slice(firstInnerNode.startIndex, lastInnerNode.endIndex + 1).trim();
+}
+
+function readAtomEntry(entryElement, feedText) {
     let dateText = childText(entryElement, "published");
     if (dateText === "") {
         dateText = childText(entryElement, "updated");
@@ -29,6 +50,8 @@ function readAtomEntry(entryElement) {
         title: childText(entryElement, "title"),
         link: atomLink(entryElement),
         published: toDate(dateText),
+        descriptionHtml: childText(entryElement, "summary"),
+        contentHtml: atomContentHtml(entryElement, feedText),
     };
 }
 
@@ -41,11 +64,13 @@ function readRssItem(itemElement) {
         title: childText(itemElement, "title"),
         link: childText(itemElement, "link"),
         published: toDate(dateText),
+        descriptionHtml: childText(itemElement, "description"),
+        contentHtml: childText(itemElement, "content:encoded"),
     };
 }
 
 export function parseFeedText(text) {
-    const document = parseDocument(text, { xmlMode: true });
+    const document = parseDocument(text, { xmlMode: true, withStartIndices: true, withEndIndices: true });
     const rootElement = document.children.find((node) => node.type === "tag");
     if (rootElement === undefined) {
         throw new Error("not a valid feed");
@@ -53,7 +78,7 @@ export function parseFeedText(text) {
 
     let items = [];
     if (rootElement.name === "feed") {
-        items = DomUtils.getElementsByTagName("entry", rootElement, true).map(readAtomEntry);
+        items = DomUtils.getElementsByTagName("entry", rootElement, true).map((entryElement) => readAtomEntry(entryElement, text));
     } else if (rootElement.name === "rss" || rootElement.name === "rdf:RDF") {
         items = DomUtils.getElementsByTagName("item", rootElement, true).map(readRssItem);
     } else {

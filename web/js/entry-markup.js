@@ -16,5 +16,16 @@ export function renderEntry(entry, rank, now) {
     const titleMarkup = `<a href="${escapeHtml(entry.link)}">${escapeHtml(entry.title)}</a>`;
     const domainMarkup = `<span class="entry-domain">(${escapeHtml(hostname(entry.link))})</span>`;
     const ageMarkup = `<time class="entry-age" datetime="${escapeHtml(entry.published)}">${relativeTime(entry.published, now)}</time>`;
-    return `<li value="${rank}"><div class="entry-line"><span class="entry-heading">${titleMarkup} ${domainMarkup}</span> ${ageMarkup}</div></li>`;
+    
+    // entries without icons have leading space before the title
+    let iconMarkup = `<span class="entry-icon"></span>`;
+    if (entry.icon !== "") {
+        iconMarkup = `<img class="entry-icon" src="${escapeHtml(entry.icon)}" width="16" height="16" alt="" loading="lazy">`;
+    }
+
+    let previewMarkup = "";
+    if (entry.preview !== "") {
+        previewMarkup = `<p class="entry-preview">${escapeHtml(entry.preview)}</p>`;
+    }
+    return `<li value="${rank}"><div class="entry-line"><span class="entry-heading">${iconMarkup}${titleMarkup} ${domainMarkup}</span> ${ageMarkup}</div>${previewMarkup}</li>`;
 }

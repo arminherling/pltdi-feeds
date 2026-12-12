@@ -1,0 +1,358 @@
+<feed xmlns="http://www.w3.org/2005/Atom" xml:base="https://wingolog.org/"><title type="text">wingolog</title><subtitle type="text">A mostly dorky weblog by Andy Wingo</subtitle><updated>2026-11-26T22:06:13Z</updated><generator uri="http://wingolog.org/software/tekuti" version="what">tekuti</generator><link rel="alternate" type="text/html" href="https://wingolog.org/" /><id>https://wingolog.org/feed/atom</id><link rel="self" type="application/atom+xml" href="https://wingolog.org/feed/atom" /><entry><author><name>Andy Wingo</name><uri>https://wingolog.org/</uri></author><title type="text">the incredible lightness of not being</title><id>https://wingolog.org/2026/11/26/the-incredible-lightness-of-not-being</id><link rel="alternate" type="text/html" href="https://wingolog.org/archives/2026/11/26/the-incredible-lightness-of-not-being" /><published>2026-11-26T22:06:13Z</published><updated>2026-11-26T22:06:13Z</updated><content type="xhtml"><div xmlns="http://www.w3.org/1999/xhtml"><div><p>Good evening!  Long time no type.  I am feeling a lightness, a floating,
+and wanted to share it with you.</p><p>In a <a href="https://wingolog.org/archives/2026/03/06/free-trade-and-the-left-ter-mises-and-my-apostasy">previous
+missive</a>,
+I confessed that once, adrift, unmoored from God, I threw away my bible
+and reached instead for a slim pamphlet, the United Nations Declaration
+of Human Rights.  One needs a anchor betimes.  It was a funny instinct
+but not capital-W Wrong.  I joined the university chapter of Amnesty
+International; I wasn’t much on writing to political prisoners, but much
+more about opposing Wrong, that which was Not Right.  Any port in a
+storm, I suppose.  We would table in the university quad, hold posters
+at prominent intersections in town, and vigil all night outside the
+state prison on execution nights.  I admired the chapter president, and
+somehow, eventually, in a way I still don’t understand, I became
+president.</p><p>I didn’t do a great job.  I’m not great at motivating people; that
+requires a combination of organization and follow-through, and though
+I’m good at steady participation (I’ll show up), I will do anything
+rather than send an e-mail on time.  I think I became president by
+virtue of participating and then proceeded to do it poorly, leading the
+organization to a period of gentle decline.</p><p>The nice thing about trying things at university is that there is a
+natural term limit; graduation bounds the damage any one person can do.</p><p>—</p><p>I don’t know what pulls me to this kind of rights-based organization.
+Though human rights are a useful rhetorical device, I no longer have the
+grasping faith that they are axiomatic, beyond reason themselves.  But
+they seem to correlate with what I feel in my bones, that a christian
+who works for the “least of us” is more my comrade than the atheist that
+can’t be arsed.</p><p>—</p><p>Time passed.  I changed countries, once, twice; new ports, new storms.
+One stays plugged in to home, though, and you can’t really unplug from
+the US.  When Trump was elected in 2016 I knew it was going to get bad
+for immigrants, and I knew also that I couldn’t do anything about it.
+Anything there, anyway.  But it was Not Right.</p><p>I decided to reach out to a couple local associations that worked for
+immigrant rights; after all, I am an immigrant here in France, I have
+been through the system and I knew how to work it pretty well.  I ended
+up joining the local <a href="https://ldh-france.org/"><i>Ligue des droits de l’Homme</i></a> chapter, riding
+shotgun in the weekly office-hours sessions that sometimes lasted until
+eleven at night.</p><p>I admired the chapter president and somehow, eventually, in a way I
+don’t understand, I became president.  Dint of participation, I expect.
+Groups like this are funny: there is no graduation, just incapacity,
+death, and attrition.  Around 2018 or so, some lifers got in a spat, and
+almost tore the place apart.  The chapter I inherited in late 2020 was a
+husk of what it was.</p><p>I kept the lights on, and I’m still there at the weekly office hours,
+three weeks out of four.  But happily, like university, statutory term
+limits mitigate the effect that any one person can have, and I am
+delighted, elated that as of tonight, I am free again, free from being
+responsible for sending emails to tell people what they already know,
+that the monthly meeting is the last Thursday in the month, that we need
+to figure out who will staff which office hours, free to be nagged by
+someone else instead of being the one to do the nagging.</p><p>And so that’s the end of tonight’s short note: I’m free, wheee!!!</p></div></div></content></entry><entry><author><name>Andy Wingo</name><uri>https://wingolog.org/</uri></author><title type="text">soot, solar, sedimentation, sin, &amp; 'centers</title><id>https://wingolog.org/2026/05/16/soot-solar-sedimentation-sin-centers</id><link rel="alternate" type="text/html" href="https://wingolog.org/archives/2026/05/16/soot-solar-sedimentation-sin-centers" /><published>2026-05-16T19:29:02Z</published><updated>2026-05-16T19:29:02Z</updated><content type="xhtml"><div xmlns="http://www.w3.org/1999/xhtml"><div><p>Good evening, friends.  Tonight I have a few loosely-knit stories.</p><h3>soot</h3><p>A couple years ago, my house was heated by a <a href="https://en.wikipedia.org/wiki/Condensing_boiler">condensing gas
+boiler</a>.  It was awful
+from both an environmental and a geopolitical perspective:
+environmental, as I would emit somewhere around 2.5 tons of CO2
+equivalent per year to heat my home, which compares poorly to the target
+total CO2e emissions of 2 tons per year per person; and geopolitical,
+because although France gets 40% of its gas from Norway, with whom we
+have no beef, all the rest is a problem in some way.  (Algeria, 10%, is
+the least of my worries; the 20% for Russia and the US respectively are
+the most, followed by 10% for the Gulf states.)</p><p>Still, natural gas is better than fuel oil, which we had at my former
+rental house.  It is a lamentably visceral experience to call up the
+fuel provider and say, yes, <i>s’il vous plaît</i>, can you drive a
+diesel-powered tanker truck out to my house, unroll the hose, and pour
+out 1500 liters of toxic fuel oil into a tank under my garden.  Yes, I
+will just burn it all.  Sure, see you again next year.</p><p>Some friends of mine recently had their fuel boiler die, which is itself
+an experience: one of them came over to visit, completely covered in
+soot, saying that the chimneysweep (whom he also has to call every year)
+said that his boiler is on its way out, that the chimney is completely
+clogged, and now because of the cleaning his basement is also covered in
+soot; awful.  What to replace it with?  Apparently despite the
+prohibition on new fuel-oil boiler installs, it might be possible to
+just install a new one; or they could hook up to natural gas from the
+street; or they could install a heat pump.  Which to do?</p><p>To all these questions there is a moral answer, which we can phrase in
+terms in CO2 emissions and localized PM2.5 pollution, and it is always
+and everywhere to stop burning things.  But fortunately we don’t need to
+rely only on moralism: electrification is just better, in essentially
+all ways.  Owning and operating an electric car is a better experience
+than a petrol car.  Induction stoves are better than gas; I know, I did
+not believe this for the longest time, but I was wrong.  The experience
+of using a heat pump is pretty much equivalent to gas, so it’s a harder
+sell, but it is a relief to no longer have a pressurized methane tube
+connected to my house.</p><p>In the end, I think my neighbors are going to go for the heat pump,
+despite the 20k€ price tag, labor included.  (Oddly, I think the
+deciding factor was that my neighbor confessed to having had a long chat
+with an AI chatbot, after which she felt she had a good understanding of
+the proposed solution and its tradeoffs; make of that what you will!)</p><h3>solar</h3><p>In late November I got some brave lads to install nineteen solar panels
+on my roof.  Each of these magic rectangles can make up to 500W of power
+in optimal conditions, but my house faces south, with the roof inclined
+east and west, so it’s unlikely that I will ever hit the full 9.5 kW of
+potential power.</p><img alt="graph of consumed and produced electricity in december, showing a more or less constant 2 kW use, with a tiny hump of production in midday, peaking at, like, 150W" src="https://wingolog.org/pub/december-power.jpg" /><p>December was... very dark.  The panels produced a total of 145 kWh over
+the month, but I used 1250 kWh of electricity, essentially all to run
+the heat pump.  I live in a basin that is mostly covered by low clouds
+from November to February, and slanty photons couldn’t make much headway
+through the fog.  The house is well-insulated (20-25 cm of wood-fiber
+exterior insulation on sides, 40 under the roof, though it is an old
+house with a few less-insulated bits), so it’s not that I am leaking
+lots of heat, and I have a combination of low-temperature floor heating
+and low-temperature radiators, so it’s not that I’m running the heat
+pump inefficiently to generate a too-high output temperature; it’s just,
+you know, cold in winter.  A typical day would be between 1 and 5
+degrees C.  Cold; cold and dark.</p><p>Things got a little better in January: 285 kWh produced, though the
+heating needs are higher than in December, with 1450 kWh total consumed.
+In February we grew to 419 kWh produced, for 850 kWh consumed.  In March
+we equalized, with about 850 kWh produced and consumed, but although the
+bulk of my consumption in this month is for heating, the “need” to heat
+overnight meant that I consume from the grid overnight, but feed in to
+the grid during the day.  I have a small battery (7 kWh), but it’s not
+enough to store the “excess” electricity generated in a day; I should
+probably arrange to have the system heat only during the day in these
+months, to avoid taking from the grid.</p><img alt="graph of consumed and produced electricity in may, showing the battery never emptying, little power use, and a huge hump of production peaking at 7 kW" src="https://wingolog.org/pub/may-power.jpg" /><p>With practically no heating needs now, as you can imagine, I am just
+feeding a lot of excess to the grid.  We’re halfway through May, just
+coming through a cold snap (the peasant lore is that we just passed the
+<i>saints de glace</i>, the date you need to wait for to plant crops that
+aren’t frost-hardy), but still we’ve produced more than twice as much as
+we’ve consumed (550 kWh vs 220 kWh), and essentially all the excess goes
+to the grid.  The 7 kWh battery is quite enough to cover night-time
+electricity needs.</p><p>I didn’t know before, but often a solar panel installation doesn’t work
+when the grid is down.  This is because the inverters that convert the
+DC from the panels to AC for the house need to match phase with the
+grid, and if the grid’s phase signal is down, they stop.  It’s also for
+safety, so that line workers can repair downed lines without worrying
+that every house is a live wire.  I spent a little extra to install a
+<a href="https://solar.huawei.com/en/products/HUAWEI-SmartGuard/">cutout</a> that
+allows the house to run in “island mode” if the grid is down.  We almost
+never have that situation here, though, but it seemed prudent that if we
+were going all-in on electricity, that perhaps we should take
+precautions.</p><p>When you buy a solar installation, you can either have little DC/AC
+inverters attached to the back of each panel (<i>microinverters</i>), or feed
+DC from all panels wired in series (they call them <i>strings</i>; there may
+be 2 or 3 of them in a home setup) to a central inverter.  I have the
+latter.  The panels happen to be assembled locally by
+<a href="https://www.rexel.fr/frx/Cat%C3%A9gorie/Production-d'%C3%A9nergie---Photovolta%C3%AFque/Module-photovolta%C3%AFque/Module-rigide/Module-MaviWatt-500Wc-Biverre-Bifacial-Garantie-30-ANS/MVWCP035023/p/74467948">MaviWatt</a>,
+though surely the cells themselves are from China.  My panels are
+installed on top of the ceramic roof tiles with little clips and an
+aluminum structure.  (It used to be that sometimes panels would replace
+tiles and become the roof.  That’s not done so much any more here.)
+Installation is, like, 60% of the price of solar.  Often you need
+scaffolding, though my installers just used ladders; perhaps living in
+the mountains where I am, there are more people used to doing ropes and
+rock-climbing and such.  I don’t think they took as much care of
+themselves as they should, though.</p><p>My inverter is made by Huawei (SUN2000), as is my battery and the cutout
+(“backup”) box.  Some batteries have their own microinverter, allowing
+them to consume and produce AC, but this one is DC, hence the need to
+have the same brand as the inverter.  It sends all my electricity usage
+data to China or something, so that it can send it to the app on my
+phone.  It’s not ideal from an geopolitical perspective but it is good
+kit.</p><h3>sedimentation</h3><p>Although we haven’t hit the height of summer yet, I would like to offer
+a few observations that have precipitated out of solution.</p><p>Firstly, at least in my house, the baseline load without heating is
+pretty low: 200 or 300 watts or so.  (I didn’t know this before looking
+at Huawei’s app.)  We have a recently renovated, not tiny, but otherwise
+normal sort of house with, you know, the usual lot of modern
+conveniences, idle chargers plugged in here and there, and also my work
+computers and such, and it all runs on less than a handful of the old
+60W bulbs.  That’s interesting.</p><p>As far as actual load, there are only a few things that count: heating,
+when it’s cold; it can easily average 2 kW on a cold day.  Plug in the
+electric car (I don’t have a wall box yet, just with the mains plug),
+that’s another kilowatt.  I hardly drive, though, so it’s not a huge
+load.  Using hot water is perhaps the most surprising thing: it can
+cause a spike up to 6 kW, over a short time, despite the heat coming
+from the heat pump; probably there is some tuning to do there.  The oven
+and stove are little tiny blips.  There’s the kettle, but it’s also a
+little blip.  <i>Nothing else matters</i>: not the dishwasher, not the
+washing machine, nothing.  You can leave the lights on all day and it
+just doesn’t matter.</p><p>Call me naïve, but I had hoped that solar would help my electricity
+usage in winter.  This is simply not the case.  Though the heat pump is
+efficient, there does not appear to be a magical energy solution for
+December, which is the bulk of my energy usage.  My electricity bill is
+fixed-rate: 20 cents per kWh used.  Using 4000 kWh or so from the grid
+over winter costs me 800€; annoying.  I don’t have a natural
+before-and-after experiment as we added on to the house as we were
+renovating, but for context, in my previous poorly-insulated rental
+house that was half the size of this one, we’d pay 2000€ or so per year
+for heating oil.  Perhaps I can lower the 800€ via variable-rate
+metering, to let the battery do some arbitrage, but there are some
+fundamental constraints that can’t be finagled away.</p><p>When I got my solar panels, I was resigned to never getting peak power,
+as they are on two different sections of the roof.  It turns out that
+doesn’t matter: firstly, because 9.5 kW is a lot of power, as you can
+appreciate from the numbers above.  I could never do anything with 9 kW.
+But secondly, because power isn’t equally valuable at different times of
+the day: by having east and west roof pitches, I can start producing
+earlier and continue producing later than if I had, say, a flat roof
+with panels tilted to the south.  And the morning and the evening are
+the peak hours both for my house and for the grid, so that lets me
+consume more of my local production both when I need it and when the
+grid is under higher stress.</p><p>I was interested to hear that Alec Watson of <a href="https://www.youtube.com/@TechnologyConnections">Technology
+Connections</a> had reservations about residential rooftop solar.  I found a <a href="https://youtu.be/C4cNnVK412U?si=OEKrE4AJMrJGzcXF&amp;t=787">video in which
+he explains his
+perspective</a>,
+which has a delightfully socialist character.  His beef is partly due to the
+<a href="https://en.wikipedia.org/wiki/Net_metering">net metering</a> scheme in
+some parts of the US, in which each kWh fed to the grid makes your meter
+run backwards; Watson finds it unfair, because it lets those wealthy
+households who have the capital to install solar to opt out of paying
+for the grid, which is a social good.  In some cases, these households
+actually capture a part of what consumers pay for the grid, unlike
+industrial producers who are paid wholesale rates that don’t include
+transmission.  Also, he finds it less efficient overall to install solar
+panels on houses rather than in bigger solar parks; each euro that
+society allocates to solar would go farther if we pooled them together.</p><p>Both points are interesting, but I would offer a couple responses.
+Firstly, at least in Europe, net metering is not really a thing; we have
+smart meters and I hear from friends in Portugal that there can even be
+a charge for grid injection at some times, if the grid is overloaded.
+France’s case is a bit weirder; I wouldn’t have gotten as large a system
+as I did, but there was a government program to offer a fixed buyback
+rate of 7 cents per kWh, stable for 20 years, if you installed more than
+9 kW of panels.  But given the lack of solar in December, I still pay
+the grid when I need energy the most.</p><p>Putting solar panels on roofs is indeed less efficient than putting them
+on a field.  But, we are not in a situation of scarce solar panels:
+<a href="https://bsky.app/profile/solarchase.bsky.social/post/3mjynhkkphs2k">China could make another 350 GW of panels this year if there were
+demand</a>.
+An incentive like the 7-cent buyback rate encourages capital allocation
+to solar, effectively calling these panels into existence.  The bank
+loans me 20k€ at 4%, and the elimination of 3000 kWh that I would have
+bought from the grid in a year plus the 9000 kWh that I sell to the grid
+covers the cost entirely, and I get a life insurance policy on the
+remaining principal.  It’s not a <i>great</i> investment financially but it
+doesn’t cost me anything either.</p><h3>sin</h3><p>As a person with a conscience, I have always experienced questions of
+energy as questions of sin; to leave a light on is not simply
+inefficient but a moral failing.  Each kilometer a car travels on fossil
+fuel carries with it a quantum of guilt and must be justified in some
+way, otherwise a moral stain attaches.</p><p><i>Solar panels and electrification changes all this.</i> 8 or 9 months out
+of the year, I live in a world of abundance: the electrical generation
+capacity that I have called into existence is free, clean, and much,
+much more than I need.  Owning and operating a car still has
+externalities, but the emissions and cost aspects are entirely gone.
+It’s a funny feeling, and disorienting.</p><p>I grew up in the south of the US, where everyone has air conditioning.
+I came to see it as sinful, too; burning things and making emissions
+just so you could be a bit more comfortable.  I haven’t lived in air
+conditioning since then, but it does get hot in summer, and I would be
+more comfortable if I could pump heat out of my house.  <i>Now I can.</i> I
+have excess power available right when air conditioning (or, in my case,
+floor cooling) is needed.  On a societal level, solar plus air
+conditioning is going to be a key part keeping our cities liveable while
+we ride out higher temperatures.</p><h3>‘centers</h3><p>It is with a sense of dissonance, then, that I have been experiencing
+Datacenter Discourse™: there is a lingering language of sin proceeding
+from an environmentalism born in penury, in a world in which every
+kilowatt-hour is precious and scarce.  If China has unallocated capacity
+for another 350 GW of panels this year, why stress about a few GW of
+datacenters?</p><p>Of course, there are many aspects to these AI datacenters, but today I
+am just thinking about energy.  Given that each GW of datacenter places
+extra demand on a grid, equivalent to 3 million times my home’s baseline
+load, or maybe 300 thousand of its winter load, if society wants this
+kind of datacenter to be a thing, it needs to add that amount of clean
+energy to the grid, with adequate battery storage to even out supply.
+We should, as a society, require this via legislation, because the
+market seems only too happy to use natural gas or even coal if it is
+marginally cheaper.  At least if the datacenter boom busts, we’d be left
+with more clean energy production.</p><p>Conversely... and I don’t think I’m going too far here, but causing new
+fossil generation to come online in 2026, or even prolonging the life of
+existing generation, should result in the state confiscating all
+property of those responsible.  (I have moderated my previous position,
+which was hanging.)  Such people are not fit to live in society, so
+society should not allow them to own things.</p><p>Anyway.  I think that those of us that wish “AI” were not a thing are
+losing the battle, and that we should prepare to fall back to more
+defensible positions; otherwise we risk a rout.  A requirement to bring
+additional clean capacity online in sufficient amounts should be a
+baseline ask when it comes to datacenters.  We have the productive
+capacity in the form of solar panels, at an affordable price, more than
+enough space in terms of the existing cropland that is inefficiently
+turned into ethanol to burn, batteries are a thing, and we just lack the
+political will to turn what could be into what is.</p><p>And as for AI datacenters themselves: there are enough aspects to argue
+about as it is.  We do ourselves a disservice by weighing down the
+Discourse with outdated ideas of what is and isn’t possible.</p></div></div></content></entry><entry><author><name>Andy Wingo</name><uri>https://wingolog.org/</uri></author><title type="text">on hayek's bastards</title><id>https://wingolog.org/2026/04/20/on-hayeks-bastards</id><link rel="alternate" type="text/html" href="https://wingolog.org/archives/2026/04/20/on-hayeks-bastards" /><published>2026-04-20T21:35:03Z</published><updated>2026-04-20T21:35:03Z</updated><content type="xhtml"><div xmlns="http://www.w3.org/1999/xhtml"><div><p>After <a href="https://wingolog.org/archives/2026/03/26/free-trade-and-the-left-quater-witches">wrapping up a four-part series on free trade and the
+left</a>,
+I thought I was done with neoliberalism.  I had come to the conclusion
+that neoliberals were simply not serious people: instead of placing
+value in literally any human concern, they value only a network of
+trade, and as such, cannot say anything of value.  They should be
+ignored in public debate; we can find economists elsewhere.</p><p>I based this conclusion partly on Quinn Slobodian’s
+<a href="https://www.hup.harvard.edu/books/9780674244849"><i>Globalists</i></a> (2020),
+which describes Friedrich Hayek’s fascination with cybernetics in the
+latter part of his life.  But Hayek himself died before the birth of the
+WTO, NAFTA, all the institutions “we” fought in Seattle; we fought his
+ghost, living on past its time.</p><p>Well, like I say, I thought I was done, but then a copy of Slobodian’s
+<a href="https://press.princeton.edu/books/hardcover/9781890951917/hayeks-bastards"><i>Hayek’s
+Bastards</i></a>
+(2025) arrived in the post.  The book contests the narrative that the
+right-wing “populism” that we have seen in the last couple decades is an
+exogenous reaction to elite technocratic management under high
+neoliberalism, and that actually it proceeds from a faction of the
+neoliberal project.  It’s easy to infer a connection when we look at,
+say, <a href="https://en.wikipedia.org/wiki/Javier_Milei">Javier Milei</a>‘s
+background and cohort, but Slobodian delicately unpicks the weft to
+expose the tensile fibers linking the core neoliberal institutions to
+the alt-right.  Tonight’s note is a book review of sorts.</p><h3>after hayek</h3><p>Let’s back up a bit.  Slobodian’s argument in <i>Globalists</i> was that
+neoliberalism is not really about <i>laissez-faire</i> as such: it is a
+project to design institutions of international law to <i>encase</i> the
+world economy, to protect it from state power (democratic or otherwise)
+in any given country.  It is paradoxical, because such an encasement
+requires state power, but it is what it is.</p><p><i>Hayek’s Bastards</i> is also about encasement, but instead of protection
+from the state, the economy was to be protected from debasement by the
+unworthy.  (Also there is a chapter on goldbugs, but that’s not what I
+want to talk about.)</p><p>The book identifies two major crises that push a faction of neoliberals
+to ally themselves with a culturally reactionary political program.  The
+first is the civil rights movement of the 1960s and 1970s, together with
+decolonization.  To put it crudely, whereas before, neoliberal
+economists could see themselves as acting in everyone’s best interest,
+having more black people in the polity made some of these white
+economists feel like their project was being perverted.</p><p>Faced with this “crisis”, at first the reactionary neoliberals reached
+out to race: the infant post-colonial nations were unfit to participate
+in the market because their peoples lacked the cultural advancement of
+the West.  Already <i>Globalists</i> traced a line through <a href="https://en.wikipedia.org/wiki/Wilhelm_R%C3%B6pke">Wilhelm
+Röpke</a>‘s full-throated
+defense of apartheid, but the subjects of <i>Hayek’s Bastards</i> (<a href="https://en.wikipedia.org/wiki/Lew_Rockwell">Lew
+Rockwell</a>, <a href="https://en.wikipedia.org/wiki/Charles_Murray_(political_scientist)">Charles
+Murray</a>,
+<a href="https://en.wikipedia.org/wiki/Murray_Rothbard">Murray Rothbard</a>, et al)
+were more subtle: instead of directly stating that black people were
+unfit to govern, Murray et al argued that intelligence was the most
+important quality in a country’s elite.  It just so happened that they
+also argued, clothed in the language of evolutionary psychology and
+genetics, that black people are less intelligent than white people, and
+so it is natural that they not occupy these elite roles, that they be
+marginalized.</p><p>Before proceeding, three parentheses:</p><ol><li><p>Some words have a taste. <i>Miscegenation</i> tastes like the juice at the bottom of a garbage bag left out in the sun: to racists, because of the visceral horror they feel at the touch of the other, and to the rest of us, because of the revulsion the very idea provokes.</p></li><li><p>I harbor an enmity to Silvia Plath because of <a href="https://en.wikipedia.org/wiki/The_Bell_Curve">The Bell Curve</a>.  She bears no responsibility; her book was <a href="https://en.wikipedia.org/wiki/The_Bell_Jar">The Bell Jar</a>.  I know this in my head but my heart will not listen.</p></li><li><p>I do not remember the context, but I remember a professor in university telling me that the notion of “race” is a social construction without biological basis; it was an offhand remark that was new to me then, and one that I still believe now.  Let’s make sure the kids now hear the good word now too; stories don’t tell themselves.</p></li></ol><p>The second crisis of neoliberalism was the fall of the Berlin Wall: some
+wondered if the negative program of deregulation and removal of state
+intervention was missing a positive putty with which to re-encase the
+market.  It’s easy to stand up on a stage with a chainsaw, but without a
+constructive program, neoliberal wins in one administration are fragile
+in the next.</p><p>The reactionary faction of neoliberalism’s turn to “family values”
+responds to this objective need, and dovetails with the reaction to the
+civil rights movement: to protect the market from the unworthy,
+neo-reactionaries worked to re-orient the discourse, and then state
+policy, away from “equality” and the idea that idea that <a href="https://www.amazon.com/Should-Improve-Society-Somewhat-Collection/dp/1951038002">We Should
+Improve Society,
+Somewhat</a>.
+Moldbug’s neofeudalism is an excessive rhetorical joust, but one that
+has successfully moved the window of acceptable opinions.  The
+“populism” of the AfD or the recent <a href="https://twitter-thread.com/t/2045574398573453312">Alex Karp
+drivel</a> is not a
+reaction, then, to neoliberalism, but a reaction <i>by</i> a faction of
+neoliberals to the void left after communism.  (And when you get down to
+it, what is the difference between Moldbug nihilistically rehashing
+Murray’s “black people are low-IQ” and Larry Summers’ <a href="https://en.wikipedia.org/wiki/Summers_memo">“countries in
+Africa are vastly
+UNDER-polluted”</a>?)</p><h3>thots</h3><p>Slobodian shows remarkable stomach: his object of study is revolting.
+He has truly done the work.</p><p>For all that, <i>Hayek’s Bastards</i> left me with a feeling of indigestion:
+<i>why bother with the racism?</i> Hayek himself had a thesis of sorts, woven
+through his long career, that there is none of us that is smarter than
+the market, and that in many (most?) cases, the state should curb its
+hubris, step back, and let the spice flow.  Prices are a signal, axons
+firing in an ineffable network of value, sort of thing.  <i>This is a good
+thesis!</i> I’m not saying it’s right, but it’s interesting, and I’m happy
+to engage with it and its partisans.</p><p>So why do Hayek’s bastards reach to racism?  My first thought is that
+they are simply not worthy: Charles Murray et al are intellectually lazy
+and moreover base.  My lip curls to think about them in any serious way.
+I can’t help but recall the <a href="https://en.wikipedia.org/wiki/DARVO">DARVO</a>
+tactic of abusers; neo-reactionaries blame “diversity” for “debasing the
+West”, but it is their ignorant appeals to “race science” that is
+without basis.</p><p>Then I wonder: to what extent is this all an overworked intellectual
+retro-justification for something they wanted all along?  When <a href="https://wingolog.org/archives/2026/03/06/free-trade-and-the-left-ter-mises-and-my-apostasy">Mises
+rejoiced in the violent defeat of the 1927
+strike</a>,
+he was certainly not against state power per se; but was he <i>for</i> the
+market, or was he just against a notion of equality?</p><p>I can only conclude that things are confusing.  <a href="https://sankaran.substack.com/p/stop-blaming-neoliberals-for-neoconneries">“Mathematical” neoliberals
+exist</a>,
+and don’t need to lean on racism to support their arguments.  There are
+also the alt-right/neo-reactionaries, who grew out <i>from</i> neoliberalism,
+not in opposition to it: no seasteader is a partisan of autarky.  <i>They
+go to the same conferences.</i> It is a baffling situation.</p><p>While it is
+all more the more reason to ignore them both, intellectually,
+Slobodian’s book shows that politically we on the left have our work set out for us
+both in deconstructing the new racism of the alt-right, and in
+advocating for a positive program of equality to take its place.</p></div></div></content></entry></feed>

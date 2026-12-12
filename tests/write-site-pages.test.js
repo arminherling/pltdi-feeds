@@ -4,11 +4,11 @@ import { mkdir, mkdtemp, readdir, readFile, rm, writeFile } from "node:fs/promis
 import { tmpdir } from "node:os";
 import { join, relative, sep } from "node:path";
 import { DomUtils, parseDocument } from "htmlparser2";
-import { copyWebFiles, writeSitePages } from "../build/write-site-pages.js";
+import { copyWebFiles, writeSiteIcons, writeSitePages } from "../build/write-site-pages.js";
 
 const builtAtText = "2026-12-09T14:01:12Z";
 const builtAt = new Date(builtAtText);
-const oneEntry = [{ title: "Devlog #5 Three-ish years of Caracal", link: "https://caracal-lang.org/blog/devlog-5/", published: "2026-08-02T00:00:00Z" }];
+const oneEntry = [{ title: "Devlog #5 Three-ish years of Caracal", link: "https://caracal-lang.org/blog/devlog-5/", published: "2026-08-02T00:00:00Z", preview: "", icon: "" }];
 
 async function writeAndReadSitePages({ entries = [], feedCount = 1 } = {}) {
     const outputDirectory = await mkdtemp(join(tmpdir(), "pltdi-feeds-"));
@@ -62,7 +62,7 @@ test("the front page without entries says no entries yet", async () => {
 
 test("angle brackets in a title are HTML encoded", async () => {
     const page = await writeAndReadIndexPage([
-        { title: "Generic <T> & Box<U>", link: "https://example.com/generics", published: "2026-12-01T00:00:00Z" },
+        { title: "Generic <T> & Box<U>", link: "https://example.com/generics", published: "2026-12-01T00:00:00Z", preview: "", icon: "" },
     ]);
 
     assert.match(page, />Generic &lt;T&gt; &amp; Box&lt;U&gt;</);
@@ -71,7 +71,7 @@ test("angle brackets in a title are HTML encoded", async () => {
 
 test("a quote in a link is HTML encoded", async () => {
     const page = await writeAndReadIndexPage([
-        { title: "A quote in the link", link: "https://example.com/\"onmouseover=\"alert(1)", published: "2026-12-01T00:00:00Z" },
+        { title: "A quote in the link", link: "https://example.com/\"onmouseover=\"alert(1)", published: "2026-12-01T00:00:00Z", preview: "", icon: "" },
     ]);
 
     assert.match(page, /href="https:\/\/example\.com\/&quot;onmouseover=&quot;alert\(1\)"/);
@@ -119,6 +119,30 @@ test("no link outside the 404 page starts with a slash", async () => {
         for (const target of targets) {
             assert.ok(!target.startsWith("/"), `${pageName} has the link ${target}`);
         }
+    }
+});
+
+test("each site icon is written to the icons folder with the host as its name", async () => {
+    const outputDirectory = await mkdtemp(join(tmpdir(), "pltdi-feeds-"));
+    try {
+        const svgBytes = Buffer.from("<svg/>");
+        const iconPathByHomeUrl = await writeSiteIcons({
+            icons: [
+                { homeUrl: "https://www.swift.org/", status: "ok", bytes: svgBytes, extension: "svg" },
+                { homeUrl: "http://127.0.0.1:8123/", status: "ok", bytes: svgBytes, extension: "svg" },
+                { homeUrl: "https://blog.llvm.org/", status: "none" },
+            ],
+            outputDirectory,
+        });
+
+        assert.deepEqual([...iconPathByHomeUrl], [
+            ["https://www.swift.org/", "icons/www.swift.org.svg"],
+            ["http://127.0.0.1:8123/", "icons/127.0.0.1-8123.svg"],
+        ]);
+        assert.deepEqual((await readdir(join(outputDirectory, "icons"))).sort(), ["127.0.0.1-8123.svg", "www.swift.org.svg"]);
+        assert.deepEqual(await readFile(join(outputDirectory, "icons", "www.swift.org.svg")), svgBytes);
+    } finally {
+        await rm(outputDirectory, { recursive: true, force: true });
     }
 });
 

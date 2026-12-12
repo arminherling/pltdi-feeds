@@ -94,3 +94,23 @@ function isNotTestFile(sourcePath) {
 export async function copyWebFiles({ webDirectory, outputDirectory }) {
     await cp(webDirectory, outputDirectory, { recursive: true, filter: isNotTestFile });
 }
+
+function hostAsFileName(homeUrl) {
+    return new URL(homeUrl).host.replace(/[^a-z0-9.-]/gi, "-");
+}
+
+// writes icons/<host>.<extension> for each icon
+export async function writeSiteIcons({ icons, outputDirectory }) {
+    const iconDirectory = join(outputDirectory, "icons");
+    await mkdir(iconDirectory, { recursive: true });
+    const iconPathByHomeUrl = new Map();
+    for (const icon of icons) {
+        if (icon.status !== "ok") {
+            continue;
+        }
+        const fileName = `${hostAsFileName(icon.homeUrl)}.${icon.extension}`;
+        await writeFile(join(iconDirectory, fileName), icon.bytes);
+        iconPathByHomeUrl.set(icon.homeUrl, `icons/${fileName}`);
+    }
+    return iconPathByHomeUrl;
+}

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Preview cases</title>
+    <link>https://example.com/</link>
+    <description>One item for each rule of the preview text</description>
+    <item>
+      <title>tags and entities</title>
+      <link>https://example.com/tags-and-entities</link>
+      <pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+      <description><![CDATA[<p>Generics in <b>C++</b> &amp; Rust: the compiler&#8217;s view of <a href="https://example.com/templates">templates</a></p>]]></description>
+    </item>
+    <item>
+      <title>script</title>
+      <link>https://example.com/script</link>
+      <pubDate>Mon, 07 Dec 2026 07:00:00 +0000</pubDate>
+      <description><![CDATA[Text before the script<script>document.cookie</script> and text after the script]]></description>
+    </item>
+    <item>
+      <title>style</title>
+      <link>https://example.com/style</link>
+      <pubDate>Mon, 07 Dec 2026 06:00:00 +0000</pubDate>
+      <description><![CDATA[Text before the style<style>p { color: red; }</style> and text after the style]]></description>
+    </item>
+    <item>
+      <title>paragraph between two words</title>
+      <link>https://example.com/paragraph-between-two-words</link>
+      <pubDate>Mon, 07 Dec 2026 05:00:00 +0000</pubDate>
+      <description><![CDATA[<p>The first paragraph ends here</p><p>the second paragraph starts here</p>]]></description>
+    </item>
+    <item>
+      <title>no space near the cut</title>
+      <link>https://example.com/no-space-near-the-cut</link>
+      <pubDate>Mon, 07 Dec 2026 03:00:00 +0000</pubDate>
+      <description>word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx</description>
+    </item>
+    <item>
+      <title>nineteen characters</title>
+      <link>https://example.com/nineteen-characters</link>
+      <pubDate>Mon, 07 Dec 2026 02:00:00 +0000</pubDate>
+      <description>Nineteen characters</description>
+    </item>
+    <item>
+      <title>comments</title>
+      <link>https://example.com/comments</link>
+      <pubDate>Mon, 07 Dec 2026 01:00:00 +0000</pubDate>
+      <description><![CDATA[<a href="https://example.com/comments#discussion">Comments</a>]]></description>
+    </item>
+  </channel>
+</rss>
