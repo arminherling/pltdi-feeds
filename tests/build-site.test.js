@@ -20,14 +20,14 @@ async function buildWithFeedList(feeds, fetchIcon = fetchNoIcon) {
         const feedListPath = join(workDirectory, "feeds.json");
         const outputDirectory = join(workDirectory, "site");
         await writeFile(feedListPath, JSON.stringify(feeds), "utf8");
-        await buildSite({ feedListPath, builtAt, outputDirectory, fetchIcon });
+        const build = await buildSite({ feedListPath, builtAt, outputDirectory, fetchIcon });
         let iconFiles = [];
         try {
             iconFiles = await readdir(join(outputDirectory, "icons"));
         } catch {
             // the build created no icons folder
         }
-        return { page: await readFile(join(outputDirectory, "index.html"), "utf8"), iconFiles };
+        return { page: await readFile(join(outputDirectory, "index.html"), "utf8"), iconFiles, failures: build.failures };
     } finally {
         await rm(workDirectory, { recursive: true, force: true });
     }
@@ -39,8 +39,14 @@ async function startFeedServer() {
         "/rust.atom": await readFile(rustFixture),
     };
     return await startLocalHttpServer((request, response) => {
+        const feedBody = feedBodies[request.url];
+        if (feedBody === undefined) {
+            response.writeHead(500);
+            response.end();
+            return;
+        }
         response.writeHead(200, { "Content-Type": "application/xml" });
-        response.end(feedBodies[request.url]);
+        response.end(feedBody);
     });
 }
 
@@ -86,22 +92,43 @@ test("the front page shows the icon of each site that has one", async () => {
     }
 });
 
-test("a feed that returns HTTP 500 stops the build with the feed url in the message", async () => {
-    const server = await startLocalHttpServer((request, response) => {
-        response.writeHead(500);
-        response.end();
-    });
-    const feedUrl = `${server.url}/feed.rss`;
+test("a feed that returns HTTP 500 is left out and the build continues", async () => {
+    const server = await startFeedServer();
+    const failingFeedUrl = `${server.url}/failing.rss`;
     try {
+        const { page, failures } = await buildWithFeedList([
+            { name: "A failing feed", url: failingFeedUrl },
+            { name: "Caracal Blog", url: `${server.url}/caracal.rss` },
+        ]);
+
+        assert.equal([...page.matchAll(/<li\b/g)].length, 5);
+        assert.deepEqual(failures.map((failure) => [failure.feed.url, failure.reason]), [[failingFeedUrl, "HTTP 500"]]);
+    } finally {
+        await server.close();
+    }
+});
+
+test("a build where every feed fails stops and writes no site", async () => {
+    const server = await startFeedServer();
+    const workDirectory = await mkdtemp(join(tmpdir(), "pltdi-feeds-"));
+    const feedUrls = [`${server.url}/first.rss`, `${server.url}/second.rss`];
+    try {
+        const feedListPath = join(workDirectory, "feeds.json");
+        const outputDirectory = join(workDirectory, "site");
+        await writeFile(feedListPath, JSON.stringify(feedUrls.map((url, index) => ({ name: `Feed ${index + 1}`, url }))), "utf8");
+
         await assert.rejects(
-            buildWithFeedList([{ name: "A failing feed", url: feedUrl }]),
+            buildSite({ feedListPath, builtAt, outputDirectory, fetchIcon: fetchNoIcon }),
             (error) => {
-                assert.ok(error.message.includes(feedUrl), `the message "${error.message}" has no feed url`);
-                assert.ok(error.message.includes("HTTP 500"), `the message "${error.message}" has no status`);
+                for (const feedUrl of feedUrls) {
+                    assert.ok(error.message.includes(`${feedUrl}: HTTP 500`), `the message "${error.message}" has no line for ${feedUrl}`);
+                }
                 return true;
             },
         );
+        assert.deepEqual(await readdir(workDirectory), ["feeds.json"]);
     } finally {
+        await rm(workDirectory, { recursive: true, force: true });
         await server.close();
     }
 });

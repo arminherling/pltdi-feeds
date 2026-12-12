@@ -11,6 +11,11 @@ import { utcDatetimeText } from "../web/js/format.js";
 const repositoryFeedListPath = fileURLToPath(new URL("../feeds.json", import.meta.url));
 const repositoryWebDirectory = fileURLToPath(new URL("../web", import.meta.url));
 
+function failureListText(failures, feedCount) {
+    const lines = failures.map((failure) => `${failure.feed.url}: ${failure.reason}`);
+    return `${failures.length} of ${feedCount} feeds failed:\n${lines.join("\n")}`;
+}
+
 async function readAllFeeds(feeds) {
     const responses = await Promise.all(feeds.map(fetchFeed));
     const rawItemsByFeed = [];
@@ -21,17 +26,17 @@ async function readAllFeeds(feeds) {
             try {
                 items = parseFeedBody(response.body);
             } catch (error) {
-                failures.push(`${response.feed.url}: ${error.message}`);
+                failures.push({ feed: response.feed, reason: error.message });
             }
         } else {
-            failures.push(`${response.feed.url}: ${response.reason}`);
+            failures.push({ feed: response.feed, reason: response.reason });
         }
         rawItemsByFeed.push(items);
     }
-    if (failures.length > 0) {
-        throw new Error(`${failures.length} of ${feeds.length} feeds failed:\n${failures.join("\n")}`);
+    if (failures.length === feeds.length) {
+        throw new Error(failureListText(failures, feeds.length));
     }
-    return rawItemsByFeed;
+    return { rawItemsByFeed, failures };
 }
 
 async function addSiteIcons({ entries, fetchIcon, outputDirectory }) {
@@ -49,12 +54,12 @@ async function addSiteIcons({ entries, fetchIcon, outputDirectory }) {
 
 export async function buildSite({ feedListPath, builtAt, outputDirectory, fetchIcon = fetchSiteIcon }) {
     const feeds = await readFeedList(feedListPath);
-    const rawItemsByFeed = await readAllFeeds(feeds);
+    const { rawItemsByFeed, failures } = await readAllFeeds(feeds);
     const entries = selectSiteEntries({ feeds, rawItemsByFeed, builtAt });
     const { siteCount, iconCount } = await addSiteIcons({ entries, fetchIcon, outputDirectory });
     await writeSitePages({ entries, builtAt, feedCount: feeds.length, outputDirectory });
     await copyWebFiles({ webDirectory: repositoryWebDirectory, outputDirectory });
-    return { feeds, rawItemsByFeed, entryCount: entries.length, siteCount, iconCount };
+    return { feeds, rawItemsByFeed, failures, entryCount: entries.length, siteCount, iconCount };
 }
 
 async function runFromCommandLine() {
@@ -70,11 +75,14 @@ async function runFromCommandLine() {
 
     const builtAt = new Date();
     try {
-        const { feeds, rawItemsByFeed, entryCount, siteCount, iconCount } = await buildSite({ feedListPath: repositoryFeedListPath, builtAt, outputDirectory: options.output });
+        const { feeds, rawItemsByFeed, failures, entryCount, siteCount, iconCount } = await buildSite({ feedListPath: repositoryFeedListPath, builtAt, outputDirectory: options.output });
         feeds.forEach((feed, feedIndex) => {
             console.log(`${feed.name}: ${rawItemsByFeed[feedIndex].length} items`);
         });
-        console.log(`read ${feeds.length} feeds, 0 failed`);
+        console.log(`read ${feeds.length} feeds, ${failures.length} failed`);
+        if (failures.length > 0) {
+            console.log(failureListText(failures, feeds.length));
+        }
         console.log(`icons for ${iconCount} of ${siteCount} sites`);
         console.log(`wrote ${entryCount} entries to ${options.output} at ${utcDatetimeText(builtAt)}`);
     } catch (error) {
