@@ -14,3 +14,12 @@ export function parseWebUrl(text) {
     }
     return url;
 }
+
+export function canonicalLink(link) {
+    const url = new URL(link);
+    let host = url.hostname.replace(/\.$/, "").replace(/^www\./, "");
+    if (url.port !== "") {
+        host = `${host}:${url.port}`;
+    }
+    return host + url.pathname.replace(/\/+$/, "") + url.search;
+}

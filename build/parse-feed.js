@@ -49,6 +49,7 @@ function readAtomEntry(entryElement, feedText) {
     return {
         title: childText(entryElement, "title"),
         link: atomLink(entryElement),
+        guid: childText(entryElement, "id"),
         published: toDate(dateText),
         descriptionHtml: childText(entryElement, "summary"),
         contentHtml: atomContentHtml(entryElement, feedText),
@@ -63,6 +64,7 @@ function readRssItem(itemElement) {
     return {
         title: childText(itemElement, "title"),
         link: childText(itemElement, "link"),
+        guid: childText(itemElement, "guid"),
         published: toDate(dateText),
         descriptionHtml: childText(itemElement, "description"),
         contentHtml: childText(itemElement, "content:encoded"),

@@ -18,6 +18,7 @@ function rawItem(title, publishedText) {
         title,
         link: `https://example.com/${encodeURIComponent(title)}`,
         published: new Date(publishedText),
+        guid: "",
         descriptionHtml: "",
         contentHtml: "",
     };
@@ -182,4 +183,17 @@ test("a title with HTML entities shows the characters", () => {
     const [entry] = selectSiteEntries({ feeds: [{ name: "Titles" }], rawItemsByFeed: [items], builtAt });
 
     assert.equal(entry.title, "Tom & Jerry’s cartoon");
+});
+
+test("two items with the same guid in one feed are one entry", async () => {
+    const entries = await selectFixtureEntries("guid-repeat.rss");
+
+    assert.deepEqual(entries.map((entry) => entry.title), ["post 18", "post 17 at its new address"]);
+});
+
+test("a date after the build time becomes the build time", async () => {
+    const entries = await selectFixtureEntries("dates.rss");
+
+    const futureEntry = entries.find((entry) => entry.title === "one day after the build time");
+    assert.equal(futureEntry.published, builtAtText);
 });

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Repeated guid</title>
+    <link>https://example.com/</link>
+    <description>Two items with the same guid and different links</description>
+    <item>
+      <title>post 17 at its new address</title>
+      <link>https://example.com/posts/17</link>
+      <guid isPermaLink="false">post-17</guid>
+      <pubDate>Mon, 07 Dec 2026 10:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>post 17 at its old address</title>
+      <link>https://example.com/2026/12/post-17</link>
+      <guid isPermaLink="false">post-17</guid>
+      <pubDate>Sun, 06 Dec 2026 10:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>post 18</title>
+      <link>https://example.com/posts/18</link>
+      <guid isPermaLink="false">post-18</guid>
+      <pubDate>Tue, 08 Dec 2026 10:00:00 +0000</pubDate>
+    </item>
+  </channel>
+</rss>

@@ -1,5 +1,6 @@
 import { Parser } from "htmlparser2";
 import { utcDatetimeText } from "../web/js/format.js";
+import { canonicalLink } from "./web-url.js";
 
 const entriesPerFeed = 5;
 const previewCharacterLimit = 320;
@@ -83,22 +84,64 @@ function newestFirst(first, second) {
     return second.publishedTime - first.publishedTime;
 }
 
+function publishedOrBuildTime(item, builtAt) {
+    if (item.published === null || item.published.getTime() > builtAt.getTime()) {
+        return builtAt;
+    }
+    return item.published;
+}
+
+function keepNewestOfEachGroup(candidates, groupKeyOf) {
+    const newestByGroupKey = new Map();
+    for (const candidate of candidates) {
+        const groupKey = groupKeyOf(candidate);
+        const newest = newestByGroupKey.get(groupKey);
+        if (groupKey !== "" && (newest === undefined || candidate.publishedTime > newest.publishedTime)) {
+            newestByGroupKey.set(groupKey, candidate);
+        }
+    }
+    const keptCandidates = new Set(newestByGroupKey.values());
+    return candidates.filter((candidate) => groupKeyOf(candidate) === "" || keptCandidates.has(candidate));
+}
+
+function linkGroupKey(candidate) {
+    return candidate.key;
+}
+
+function guidGroupKey(candidate) {
+    if (candidate.item.guid === "") {
+        return "";
+    }
+    return `${candidate.feedIndex}\n${candidate.item.guid}`;
+}
+
 export function selectSiteEntries({ feeds, rawItemsByFeed, builtAt }) {
-    const selectedEntries = [];
+    const candidates = [];
     feeds.forEach((feed, feedIndex) => {
-        const feedEntries = rawItemsByFeed[feedIndex].map((item) => {
-            let published = item.published;
-            if (published === null) {
-                published = builtAt;
-            }
-            return { item, source: feed.name, published, publishedTime: published.getTime() };
-        });
+        for (const item of rawItemsByFeed[feedIndex]) {
+            const published = publishedOrBuildTime(item, builtAt);
+            candidates.push({
+                item,
+                feedIndex,
+                source: feed.name,
+                key: canonicalLink(item.link),
+                published,
+                publishedTime: published.getTime(),
+            });
+        }
+    });
+    const uniqueCandidates = keepNewestOfEachGroup(keepNewestOfEachGroup(candidates, linkGroupKey), guidGroupKey);
+
+    const selectedEntries = [];
+    for (let feedIndex = 0; feedIndex < feeds.length; feedIndex += 1) {
+        const feedEntries = uniqueCandidates.filter((candidate) => candidate.feedIndex === feedIndex);
         feedEntries.sort(newestFirst);
         selectedEntries.push(...feedEntries.slice(0, entriesPerFeed));
-    });
+    }
     selectedEntries.sort(newestFirst);
 
     return selectedEntries.map((entry) => ({
+        key: entry.key,
         title: toPlainText(entry.item.title),
         link: entry.item.link,
         source: entry.source,

@@ -1,14 +1,8 @@
 import { readFile } from "node:fs/promises";
-import { parseWebUrl } from "./web-url.js";
+import { canonicalLink, parseWebUrl } from "./web-url.js";
 
 function isText(value) {
     return typeof value === "string" && value.trim() !== "";
-}
-
-function feedUrlKey(url) {
-    const host = url.host.toLowerCase().replace(/^www\./, "");
-    const path = url.pathname.replace(/\/+$/, "");
-    return host + path + url.search;
 }
 
 export async function readFeedList(path) {
@@ -31,11 +25,10 @@ export async function readFeedList(path) {
         if (!isText(feed.url)) {
             throw new Error(`${path}: the feed "${feed.name}" has no url`);
         }
-        const url = parseWebUrl(feed.url);
-        if (url === null) {
+        if (parseWebUrl(feed.url) === null) {
             throw new Error(`${path}: the url of the feed "${feed.name}" is not an http or https address`);
         }
-        const urlKey = feedUrlKey(url);
+        const urlKey = canonicalLink(feed.url);
         const otherFeedName = feedNamesByUrlKey.get(urlKey);
         if (otherFeedName !== undefined) {
             throw new Error(`${path}: the feeds "${otherFeedName}" and "${feed.name}" have the same url`);
