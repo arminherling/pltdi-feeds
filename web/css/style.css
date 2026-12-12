@@ -185,12 +185,12 @@ a:hover {
     white-space: nowrap;
 }
 
-/* at most two lines, CSS cuts the rest with an ellipsis */
+/* one line, CSS cuts the rest with an ellipsis */
 .entry-preview {
     display: -webkit-box;
     -webkit-box-orient: vertical;
-    -webkit-line-clamp: 2;
-    line-clamp: 2;
+    -webkit-line-clamp: 1;
+    line-clamp: 1;
     overflow: hidden;
     margin: 2px 0 0;
     font-size: 13px;
@@ -201,6 +201,27 @@ a:hover {
 
 .empty-list {
     color: var(--text-muted);
+}
+
+.more-area {
+    margin: 16px 0 0 46px;
+    font-size: 13px;
+    color: var(--text-muted);
+}
+
+.more-link {
+    display: inline-block;
+    margin-right: 10px;
+    padding: 4px 14px;
+    border: 1px solid var(--border-strong);
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.more-link:hover {
+    border-color: var(--link);
+    text-decoration: none;
 }
 
 .page-title {
@@ -238,6 +259,10 @@ a:hover {
 
     .site-navigation a {
         min-height: 44px;
+    }
+
+    .more-link {
+        padding: 11px 18px;
     }
 
     .entry-line {

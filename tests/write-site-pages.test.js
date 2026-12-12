@@ -5,10 +5,35 @@ import { tmpdir } from "node:os";
 import { join, relative, sep } from "node:path";
 import { DomUtils, parseDocument } from "htmlparser2";
 import { copyWebFiles, writeSiteIcons, writeSitePages } from "../build/write-site-pages.js";
+import { moreAction } from "../web/js/more.js";
 
 const builtAtText = "2026-12-09T14:01:12Z";
 const builtAt = new Date(builtAtText);
 const oneEntry = [{ title: "Devlog #5 Three-ish years of Caracal", link: "https://caracal-lang.org/blog/devlog-5/", published: "2026-08-02T00:00:00Z", preview: "", icon: "" }];
+
+function numberedEntries(count) {
+    const entries = [];
+    for (let number = 1; number <= count; number += 1) {
+        entries.push({
+            key: `example.com/entry-${number}`,
+            title: `entry ${number}`,
+            link: `https://example.com/entry-${number}`,
+            source: "Example",
+            published: "2026-12-01T00:00:00Z",
+            preview: `the preview of entry ${number}`,
+            icon: "",
+        });
+    }
+    return entries;
+}
+
+function numberedRanksAndTitles(first, last) {
+    const ranksAndTitles = [];
+    for (let number = first; number <= last; number += 1) {
+        ranksAndTitles.push(`${number} entry ${number}`);
+    }
+    return ranksAndTitles;
+}
 
 async function writeAndReadSitePages({ entries = [], feedCount = 1 } = {}) {
     const outputDirectory = await mkdtemp(join(tmpdir(), "pltdi-feeds-"));
@@ -51,6 +76,21 @@ function linkTargets(page) {
         }
     }
     return targets;
+}
+
+function listedRanksAndTitles(page) {
+    return findElements(page, "li").map((item) => `${item.attribs.value} ${plainText(DomUtils.getElementsByTagName("a", item)[0])}`);
+}
+
+function moreAreaOf(page) {
+    const [moreArea] = DomUtils.getElements({ class: "more-area" }, parseDocument(page), true);
+    assert.ok(moreArea !== undefined, "the page has no More area");
+    const [moreLink] = DomUtils.getElementsByTagName("a", moreArea);
+    let href = undefined;
+    if (moreLink !== undefined) {
+        href = moreLink.attribs.href;
+    }
+    return { text: plainText(moreArea), href };
 }
 
 test("the front page without entries says no entries yet", async () => {
@@ -168,4 +208,52 @@ test("the web files are copied into the site without the test files", async () =
     } finally {
         await rm(workDirectory, { recursive: true, force: true });
     }
+});
+
+test("entries json has the build time, the feed count and every entry", async () => {
+    const entries = numberedEntries(85);
+    const pages = await writeAndReadSitePages({ entries, feedCount: 17 });
+    assert.ok(pages["entries.json"] !== undefined, "the build wrote no entries.json");
+
+    assert.deepEqual(JSON.parse(pages["entries.json"]), { builtAt: builtAtText, feedCount: 17, entries });
+});
+
+test("the index page has the first 30 entries and a More link to page 2", async () => {
+    const pages = await writeAndReadSitePages({ entries: numberedEntries(85) });
+
+    assert.deepEqual(listedRanksAndTitles(pages["index.html"]), numberedRanksAndTitles(1, 30));
+    assert.deepEqual(moreAreaOf(pages["index.html"]), { text: "More 30 of 85 entries", href: "page2.html" });
+});
+
+test("page 2 has entries 31 to 60 and its More link goes to page 3", async () => {
+    const pages = await writeAndReadSitePages({ entries: numberedEntries(85) });
+    assert.ok(pages["page2.html"] !== undefined, "the build wrote no page2.html");
+
+    assert.deepEqual(listedRanksAndTitles(pages["page2.html"]), numberedRanksAndTitles(31, 60));
+    assert.deepEqual(moreAreaOf(pages["page2.html"]), { text: "More 60 of 85 entries", href: "page3.html" });
+});
+
+test("the last page has the end text and no More link", async () => {
+    const pages = await writeAndReadSitePages({ entries: numberedEntries(85) });
+
+    const pageNames = Object.keys(pages).filter((fileName) => fileName.endsWith(".html")).sort();
+    assert.deepEqual(pageNames, ["404.html", "index.html", "page2.html", "page3.html"]);
+    assert.deepEqual(listedRanksAndTitles(pages["page3.html"]), numberedRanksAndTitles(61, 85));
+    assert.deepEqual(moreAreaOf(pages["page3.html"]), { text: "End of the list. All 85 entries are shown.", href: undefined });
+});
+
+test("entries added by More have the same markup as page 2", async () => {
+    const pages = await writeAndReadSitePages({ entries: numberedEntries(85) });
+    const page2 = pages["page2.html"];
+    assert.ok(page2 !== undefined, "the build wrote no page2.html");
+
+    const action = moreAction({
+        loadResult: { ok: true, site: JSON.parse(pages["entries.json"]) },
+        shownCount: 30,
+        pageBuiltAt: builtAtText,
+    });
+
+    assert.equal(action.kind, "addEntries");
+    assert.equal(action.entryMarkup, page2.match(/<ol class="entry-list">\n([\s\S]*?)\n<\/ol>/)[1]);
+    assert.equal(action.moreAreaMarkup, page2.match(/<p class="more-area">[\s\S]*?<\/p>/)[0]);
 });

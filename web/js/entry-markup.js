@@ -1,4 +1,6 @@
-import { hostname, relativeTime } from "./format.js";
+import { hostname, relativeTime, utcDatetimeText } from "./format.js";
+
+export const entriesPerPage = 30;
 
 const htmlEscapes = {
     "&": "&amp;",
@@ -28,4 +30,19 @@ export function renderEntry(entry, rank, now) {
         previewMarkup = `<p class="entry-preview">${escapeHtml(entry.preview)}</p>`;
     }
     return `<li value="${rank}"><div class="entry-line"><span class="entry-heading">${iconMarkup}${titleMarkup} ${domainMarkup}</span> ${ageMarkup}</div>${previewMarkup}</li>`;
+}
+
+export function pageFileName(pageNumber) {
+    if (pageNumber === 1) {
+        return "index.html";
+    }
+    return `page${pageNumber}.html`;
+}
+
+export function renderMoreArea({ shownCount, totalCount, builtAt }) {
+    if (shownCount >= totalCount) {
+        return `<p class="more-area">End of the list. All ${totalCount} entries are shown.</p>`;
+    }
+    const nextPage = pageFileName(Math.floor(shownCount / entriesPerPage) + 1);
+    return `<p class="more-area"><a class="more-link" href="${nextPage}" data-built-at="${utcDatetimeText(builtAt)}">More</a> ${shownCount} of ${totalCount} entries</p>`;
 }
