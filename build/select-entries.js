@@ -84,11 +84,30 @@ function newestFirst(first, second) {
     return second.publishedTime - first.publishedTime;
 }
 
-function publishedOrBuildTime(item, builtAt) {
-    if (item.published === null || item.published.getTime() > builtAt.getTime()) {
-        return builtAt;
+function hasUsableDate(item, builtAt) {
+    return item.published !== null && item.published.getTime() <= builtAt.getTime();
+}
+
+function publishedOrFirstSeen(item, firstSeenText, builtAt) {
+    if (hasUsableDate(item, builtAt)) {
+        return item.published;
     }
-    return item.published;
+    if (firstSeenText !== undefined) {
+        return new Date(firstSeenText);
+    }
+    return builtAt;
+}
+
+export function firstSeenOfUndatedItems(rawItems, previousFirstSeen, builtAt) {
+    const firstSeen = {};
+    for (const item of rawItems) {
+        if (hasUsableDate(item, builtAt)) {
+            continue;
+        }
+        const key = canonicalLink(item.link);
+        firstSeen[key] = previousFirstSeen[key] ?? utcDatetimeText(builtAt);
+    }
+    return firstSeen;
 }
 
 function keepNewestOfEachGroup(candidates, groupKeyOf) {
@@ -109,25 +128,39 @@ function linkGroupKey(candidate) {
 }
 
 function guidGroupKey(candidate) {
-    if (candidate.item.guid === "") {
+    if (candidate.item === undefined || candidate.item.guid === "") {
         return "";
     }
     return `${candidate.feedIndex}\n${candidate.item.guid}`;
 }
 
-export function selectSiteEntries({ feeds, rawItemsByFeed, builtAt }) {
+function siteEntryOf(candidate) {
+    if (candidate.previousEntry !== undefined) {
+        return { ...candidate.previousEntry, source: candidate.source, icon: "" };
+    }
+    return {
+        key: candidate.key,
+        title: toPlainText(candidate.item.title),
+        link: candidate.item.link,
+        source: candidate.source,
+        published: utcDatetimeText(candidate.published),
+        preview: previewOf(candidate.item),
+        icon: "",
+    };
+}
+
+export function selectSiteEntries({ feeds, rawItemsByFeed, previousEntriesByFeed = [], firstSeenByFeed = [], builtAt }) {
     const candidates = [];
     feeds.forEach((feed, feedIndex) => {
+        const firstSeen = firstSeenByFeed[feedIndex] ?? {};
         for (const item of rawItemsByFeed[feedIndex]) {
-            const published = publishedOrBuildTime(item, builtAt);
-            candidates.push({
-                item,
-                feedIndex,
-                source: feed.name,
-                key: canonicalLink(item.link),
-                published,
-                publishedTime: published.getTime(),
-            });
+            const key = canonicalLink(item.link);
+            const published = publishedOrFirstSeen(item, firstSeen[key], builtAt);
+            candidates.push({ item, feedIndex, source: feed.name, key, published, publishedTime: published.getTime() });
+        }
+        for (const previousEntry of previousEntriesByFeed[feedIndex] ?? []) {
+            const published = new Date(previousEntry.published);
+            candidates.push({ previousEntry, feedIndex, source: feed.name, key: previousEntry.key, published, publishedTime: published.getTime() });
         }
     });
     const uniqueCandidates = keepNewestOfEachGroup(keepNewestOfEachGroup(candidates, linkGroupKey), guidGroupKey);
@@ -140,13 +173,5 @@ export function selectSiteEntries({ feeds, rawItemsByFeed, builtAt }) {
     }
     selectedEntries.sort(newestFirst);
 
-    return selectedEntries.map((entry) => ({
-        key: entry.key,
-        title: toPlainText(entry.item.title),
-        link: entry.item.link,
-        source: entry.source,
-        published: utcDatetimeText(entry.published),
-        preview: previewOf(entry.item),
-        icon: "",
-    }));
+    return selectedEntries.map(siteEntryOf);
 }

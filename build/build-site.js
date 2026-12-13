@@ -3,7 +3,8 @@ import { parseArgs } from "node:util";
 import { fetchFeed, fetchSiteIcon } from "./fetch-feeds.js";
 import { parseFeedBody } from "./parse-feed.js";
 import { readFeedList } from "./read-feed-list.js";
-import { selectSiteEntries } from "./select-entries.js";
+import { firstSeenOfUndatedItems, selectSiteEntries } from "./select-entries.js";
+import { readStateFile, writeStateFile } from "./state-file.js";
 import { siteHomeUrl } from "./web-url.js";
 import { copyWebFiles, writeSiteIcons, writeSitePages } from "./write-site-pages.js";
 import { utcDatetimeText } from "../web/js/format.js";
@@ -16,27 +17,56 @@ function failureListText(failures, feedCount) {
     return `${failures.length} of ${feedCount} feeds failed:\n${lines.join("\n")}`;
 }
 
-async function readAllFeeds(feeds) {
-    const responses = await Promise.all(feeds.map(fetchFeed));
-    const rawItemsByFeed = [];
-    const failures = [];
-    for (const response of responses) {
-        let items = [];
-        if (response.status === "ok") {
-            try {
-                items = parseFeedBody(response.body);
-            } catch (error) {
-                failures.push({ feed: response.feed, reason: error.message });
-            }
-        } else {
-            failures.push({ feed: response.feed, reason: response.reason });
-        }
-        rawItemsByFeed.push(items);
+function feedResultOf(response) {
+    if (response.status !== "ok") {
+        return { ...response, items: [] };
     }
+    let items = [];
+    try {
+        items = parseFeedBody(response.body);
+    } catch (error) {
+        return { feed: response.feed, status: "failed", reason: error.message, items: [] };
+    }
+    if (items.length === 0) {
+        return { feed: response.feed, status: "failed", reason: "no items", items: [] };
+    }
+    return { feed: response.feed, status: "ok", etag: response.etag, lastModified: response.lastModified, items };
+}
+
+function failuresOf(feedResults) {
+    return feedResults.filter((feedResult) => feedResult.status === "failed").map((feedResult) => ({ feed: feedResult.feed, reason: feedResult.reason }));
+}
+
+async function readAllFeeds({ feeds, feedStates, feedTimeoutMilliseconds }) {
+    const responses = await Promise.all(feeds.map((feed) => fetchFeed(feed, { feedState: feedStates[feed.url], timeoutMilliseconds: feedTimeoutMilliseconds })));
+    const feedResults = responses.map(feedResultOf);
+    const failures = failuresOf(feedResults);
     if (failures.length === feeds.length) {
         throw new Error(failureListText(failures, feeds.length));
     }
-    return { rawItemsByFeed, failures };
+    let downloadedByteCount = 0;
+    for (const response of responses) {
+        if (response.status === "ok") {
+            downloadedByteCount += response.body.length;
+        }
+    }
+    return { feedResults, downloadedByteCount };
+}
+
+function stateEntryOf(entry) {
+    return { key: entry.key, title: entry.title, link: entry.link, published: entry.published, preview: entry.preview };
+}
+
+function newestFeedEntries({ feed, items, firstSeen, builtAt }) {
+    return selectSiteEntries({ feeds: [feed], rawItemsByFeed: [items], firstSeenByFeed: [firstSeen], builtAt }).map(stateEntryOf);
+}
+
+function nextFeedState({ feedResult, previousFeedState, firstSeen, entries }) {
+    if (feedResult.status === "ok") {
+        return { etag: feedResult.etag, lastModified: feedResult.lastModified, firstSeen, entries };
+    }
+    const previous = { etag: null, lastModified: null, ...previousFeedState };
+    return { etag: previous.etag, lastModified: previous.lastModified, firstSeen, entries };
 }
 
 async function addSiteIcons({ entries, fetchIcon, outputDirectory }) {
@@ -52,37 +82,89 @@ async function addSiteIcons({ entries, fetchIcon, outputDirectory }) {
     return { siteCount: homeUrls.length, iconCount: iconPathByHomeUrl.size };
 }
 
-export async function buildSite({ feedListPath, builtAt, outputDirectory, fetchIcon = fetchSiteIcon }) {
+export async function buildSite({ feedListPath, builtAt, outputDirectory, fetchIcon = fetchSiteIcon, statePath, feedTimeoutMilliseconds = 10_000 }) {
     const feeds = await readFeedList(feedListPath);
-    const { rawItemsByFeed, failures } = await readAllFeeds(feeds);
-    const entries = selectSiteEntries({ feeds, rawItemsByFeed, builtAt });
+    let previousFeedStates = {};
+    if (statePath !== undefined) {
+        previousFeedStates = await readStateFile(statePath);
+    }
+    const { feedResults, downloadedByteCount } = await readAllFeeds({ feeds, feedStates: previousFeedStates, feedTimeoutMilliseconds });
+
+    const previousEntriesByFeed = [];
+    const firstSeenByFeed = [];
+    const feedStates = {};
+    for (const feedResult of feedResults) {
+        const { feed } = feedResult;
+        const previousFeedState = previousFeedStates[feed.url];
+        let firstSeen = previousFeedState?.firstSeen ?? {};
+        let entries = previousFeedState?.entries ?? [];
+        if (feedResult.status === "ok") {
+            firstSeen = firstSeenOfUndatedItems(feedResult.items, firstSeen, builtAt);
+            entries = newestFeedEntries({ feed, items: feedResult.items, firstSeen, builtAt });
+            previousEntriesByFeed.push([]);
+        } else {
+            previousEntriesByFeed.push(entries);
+        }
+        firstSeenByFeed.push(firstSeen);
+        feedStates[feed.url] = nextFeedState({ feedResult, previousFeedState, firstSeen, entries });
+    }
+
+    const rawItemsByFeed = feedResults.map((feedResult) => feedResult.items);
+    const entries = selectSiteEntries({ feeds, rawItemsByFeed, previousEntriesByFeed, firstSeenByFeed, builtAt });
     const { siteCount, iconCount } = await addSiteIcons({ entries, fetchIcon, outputDirectory });
-    await writeSitePages({ entries, builtAt, feedCount: feeds.length, outputDirectory });
+    const failures = failuresOf(feedResults);
+    const siteFailures = failures.map((failure) => ({ name: failure.feed.name, url: failure.feed.url, reason: failure.reason }));
+    await writeSitePages({ entries, builtAt, feedCount: feeds.length, failures: siteFailures, outputDirectory });
     await copyWebFiles({ webDirectory: repositoryWebDirectory, outputDirectory });
-    return { feeds, rawItemsByFeed, failures, entryCount: entries.length, siteCount, iconCount };
+    if (statePath !== undefined) {
+        await writeStateFile(statePath, feedStates);
+    }
+    return { feedResults, failures, downloadedByteCount, entryCount: entries.length, siteCount, iconCount };
+}
+
+function feedLogLine(feedResult) {
+    switch (feedResult.status) {
+        case "ok": {
+            return `${feedResult.feed.name}: ${feedResult.items.length} items`;
+        }
+        case "notModified": {
+            return `${feedResult.feed.name}: not modified`;
+        }
+        default: {
+            return `${feedResult.feed.name}: failed, ${feedResult.reason}`;
+        }
+    }
 }
 
 async function runFromCommandLine() {
     const { values: options } = parseArgs({
         options: {
             output: { type: "string" },
+            state: { type: "string" },
         },
     });
     if (options.output === undefined) {
-        console.error("usage: node build/build-site.js --output <folder>");
+        console.error("usage: node build/build-site.js --output <folder> [--state <file>]");
         process.exit(2);
     }
 
     const builtAt = new Date();
     try {
-        const { feeds, rawItemsByFeed, failures, entryCount, siteCount, iconCount } = await buildSite({ feedListPath: repositoryFeedListPath, builtAt, outputDirectory: options.output });
-        feeds.forEach((feed, feedIndex) => {
-            console.log(`${feed.name}: ${rawItemsByFeed[feedIndex].length} items`);
+        const { feedResults, failures, downloadedByteCount, entryCount, siteCount, iconCount } = await buildSite({
+            feedListPath: repositoryFeedListPath,
+            builtAt,
+            outputDirectory: options.output,
+            statePath: options.state,
         });
-        console.log(`read ${feeds.length} feeds, ${failures.length} failed`);
-        if (failures.length > 0) {
-            console.log(failureListText(failures, feeds.length));
+        for (const feedResult of feedResults) {
+            console.log(feedLogLine(feedResult));
         }
+        const notModifiedCount = feedResults.filter((feedResult) => feedResult.status === "notModified").length;
+        console.log(`read ${feedResults.length} feeds, ${notModifiedCount} not modified, ${failures.length} failed`);
+        if (failures.length > 0) {
+            console.log(failureListText(failures, feedResults.length));
+        }
+        console.log(`downloaded ${downloadedByteCount} bytes of feeds`);
         console.log(`icons for ${iconCount} of ${siteCount} sites`);
         console.log(`wrote ${entryCount} entries to ${options.output} at ${utcDatetimeText(builtAt)}`);
     } catch (error) {

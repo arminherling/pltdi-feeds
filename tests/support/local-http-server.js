@@ -7,6 +7,7 @@ export async function startLocalHttpServer(handleRequest) {
     return {
         url: `http://127.0.0.1:${port}`,
         close() {
+            server.closeAllConnections();
             return new Promise((resolve) => server.close(resolve));
         },
     };

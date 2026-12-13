@@ -2,7 +2,12 @@ import { DomUtils, parseDocument } from "htmlparser2";
 
 const requestHeaders = { "User-Agent": "pltdi-feeds (+https://github.com/arminherling/pltdi-feeds)" };
 
-function failureReason(error) {
+const feedByteLimit = 8 * 1024 * 1024;
+
+function failureReason(error, timeoutMilliseconds) {
+    if (error.name === "TimeoutError") {
+        return `timeout after ${timeoutMilliseconds / 1000} s`;
+    }
     let innermostError = error;
     while (innermostError.cause instanceof Error) {
         innermostError = innermostError.cause;
@@ -13,19 +18,54 @@ function failureReason(error) {
     return innermostError.message;
 }
 
-export async function fetchFeed(feed) {
+async function readBodyWithin(response, byteLimit) {
+    const chunks = [];
+    let byteCount = 0;
+    for await (const chunk of response.body) {
+        byteCount += chunk.length;
+        if (byteCount > byteLimit) {
+            return null;
+        }
+        chunks.push(chunk);
+    }
+    return Buffer.concat(chunks);
+}
+
+function conditionalHeaders(feedState) {
+    const headers = { ...requestHeaders };
+    if (feedState === undefined) {
+        return headers;
+    }
+    if (feedState.etag !== null) {
+        headers["If-None-Match"] = feedState.etag;
+    }
+    if (feedState.lastModified !== null) {
+        headers["If-Modified-Since"] = feedState.lastModified;
+    }
+    return headers;
+}
+
+export async function fetchFeed(feed, { feedState, timeoutMilliseconds = 10_000 } = {}) {
     let response;
+    let body;
     try {
-        response = await fetch(feed.url, { headers: requestHeaders });
+        response = await fetch(feed.url, { headers: conditionalHeaders(feedState), signal: AbortSignal.timeout(timeoutMilliseconds) });
+        if (response.status === 304) {
+            await response.body?.cancel();
+            return { feed, status: "notModified" };
+        }
+        if (!response.ok) {
+            await response.body?.cancel();
+            return { feed, status: "failed", reason: `HTTP ${response.status}` };
+        }
+        body = await readBodyWithin(response, feedByteLimit);
     } catch (error) {
-        return { feed, status: "failed", reason: failureReason(error) };
+        return { feed, status: "failed", reason: failureReason(error, timeoutMilliseconds) };
     }
-    if (!response.ok) {
-        await response.body?.cancel();
-        return { feed, status: "failed", reason: `HTTP ${response.status}` };
+    if (body === null) {
+        return { feed, status: "failed", reason: "larger than 8 MB" };
     }
-    const body = Buffer.from(await response.arrayBuffer());
-    return { feed, status: "ok", body };
+    return { feed, status: "ok", body, etag: response.headers.get("etag"), lastModified: response.headers.get("last-modified") };
 }
 
 const iconTimeoutMilliseconds = 10_000;

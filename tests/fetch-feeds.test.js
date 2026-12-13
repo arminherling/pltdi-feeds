@@ -105,3 +105,18 @@ test("the feed request and the icon requests send the user agent with the repo u
     const userAgent = "pltdi-feeds (+https://github.com/arminherling/pltdi-feeds)";
     assert.deepEqual(userAgentByPath, { "/feed.xml": userAgent, "/": userAgent, "/favicon.ico": userAgent });
 });
+
+test("a body larger than 8 MB is a failure for that feed", async () => {
+    const server = await startLocalHttpServer((request, response) => {
+        response.writeHead(200, { "Content-Type": "application/xml" });
+        response.end(Buffer.alloc(8 * 1024 * 1024 + 1, " "));
+    });
+
+    try {
+        const result = await fetchFeed({ name: "Large", url: `${server.url}/large.xml` });
+
+        assert.deepEqual([result.status, result.reason], ["failed", "larger than 8 MB"]);
+    } finally {
+        await server.close();
+    }
+});

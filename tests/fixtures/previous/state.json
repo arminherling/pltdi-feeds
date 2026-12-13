@@ -1,0 +1,55 @@
+{
+  "feeds": {
+    "http://feed-server/caracal.rss": {
+      "etag": "\"caracal-1\"",
+      "lastModified": "Wed, 09 Dec 2026 13:00:00 GMT",
+      "firstSeen": {},
+      "entries": [
+        {
+          "key": "caracal-lang.org/blog/previous-one",
+          "title": "previous Caracal entry one",
+          "link": "https://caracal-lang.org/blog/previous-one/",
+          "published": "2026-12-05T10:00:00Z",
+          "preview": "The first entry of the Caracal blog in the previous build."
+        },
+        {
+          "key": "caracal-lang.org/blog/previous-two",
+          "title": "previous Caracal entry two",
+          "link": "https://caracal-lang.org/blog/previous-two/",
+          "published": "2026-12-04T10:00:00Z",
+          "preview": ""
+        }
+      ]
+    },
+    "http://feed-server/rust.atom": {
+      "etag": "\"rust-1\"",
+      "lastModified": "Wed, 09 Dec 2026 12:00:00 GMT",
+      "firstSeen": {},
+      "entries": [
+        {
+          "key": "blog.rust-lang.org/previous-entry",
+          "title": "previous Rust entry",
+          "link": "https://blog.rust-lang.org/previous-entry/",
+          "published": "2026-12-06T10:00:00Z",
+          "preview": ""
+        }
+      ]
+    },
+    "http://feed-server/dates.rss": {
+      "etag": null,
+      "lastModified": null,
+      "firstSeen": {
+        "example.com/no-date": "2026-12-08T00:00:00Z"
+      },
+      "entries": [
+        {
+          "key": "example.com/no-date",
+          "title": "no date",
+          "link": "https://example.com/no-date",
+          "published": "2026-12-08T00:00:00Z",
+          "preview": ""
+        }
+      ]
+    }
+  }
+}

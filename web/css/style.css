@@ -11,6 +11,7 @@
     --border: #2a2e36;
     --border-strong: #3a3f49;
     --accent: #e8834a;
+    --failure: #e58b76;
 
     --content-width: 1080px;
     --font-body: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
@@ -254,6 +255,21 @@ a:hover {
 
 .site-footer-inner p {
     margin: 0;
+}
+
+.failure-box {
+    max-width: 840px;
+    margin: 12px auto 0;
+    padding: 8px 12px;
+    border: 1px solid var(--failure);
+    border-radius: 4px;
+    color: var(--failure);
+    text-align: left;
+}
+
+.failure-box ul {
+    margin: 4px 0;
+    padding-left: 20px;
 }
 
 /* phone width */

@@ -35,10 +35,10 @@ function numberedRanksAndTitles(first, last) {
     return ranksAndTitles;
 }
 
-async function writeAndReadSitePages({ entries = [], feedCount = 1 } = {}) {
+async function writeAndReadSitePages({ entries = [], feedCount = 1, failures = [] } = {}) {
     const outputDirectory = await mkdtemp(join(tmpdir(), "pltdi-feeds-"));
     try {
-        await writeSitePages({ entries, builtAt, feedCount, outputDirectory });
+        await writeSitePages({ entries, builtAt, feedCount, failures, outputDirectory });
         const pages = {};
         for (const fileName of await readdir(outputDirectory)) {
             pages[fileName] = await readFile(join(outputDirectory, fileName), "utf8");
@@ -226,7 +226,7 @@ test("entries json has the build time, the feed count and every entry", async ()
     const pages = await writeAndReadSitePages({ entries, feedCount: 17 });
     assert.ok(pages["entries.json"] !== undefined, "the build wrote no entries.json");
 
-    assert.deepEqual(JSON.parse(pages["entries.json"]), { builtAt: builtAtText, feedCount: 17, entries });
+    assert.deepEqual(JSON.parse(pages["entries.json"]), { builtAt: builtAtText, feedCount: 17, failures: [], entries });
 });
 
 test("the index page has the first 30 entries and a More link to page 2", async () => {
@@ -267,4 +267,24 @@ test("entries added by More have the same markup as page 2", async () => {
     assert.equal(action.kind, "addEntries");
     assert.equal(action.entryMarkup, page2.match(/<ol class="entry-list">\n([\s\S]*?)\n<\/ol>/)[1]);
     assert.equal(action.moreAreaMarkup, page2.match(/<p class="more-area">[\s\S]*?<\/p>/)[0]);
+});
+
+test("the footer shows each failed feed with its reason", async () => {
+    const llvmFailure = { name: "LLVM blog", url: "https://blog.llvm.org/index.xml", reason: "HTTP 503" };
+    const odinFailure = { name: "Odin newsletter", url: "https://odin-lang.org/news/index.xml", reason: "timeout after 10 s" };
+
+    const pagesWithoutFailure = await writeAndReadSitePages({ entries: oneEntry });
+    const pagesWithOneFailure = await writeAndReadSitePages({ entries: oneEntry, failures: [llvmFailure] });
+    const pagesWithTwoFailures = await writeAndReadSitePages({ entries: oneEntry, failures: [llvmFailure, odinFailure] });
+
+    assert.doesNotMatch(plainText(findElements(pagesWithoutFailure["index.html"], "footer")[0]), /failed/);
+    assert.match(
+        plainText(findElements(pagesWithOneFailure["index.html"], "footer")[0]),
+        /1 feed failed in this build: blog\.llvm\.org\/index\.xml \(HTTP 503\)\. Its entries are from the build before\.$/,
+    );
+    assert.match(
+        plainText(findElements(pagesWithTwoFailures["404.html"], "footer")[0]),
+        /2 feeds failed in this build: blog\.llvm\.org\/index\.xml \(HTTP 503\) odin-lang\.org\/news\/index\.xml \(timeout after 10 s\) Their entries are from the build before\.$/,
+    );
+    assert.deepEqual(JSON.parse(pagesWithTwoFailures["entries.json"]).failures, [llvmFailure, odinFailure]);
 });
