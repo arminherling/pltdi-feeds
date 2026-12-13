@@ -3,6 +3,8 @@
     "https://caracal-lang.org/blog/feed.xml": {
       "etag": "W/\"6ade06dc-9fe\"",
       "lastModified": "Sun, 25 Oct 2026 13:40:44 GMT",
+      "siteUrl": null,
+      "failingSince": null,
       "firstSeen": {},
       "entries": [
         {
@@ -45,6 +47,8 @@
     "https://blog.sigplan.org/feed/": {
       "etag": "\"1294d25350060a5475dfba0cb34c2de7\"",
       "lastModified": "Tue, 17 Nov 2026 09:00:55 GMT",
+      "siteUrl": null,
+      "failingSince": null,
       "firstSeen": {},
       "entries": [
         {
@@ -85,8 +89,10 @@
       ]
     },
     "https://blog.llvm.org/index.xml": {
-      "etag": "W/\"6b16e409-4067b2\"",
-      "lastModified": "Mon, 07 Dec 2026 16:51:21 GMT",
+      "etag": "W/\"6b16e408-4067b2\"",
+      "lastModified": "Mon, 07 Dec 2026 16:51:20 GMT",
+      "siteUrl": "https://blog.llvm.org/",
+      "failingSince": null,
       "firstSeen": {},
       "entries": [
         {
@@ -127,8 +133,10 @@
       ]
     },
     "https://blog.rust-lang.org/feed.xml": {
-      "etag": "W/\"6b1b0ce3-28625\"",
-      "lastModified": "Thu, 10 Dec 2026 20:34:43 GMT",
+      "etag": "W/\"6b1b0cd8-28625\"",
+      "lastModified": "Thu, 10 Dec 2026 20:34:32 GMT",
+      "siteUrl": "https://blog.rust-lang.org/",
+      "failingSince": null,
       "firstSeen": {},
       "entries": [
         {
@@ -171,6 +179,8 @@
     "https://go.dev/blog/feed.atom": {
       "etag": null,
       "lastModified": null,
+      "siteUrl": null,
+      "failingSince": null,
       "firstSeen": {},
       "entries": [
         {
@@ -211,8 +221,10 @@
       ]
     },
     "https://www.swift.org/atom.xml": {
-      "etag": "\"961e5-66276805549c0\"",
-      "lastModified": "Sat, 12 Dec 2026 21:29:19 GMT",
+      "etag": "\"961e5-6627895cb7340\"",
+      "lastModified": "Sat, 12 Dec 2026 23:58:29 GMT",
+      "siteUrl": null,
+      "failingSince": null,
       "firstSeen": {},
       "entries": [
         {
@@ -255,6 +267,8 @@
     "https://ocaml.org/feed.xml": {
       "etag": null,
       "lastModified": null,
+      "siteUrl": null,
+      "failingSince": null,
       "firstSeen": {},
       "entries": [
         {
@@ -297,6 +311,8 @@
     "https://ziglang.org/news/index.xml": {
       "etag": "W/\"6b1de184-21a5\"",
       "lastModified": "Sun, 13 Dec 2026 00:06:28 GMT",
+      "siteUrl": null,
+      "failingSince": null,
       "firstSeen": {},
       "entries": [
         {
@@ -339,6 +355,8 @@
     "https://odin-lang.org/categories/newsletter/index.xml": {
       "etag": "W/\"6b16a662-2479\"",
       "lastModified": "Mon, 07 Dec 2026 12:28:18 GMT",
+      "siteUrl": null,
+      "failingSince": null,
       "firstSeen": {},
       "entries": [
         {
@@ -381,6 +399,8 @@
     "https://gleam.run/feed.xml": {
       "etag": "W/\"6b1d5b9a-611e1\"",
       "lastModified": "Sat, 12 Dec 2026 14:35:06 GMT",
+      "siteUrl": null,
+      "failingSince": null,
       "firstSeen": {},
       "entries": [
         {
@@ -423,6 +443,8 @@
     "https://bernsteinbear.com/feed.xml": {
       "etag": "W/\"6b1d9bc5-54580\"",
       "lastModified": "Sat, 12 Dec 2026 19:08:53 GMT",
+      "siteUrl": null,
+      "failingSince": null,
       "firstSeen": {},
       "entries": [
         {
@@ -465,6 +487,8 @@
     "https://journal.stuffwithstuff.com/rss.xml": {
       "etag": null,
       "lastModified": "Sat, 14 Feb 2026 20:03:19 GMT",
+      "siteUrl": null,
+      "failingSince": null,
       "firstSeen": {},
       "entries": [
         {
@@ -507,6 +531,8 @@
     "https://www.ruby-lang.org/en/feeds/news.rss": {
       "etag": "W/\"6b1a920c-1c6bc\"",
       "lastModified": "Thu, 10 Dec 2026 11:50:36 GMT",
+      "siteUrl": null,
+      "failingSince": null,
       "firstSeen": {},
       "entries": [
         {
@@ -549,6 +575,8 @@
     "https://blog.python.org/rss.xml": {
       "etag": "W/\"6b182c30-5fe1\"",
       "lastModified": "Tue, 08 Dec 2026 16:11:28 GMT",
+      "siteUrl": null,
+      "failingSince": null,
       "firstSeen": {},
       "entries": [
         {
@@ -591,6 +619,8 @@
     "https://crystal-lang.org/feed.xml": {
       "etag": "W/\"be87fa28cbcee8273fc0f656c2c50d62\"",
       "lastModified": "Wed, 02 Dec 2026 11:18:05 GMT",
+      "siteUrl": null,
+      "failingSince": null,
       "firstSeen": {},
       "entries": [
         {
@@ -633,6 +663,8 @@
     "https://blog.dlang.org/feed.xml": {
       "etag": "W/\"6a7ad4ad-5a0ed\"",
       "lastModified": "Tue, 11 Aug 2026 07:52:13 GMT",
+      "siteUrl": null,
+      "failingSince": null,
       "firstSeen": {},
       "entries": [
         {
