@@ -5,7 +5,8 @@ import { relativeTime, utcDatetimeText, utcMinuteText } from "../web/js/format.j
 
 const siteName = "PLTDI Feeds";
 const sitePath = "/pltdi-feeds/";
-const feedListUrl = "https://github.com/arminherling/pltdi-feeds/blob/main/feeds.json";
+const repositoryUrl = "https://github.com/arminherling/pltdi-feeds";
+const feedListUrl = `${repositoryUrl}/blob/main/feeds.json`;
 
 function countText(count, singular, plural) {
     if (count === 1) {
@@ -29,7 +30,7 @@ function renderHeader({ linkPrefix, currentPage, builtAt }) {
 <a class="site-name" href="${linkPrefix}index.html"><img src="${linkPrefix}favicon.svg" alt="" width="18" height="18">${siteName}</a>
 <nav class="site-navigation" aria-label="Main">
 ${renderNavigationLink("latest", `${linkPrefix}index.html`, currentPage === "latest")}
-${renderNavigationLink("by source", `${linkPrefix}sources.html`, currentPage === "sources")}
+${renderNavigationLink("sources", `${linkPrefix}sources.html`, currentPage === "sources")}
 ${renderNavigationLink("feeds.json", feedListUrl, false)}
 </nav>
 <p class="site-updated">updated <time class="site-age" datetime="${utcDatetimeText(builtAt)}" title="${utcMinuteText(builtAt)}">${relativeTime(builtAt, builtAt)}</time></p>
@@ -151,7 +152,7 @@ function renderSource(source) {
 
 function renderSourcesPage({ sources, builtAt, feedCount, failures }) {
     const mainMarkup = `<h1 class="page-title">Sources</h1>
-<p class="sources-intro">${countText(sources.length, "feed", "feeds")}. Edit <a href="${feedListUrl}">feeds.json on GitHub</a> to add or remove one.</p>
+<p class="sources-intro">${countText(sources.length, "feed", "feeds")}. To suggest a feed, <a href="${repositoryUrl}/issues/new">open an issue</a> or <a href="${repositoryUrl}/edit/main/feeds.json">pull request</a> on GitHub.</p>
 <ul class="source-list">
 ${sources.map(renderSource).join("\n")}
 </ul>`;

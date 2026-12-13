@@ -322,7 +322,12 @@ test("the sources page lists every feed in its order with its entry count and st
     assert.ok(sourcesPage !== undefined, "the build wrote no sources.html");
 
     assert.equal(plainText(findElements(sourcesPage, "h1")[0]), "Sources");
-    assert.equal(plainText(findElements(sourcesPage, "main")[0].children.find((node) => node.name === "p")), "2 feeds. Edit feeds.json on GitHub to add or remove one.");
+    const intro = findElements(sourcesPage, "main")[0].children.find((node) => node.name === "p");
+    assert.equal(plainText(intro), "2 feeds. To suggest a feed, open an issue or pull request on GitHub.");
+    assert.deepEqual(DomUtils.getElementsByTagName("a", intro).map((link) => link.attribs.href), [
+        "https://github.com/arminherling/pltdi-feeds/issues/new",
+        "https://github.com/arminherling/pltdi-feeds/edit/main/feeds.json",
+    ]);
     assert.deepEqual(sourceItems(sourcesPage).map(sourceItemText), [
         "Caracal Blog 5 entries caracal-lang.org/blog/feed.xml OK",
         "LLVM blog 1 entry blog.llvm.org/index.xml failing since 2026-12-09 13:31 UTC: HTTP 503",
@@ -336,9 +341,9 @@ test("the name of a feed links to its site and falls back to the feed url", asyn
     assert.deepEqual(nameTargets, ["https://caracal-lang.org/blog/", "https://blog.llvm.org/index.xml"]);
 });
 
-test("the sources page marks by source as the current page", async () => {
+test("the sources page marks sources as the current page", async () => {
     const pages = await writeAndReadSitePages({ sources: [caracalSource] });
 
     const currentLinks = findElements(pages["sources.html"], "a").filter((link) => link.attribs["aria-current"] === "page");
-    assert.deepEqual(currentLinks.map(plainText), ["by source"]);
+    assert.deepEqual(currentLinks.map(plainText), ["sources"]);
 });
