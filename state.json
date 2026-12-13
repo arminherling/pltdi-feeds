@@ -1,0 +1,676 @@
+{
+  "feeds": {
+    "https://caracal-lang.org/blog/feed.xml": {
+      "etag": "W/\"6ade06dc-9fe\"",
+      "lastModified": "Sun, 25 Oct 2026 13:40:44 GMT",
+      "firstSeen": {},
+      "entries": [
+        {
+          "key": "caracal-lang.org/blog/devlog-5-three-ish-years-of-caracal",
+          "title": "Devlog #5 Three-ish years of Caracal",
+          "link": "https://caracal-lang.org/blog/devlog-5-three-ish-years-of-caracal/",
+          "published": "2026-08-02T00:00:00Z",
+          "preview": "Caracal turns three-ish"
+        },
+        {
+          "key": "caracal-lang.org/blog/devlog-4-error-reports-and-the-ir-layer",
+          "title": "Devlog #4 Error reports and the IR layer",
+          "link": "https://caracal-lang.org/blog/devlog-4-error-reports-and-the-ir-layer/",
+          "published": "2026-05-31T00:00:00Z",
+          "preview": "Progress on compiler diagnostics and the new IR layer."
+        },
+        {
+          "key": "caracal-lang.org/blog/devlog-3-types",
+          "title": "Devlog #3 Types",
+          "link": "https://caracal-lang.org/blog/devlog-3-types/",
+          "published": "2026-05-03T00:00:00Z",
+          "preview": "Progress on types, fixing order-independent declarations and whats next."
+        },
+        {
+          "key": "caracal-lang.org/blog/devlog-2-side-quest",
+          "title": "Devlog #2 Side quest",
+          "link": "https://caracal-lang.org/blog/devlog-2-side-quest/",
+          "published": "2026-03-17T00:00:00Z",
+          "preview": "Progress on Caracal and a weekend side quest."
+        },
+        {
+          "key": "caracal-lang.org/blog/devlog-1-hello-world",
+          "title": "Devlog #1 Hello World",
+          "link": "https://caracal-lang.org/blog/devlog-1-hello-world/",
+          "published": "2026-03-05T00:00:00Z",
+          "preview": "The first devlog for Caracal, covering goals, current progress, and next milestones."
+        }
+      ]
+    },
+    "https://blog.sigplan.org/feed/": {
+      "etag": "\"1294d25350060a5475dfba0cb34c2de7\"",
+      "lastModified": "Tue, 17 Nov 2026 09:00:55 GMT",
+      "firstSeen": {},
+      "entries": [
+        {
+          "key": "blog.sigplan.org/2026/11/17/whats-going-on-with-program-verification",
+          "title": "What’s going on with program verification?",
+          "link": "https://blog.sigplan.org/2026/11/17/whats-going-on-with-program-verification/",
+          "published": "2026-11-17T09:00:55Z",
+          "preview": "Five years ago, as a software engineer at Facebook, I worked on a small project to formally verify the interprocess communication of a new microkernel. We hoped that the project’s success would bootstrap further efforts to verify core infrastructure within the company. While the higher-ups were impressed by the bugs…"
+        },
+        {
+          "key": "blog.sigplan.org/2026/10/01/equality-saturation-an-incomplete-project",
+          "title": "Equality Saturation: An “Incomplete” Project",
+          "link": "https://blog.sigplan.org/2026/10/01/equality-saturation-an-incomplete-project/",
+          "published": "2026-10-01T09:00:54Z",
+          "preview": "Equality saturation is a program optimization technique built around storing and rewriting large equivalence classes of programs in a data structure called an e-graph. It was invented by Tate et al. in POPL 2009. Our paper at POPL 2021, “egg: Fast and Extensible Equality Saturation”, generated a lot of interest in the…"
+        },
+        {
+          "key": "blog.sigplan.org/2026/07/20/sigplan-budget",
+          "title": "How the SIGPLAN Budget Works",
+          "link": "https://blog.sigplan.org/2026/07/20/sigplan-budget/",
+          "published": "2026-07-20T13:00:04Z",
+          "preview": "SIGPLAN runs on a simple arithmetic: around $2M USD a year in conference registration income from POPL, PLDI, ICFP, and SPLASH/OOPSLA must cover the conferences themselves, some $300K in annual community support (PLMW, PAC travel funding, summer schools, and awards), and new student presenter travel grants — all while…"
+        },
+        {
+          "key": "blog.sigplan.org/2026/05/15/the-transformation-of-documents-repositories-are-the-new-unit-of-knowledge-work",
+          "title": "The Transformation of Documents: Repositories Are the New Unit of Knowledge Work",
+          "link": "https://blog.sigplan.org/2026/05/15/the-transformation-of-documents-repositories-are-the-new-unit-of-knowledge-work/",
+          "published": "2026-05-15T15:30:25Z",
+          "preview": "How will documents evolve when AI agents become ubiquitous? In a world of AI agents, does the repository become the source of truth—where humans declare intent, agents turn it into executable artifacts, and documents represent a targeted view of something more powerful?"
+        },
+        {
+          "key": "blog.sigplan.org/2026/04/21/repositories-are-human-agent-knowledge-factories",
+          "title": "Repositories Are Human/Agent Knowledge Factories",
+          "link": "https://blog.sigplan.org/2026/04/21/repositories-are-human-agent-knowledge-factories/",
+          "published": "2026-04-21T09:00:48Z",
+          "preview": "Repositories aren’t where code lives anymore—they’re where **knowledge is manufactured**. And increasingly, it’s not humans doing the work—it’s agents, with humans supervising the factory."
+        }
+      ]
+    },
+    "https://blog.llvm.org/index.xml": {
+      "etag": "W/\"6b16e409-4067b2\"",
+      "lastModified": "Mon, 07 Dec 2026 16:51:21 GMT",
+      "firstSeen": {},
+      "entries": [
+        {
+          "key": "blog.llvm.org/posts/2026-11-09-gsoc-upstreaming-fbounds-safety",
+          "title": "GSoC 2026: Upstreaming -fbounds-safety",
+          "link": "https://blog.llvm.org/posts/2026-11-09-gsoc-upstreaming-fbounds-safety/",
+          "published": "2026-12-07T00:00:00Z",
+          "preview": "Hi, I’m Mohammed Ashraf. For Google Summer of Code 2026, I worked on upstreamingparts of -fbounds-safety from Apple’s Swift fork of LLVM into mainline Clang.My mentors were Yeoul Na,Dan Liew andHenrik G. Olsson. My work covered the parsing infrastructure for bounds attributes, sharedvalidation, and support for the…"
+        },
+        {
+          "key": "blog.llvm.org/posts/2026-gsoc-cir-offload-merge",
+          "title": "GSoC 2026: Merging Host and Device ClangIR for Cross-Boundary CUDA/HIP Optimization",
+          "link": "https://blog.llvm.org/posts/2026-gsoc-cir-offload-merge/",
+          "published": "2026-11-30T00:00:00Z",
+          "preview": "Hi, I’m David Rivera, a third-year computer science undergrad at Ontario Tech University in Canada. For Google Summer of Code 2026 I worked on the Host-Device CIR Combine Pipeline, mentored by Konstantinos Parasyris (Dinos) and Joseph Huber. I started contributing to ClangIR for the love of the game: I wanted to…"
+        },
+        {
+          "key": "blog.llvm.org/posts/2026-08-23-gsoc-llvm-advisor-remarks",
+          "title": "GSoC 2026: llvm-advisor - Optimization Remarks & Visualizations",
+          "link": "https://blog.llvm.org/posts/2026-08-23-gsoc-llvm-advisor-remarks/",
+          "published": "2026-11-23T00:00:00Z",
+          "preview": "This summer I worked on llvm-advisor, LLVM’s web-based compiler advisor, aspart of Google Summer of Code 2026. llvm-advisor was started during last year’sGSoC by Miguel Cárdenas,and this year I extended it with optimization-remarks storage, search, heatmap,Code Explorer, PGO hotness, and snapshot diff. The goal was to…"
+        },
+        {
+          "key": "blog.llvm.org/posts/2026-09-07-gsoc-add-fortran-support-to-lldb",
+          "title": "GSoC 2026 - Adding Fortran Support to LLDB",
+          "link": "https://blog.llvm.org/posts/2026-09-07-gsoc-add-fortran-support-to-lldb/",
+          "published": "2026-11-16T00:00:00Z",
+          "preview": "GSoC 2026 - Adding Fortran Support to LLDB (LLVM) While Flang has matured, the developer tooling around it has lagged behind. In particular it lacks a dedicated debugger. LLDB lacks native Fortran support, it is only able to resolve basic breakpoints via raw line tables. This project adds support for Fortran in LLDB…"
+        },
+        {
+          "key": "blog.llvm.org/posts/2026-08-24-gsoc-lifetime-annotations-csa",
+          "title": "GSoC 2026 - Teach the Clang Static Analyzer to understand lifetime annotations",
+          "link": "https://blog.llvm.org/posts/2026-08-24-gsoc-lifetime-annotations-csa/",
+          "published": "2026-11-08T00:00:00Z",
+          "preview": "Google Summer of Code 2026 @ LLVM Compiler Infrastructure Commits on GitHub | Pullrequests Motivation Clang can warn about lifetime bugs. Behind -Wlifetime-safety [1] it reads the lifetime annotations a function carries and reports a warning when a pointer or a reference that outlives the object it refers to escapes…"
+        }
+      ]
+    },
+    "https://blog.rust-lang.org/feed.xml": {
+      "etag": "W/\"6b1b0ce3-28625\"",
+      "lastModified": "Thu, 10 Dec 2026 20:34:43 GMT",
+      "firstSeen": {},
+      "entries": [
+        {
+          "key": "blog.rust-lang.org/2026/11/27/Rust-1.100.1",
+          "title": "Announcing Rust 1.100.1",
+          "link": "https://blog.rust-lang.org/2026/11/27/Rust-1.100.1/",
+          "published": "2026-11-27T00:00:00Z",
+          "preview": "The Rust team has published a new point release of Rust, 1.100.1. Rust is a programming language that is empowering everyone to build reliable and efficient software. If you have a previous version of Rust installed via rustup, getting Rust 1.100.1 is as easy as: $ rustup update stable If you don't have it already…"
+        },
+        {
+          "key": "blog.rust-lang.org/2026/11/16/enabling-parallel-frontend-on-nightly",
+          "title": "Enabling the parallel frontend on nightly",
+          "link": "https://blog.rust-lang.org/2026/11/16/enabling-parallel-frontend-on-nightly/",
+          "published": "2026-11-16T00:00:00Z",
+          "preview": "TL;DR: We are enabling the parallel frontend of the Rust compiler on nightly by default, to find remaining issues in preparation for its stabilization. Context The Rust compiler has been using multiple threads to compile code in its \"backend\" part (using LLVM) for a long time. However, its \"frontend\" part (which…"
+        },
+        {
+          "key": "blog.rust-lang.org/2026/11/12/Rust-1.100.0",
+          "title": "Announcing Rust 1.100.0",
+          "link": "https://blog.rust-lang.org/2026/11/12/Rust-1.100.0/",
+          "published": "2026-11-12T00:00:00Z",
+          "preview": "The Rust team is happy to announce a new version of Rust, 1.100.0. Rust is a programming language empowering everyone to build reliable and efficient software. If you have a previous version of Rust installed via rustup, you can get 1.100.0 with: $ rustup update stable If you don't have it already, you can get rustup…"
+        },
+        {
+          "key": "blog.rust-lang.org/2026/11/11/gsoc-2026-results",
+          "title": "Google Summer of Code 2026 results",
+          "link": "https://blog.rust-lang.org/2026/11/11/gsoc-2026-results/",
+          "published": "2026-11-11T00:00:00Z",
+          "preview": "The Rust Project participated in Google Summer of Code (GSoC) for the third time this year. This time we had 13 projects, and our dear contributors have been working very hard on them for several months. As usual, the projects had various durations, so while some of them have ended in August, the last one has only…"
+        },
+        {
+          "key": "blog.rust-lang.org/2026/11/03/Rustup-1.29.3",
+          "title": "Announcing rustup 1.29.3",
+          "link": "https://blog.rust-lang.org/2026/11/03/Rustup-1.29.3/",
+          "published": "2026-11-03T00:00:00Z",
+          "preview": "The rustup team has published a new point release of rustup, 1.29.3. Rustup is the recommended tool to install Rust, a programming language that empowers everyone to build reliable and efficient software. What's new in rustup 1.29.3 This new patch release has fixed some minor regressions over the previous one: Fixed…"
+        }
+      ]
+    },
+    "https://go.dev/blog/feed.atom": {
+      "etag": null,
+      "lastModified": null,
+      "firstSeen": {},
+      "entries": [
+        {
+          "key": "go.dev/blog/17years",
+          "title": "Go Turns 17",
+          "link": "https://go.dev/blog/17years",
+          "published": "2026-11-10T00:00:00Z",
+          "preview": ""
+        },
+        {
+          "key": "go.dev/blog/jsonv2",
+          "title": "A new Go API for JSON",
+          "link": "https://go.dev/blog/jsonv2",
+          "published": "2026-11-04T00:00:00Z",
+          "preview": "Go 1.27 introduces new encoding/json/v2 and encoding/json/jsontext packages."
+        },
+        {
+          "key": "go.dev/blog/emudhra-incident",
+          "title": "Our Response To The eMudhra Key Disclosure Incident",
+          "link": "https://go.dev/blog/emudhra-incident",
+          "published": "2026-10-26T00:00:00Z",
+          "preview": "How the Go team responded to the eMudhra certificate compromise with our first-ever URGENT track security release."
+        },
+        {
+          "key": "go.dev/blog/survey2026-announce",
+          "title": "Help set Go's priorities for next year",
+          "link": "https://go.dev/blog/survey2026-announce",
+          "published": "2026-10-21T00:00:00Z",
+          "preview": "Share your experience with Go in the 2026 Go Developer Survey, open through November 3."
+        },
+        {
+          "key": "go.dev/blog/interactive-refactoring",
+          "title": "Interactive refactoring in gopls",
+          "link": "https://go.dev/blog/interactive-refactoring",
+          "published": "2026-10-16T00:00:00Z",
+          "preview": "Introducing interactive refactoring in gopls and the LSP: a new capability that brings dynamic, multi-step refactorings into your favorite editor."
+        }
+      ]
+    },
+    "https://www.swift.org/atom.xml": {
+      "etag": "\"961e5-66276805549c0\"",
+      "lastModified": "Sat, 12 Dec 2026 21:29:19 GMT",
+      "firstSeen": {},
+      "entries": [
+        {
+          "key": "swift.org/blog/whats-new-in-swift-november-2026",
+          "title": "What's new in Swift: November 2026 Edition",
+          "link": "https://www.swift.org/blog/whats-new-in-swift-november-2026/",
+          "published": "2026-11-11T09:00:00Z",
+          "preview": "Welcome to the latest edition of “What’s new in Swift,” a curated digest of releases, news, and discussions from the Swift project and community. To start things off, our guest contributor shares a timely reminder for anyone relying on CocoaPods: Hi, I’m Dave Verwer, co-creator of the Swift Package Index and now part…"
+        },
+        {
+          "key": "swift.org/blog/gsoc-2026-showcase",
+          "title": "GSoC 2026 Showcase",
+          "link": "https://www.swift.org/blog/gsoc-2026-showcase/",
+          "published": "2026-11-05T11:30:00Z",
+          "preview": "The Swift project once again participated in Google Summer of Code in 2026, pairing newcomers to open source with mentors to build new features for Swift and its ecosystem. This year, we ran three projects, all of which were completed successfully: DocC language features in SourceKit-LSP Task and TaskGroup tracking…"
+        },
+        {
+          "key": "swift.org/blog/whats-new-in-swift-september-2026",
+          "title": "What's new in Swift: September 2026 Edition",
+          "link": "https://www.swift.org/blog/whats-new-in-swift-september-2026/",
+          "published": "2026-10-08T17:00:00Z",
+          "preview": "Welcome to “What’s new in Swift,” a curated digest of releases, videos, and discussions in the Swift project and community. The Vapor web framework recently turned ten and celebrated with Vapor Week! We’ve invited one of the authors of Vapor as this month’s guest contributor: Hi, I’m Tim from the Vapor Core Team! 10…"
+        },
+        {
+          "key": "swift.org/blog/swift-6.4-released",
+          "title": "Swift 6.4 Released",
+          "link": "https://www.swift.org/blog/swift-6.4-released/",
+          "published": "2026-09-15T07:30:00Z",
+          "preview": "Swift 6.4 is now available. Swift aims to be a great choice across the stack, from apps and servers to systems code, embedded devices, and the browser. This release deepens that support, and makes everyday code easier to write. Highlights include: Swift Build is now the default in Swift Package Manager, so your…"
+        },
+        {
+          "key": "swift.org/blog/module-tracking-in-debug-info",
+          "title": "Module Tracking in Swift Debug Info",
+          "link": "https://www.swift.org/blog/module-tracking-in-debug-info/",
+          "published": "2026-09-11T15:30:00Z",
+          "preview": "When your Swift program hits a breakpoint and stops so you can inspect it, the debugger’s expression evaluator has to find the exact Swift module your code was built from. Until now, that lookup wasn’t always precise. The upcoming Swift 6.4 release will include changes, begun in Swift 6.3, that address this by…"
+        }
+      ]
+    },
+    "https://ocaml.org/feed.xml": {
+      "etag": null,
+      "lastModified": null,
+      "firstSeen": {},
+      "entries": [
+        {
+          "key": "youtube.com/watch/2Z8QIMOG-OQ?version=3",
+          "title": "Where will OCaml hackers be in 2027? FUN OCaml, Bengaluru",
+          "link": "https://www.youtube.com/watch/2Z8QIMOG-OQ?version=3",
+          "published": "2026-12-10T11:16:28Z",
+          "preview": "FUN OCaml 2027 in Bengaluru, Jan 25–26 Where will OCaml hackers be in 2027? 🐫 FUN OCaml 2027 comes to Bengaluru: MLR Convention Centre, Jan 25–26. Day 1: keynote by KC Sivaramakrishnan + talks, then we hang out on the rooftop until midnight. Day 2: hands-on workshops + hacking. 🍛 ₹1,000, food & drinks included 👉…"
+        },
+        {
+          "key": "tarides.com/blog/2026-12-10-developer-insights-making-the-ocaml-compiler-cacheable-for-dune-package-management",
+          "title": "Developer Insights: Making the OCaml Compiler Cacheable for Dune Package Management",
+          "link": "https://tarides.com/blog/2026-12-10-developer-insights-making-the-ocaml-compiler-cacheable-for-dune-package-management",
+          "published": "2026-12-10T00:00:00Z",
+          "preview": "Last quarter we completed adding support for the relocatable compiler in dune package management. This short post explains the context and main work involved."
+        },
+        {
+          "key": "alan.petitepomme.net/cwn/2026.12.08.html",
+          "title": "OCaml Weekly News, 08 Dec 2026",
+          "link": "https://alan.petitepomme.net/cwn/2026.12.08.html",
+          "published": "2026-12-08T12:00:00Z",
+          "preview": "OCaml security team Retrocomputing: OCaml for the Commodore 64! Speeding up Forester by 10x Sarek 20261205: GPU kernels in OCaml, back on opam mgit, a re-implementation of Git in OCaml for OCaml users and unikernels"
+        },
+        {
+          "key": "lexifi.com/blog/ocaml/ocaml-bootstrap-check",
+          "title": "Who compiled the compiler? Verifying the OCaml bootstrap",
+          "link": "https://www.lexifi.com/blog/ocaml/ocaml-bootstrap-check/",
+          "published": "2026-12-08T00:00:00Z",
+          "preview": "The OCaml compiler is written in OCaml. To build it, you need an OCaml compiler, which presents a chicken-and-egg problem. To sidestep this difficulty, the repository contains a binary version of the OCaml compiler, boot/ocamlc, the “bootstrap compiler”. This binary compiler is used to build the current compiler from…"
+        },
+        {
+          "key": "anil.recoil.org/notes/2026w49",
+          "title": ".plan-26-49: God save the (AI) King",
+          "link": "https://anil.recoil.org/notes/2026w49",
+          "published": "2026-12-06T00:00:00Z",
+          "preview": "Reading the Dumfries House AI principles, musings on the CST 1A Tripos, and signing the Contributor Pledge."
+        }
+      ]
+    },
+    "https://ziglang.org/news/index.xml": {
+      "etag": "W/\"6b1de184-21a5\"",
+      "lastModified": "Sun, 13 Dec 2026 00:06:28 GMT",
+      "firstSeen": {},
+      "entries": [
+        {
+          "key": "ziglang.org/news/0.17.1-released",
+          "title": "0.17.1 Released",
+          "link": "https://ziglang.org/news/0.17.1-released/",
+          "published": "2026-11-03T00:00:00Z",
+          "preview": ""
+        },
+        {
+          "key": "ziglang.org/news/0.17.0-released",
+          "title": "0.17.0 Released",
+          "link": "https://ziglang.org/news/0.17.0-released/",
+          "published": "2026-10-02T00:00:00Z",
+          "preview": ""
+        },
+        {
+          "key": "ziglang.org/news/welcoming-new-team-members",
+          "title": "Welcoming Our Newest Core Team Members",
+          "link": "https://ziglang.org/news/welcoming-new-team-members/",
+          "published": "2026-06-16T00:00:00Z",
+          "preview": ""
+        },
+        {
+          "key": "ziglang.org/news/core-team-spotlight-alexrp",
+          "title": "Core Team Member Spotlight: Alex Rønne Petersen",
+          "link": "https://ziglang.org/news/core-team-spotlight-alexrp/",
+          "published": "2026-04-18T00:00:00Z",
+          "preview": ""
+        },
+        {
+          "key": "ziglang.org/news/0.16.0-released",
+          "title": "0.16.0 Released",
+          "link": "https://ziglang.org/news/0.16.0-released/",
+          "published": "2026-04-14T00:00:00Z",
+          "preview": ""
+        }
+      ]
+    },
+    "https://odin-lang.org/categories/newsletter/index.xml": {
+      "etag": "W/\"6b16a662-2479\"",
+      "lastModified": "Mon, 07 Dec 2026 12:28:18 GMT",
+      "firstSeen": {},
+      "entries": [
+        {
+          "key": "odin-lang.org/news/newsletter-2026-12",
+          "title": "December 2026 Newsletter",
+          "link": "https://odin-lang.org/news/newsletter-2026-12/",
+          "published": "2026-12-01T00:00:00Z",
+          "preview": "Highlights for December 2026"
+        },
+        {
+          "key": "odin-lang.org/news/newsletter-2026-11",
+          "title": "November 2026 Newsletter",
+          "link": "https://odin-lang.org/news/newsletter-2026-11/",
+          "published": "2026-11-03T00:00:00Z",
+          "preview": "Highlights for November 2026"
+        },
+        {
+          "key": "odin-lang.org/news/newsletter-2026-10",
+          "title": "October 2026 Newsletter",
+          "link": "https://odin-lang.org/news/newsletter-2026-10/",
+          "published": "2026-10-06T00:00:00Z",
+          "preview": "Highlights for October 2026"
+        },
+        {
+          "key": "odin-lang.org/news/newsletter-2026-09",
+          "title": "September 2026 Newsletter",
+          "link": "https://odin-lang.org/news/newsletter-2026-09/",
+          "published": "2026-09-01T00:00:00Z",
+          "preview": "Highlights for September 2026"
+        },
+        {
+          "key": "odin-lang.org/news/newsletter-2026-spring-summer",
+          "title": "2026 Spring & Summer Newsletter",
+          "link": "https://odin-lang.org/news/newsletter-2026-spring-summer/",
+          "published": "2026-08-07T00:00:00Z",
+          "preview": "Highlights for Spring & Summer of 2026"
+        }
+      ]
+    },
+    "https://gleam.run/feed.xml": {
+      "etag": "W/\"6b1d5b9a-611e1\"",
+      "lastModified": "Sat, 12 Dec 2026 14:35:06 GMT",
+      "firstSeen": {},
+      "entries": [
+        {
+          "key": "gleam.run/news/gleam-doesnt-compile-to-erlang-source-anymore",
+          "title": "Gleam doesn't compile to Erlang source anymore",
+          "link": "https://gleam.run/news/gleam-doesnt-compile-to-erlang-source-anymore",
+          "published": "2026-10-05T00:00:00Z",
+          "preview": "Gleam is a type-safe and scalable language for the Erlang virtual machine and JavaScript runtimes. Today Gleam v1.19.0 has been published, so let's go over what's new. A new compilation target Over the last few months Giacomo Cavalieri has entirely rewritten Gleam's Erlang code generator that has an entirely different…"
+        },
+        {
+          "key": "gleam.run/news/gleam-gathering-2027-is-coming-to-london",
+          "title": "Gleam Gathering 2027 is coming to London!",
+          "link": "https://gleam.run/news/gleam-gathering-2027-is-coming-to-london",
+          "published": "2026-09-11T00:00:00Z",
+          "preview": "Earlier this year we had a fantastic time at the first ever 100% Gleam conference. Gleam Gathering was a blast and it was incredible to see so many Gleamlins in one place. There were talks from community members and Gleam core team members, plenty of interesting conversations about Gleam, other tech and just life in…"
+        },
+        {
+          "key": "gleam.run/news/help-from-the-github-security-lab",
+          "title": "Help from the Github Security Lab",
+          "link": "https://gleam.run/news/help-from-the-github-security-lab",
+          "published": "2026-08-17T00:00:00Z",
+          "preview": "Earlier in the year, Gleam was invited to and participated in the 4th GitHub Secure Open Source Fund, an annual program that supports key open source projects in order to secure the open source ecosystem as a whole. It consists of a 3-week security training program1, a 12-month engagement in which ongoing security…"
+        },
+        {
+          "key": "gleam.run/news/a-field-day-for-gleams-language-server",
+          "title": "A field day for Gleam’s language server",
+          "link": "https://gleam.run/news/a-field-day-for-gleams-language-server",
+          "published": "2026-07-29T00:00:00Z",
+          "preview": "Gleam is a type safe and scalable language for the Erlang virtual machine and JavaScript runtimes. Today Gleam v1.18.0 has been published. Language server record field support Gleam's focus on static analysis and static types really helps with creating tooling, and that can be seen very clearly with Gleam's much-loved…"
+        },
+        {
+          "key": "gleam.run/news/single-file-gleam-beam-programs-with-escript",
+          "title": "Single file Gleam BEAM programs with escript",
+          "link": "https://gleam.run/news/single-file-gleam-beam-programs-with-escript",
+          "published": "2026-06-02T00:00:00Z",
+          "preview": "Gleam is a type safe and scalable language for the Erlang virtual machine and JavaScript runtimes. Today Gleam v1.17.0 has been published. Gleam Gathering But first: the first videos from the first ever all-Gleam conference have been released! You can view them on the Gleam Gathering YouTube account. The event was a…"
+        }
+      ]
+    },
+    "https://bernsteinbear.com/feed.xml": {
+      "etag": "W/\"6b1d9bc5-54580\"",
+      "lastModified": "Sat, 12 Dec 2026 19:08:53 GMT",
+      "firstSeen": {},
+      "entries": [
+        {
+          "key": "bernsteinbear.com/blog/looking-at-ir-is-good-actually?utm_source=rss",
+          "title": "Looking at IR is good, actually",
+          "link": "https://bernsteinbear.com/blog/looking-at-ir-is-good-actually/?utm_source=rss",
+          "published": "2026-12-11T00:00:00Z",
+          "preview": "Originally published on Rails At Scale. Pencils up! We were looking at some squirrelly code in our moribund Ruby monolith when we noticed a PR that added some code that looked like this: def do_a_thing(x) if true.equal?(x) do_something else do_something_else_idk end end Now, true.equal?(x) is not normally considered…"
+        },
+        {
+          "key": "bernsteinbear.com/blog/lsra-datalog?utm_source=rss",
+          "title": "Linear scan register allocation in Datalog",
+          "link": "https://bernsteinbear.com/blog/lsra-datalog/?utm_source=rss",
+          "published": "2026-11-21T00:00:00Z",
+          "preview": "Note: This was supposed to be published basically immediately after PLDI 2026 but I got hung up on posting it because I am not a Datalog native like Yannis is and I like understanding everything I post. But I guess that’s what expert co-authors are for, right? It’s a little rough but it’s been so long that the editing…"
+        },
+        {
+          "key": "bernsteinbear.com/blog/inside-pypy-first-contact-with-rpython?utm_source=rss",
+          "title": "Inside PyPy: first contact with RPython",
+          "link": "https://bernsteinbear.com/blog/inside-pypy-first-contact-with-rpython/?utm_source=rss",
+          "published": "2026-11-19T00:00:00Z",
+          "preview": "I get restless now and then and I want to implement a programming language. Then after mustering the resolve, I stew, for there is no good implementation language.1 What am I to do, build my own programming language so that I can then use it to implement the first language? So I go back to modifying an existing…"
+        },
+        {
+          "key": "bernsteinbear.com/blog/ssa-bytecode?utm_source=rss",
+          "title": "SSA from bytecode: imperative pearl",
+          "link": "https://bernsteinbear.com/blog/ssa-bytecode/?utm_source=rss",
+          "published": "2026-11-12T00:00:00Z",
+          "preview": "Ufuk made a comment that he enjoyed my description of SSA from bytecode in Aaron’s livestream with me. While filming the livestream—an intro to ZJIT internals—I got a little nervous that people would shy away from our 1900 line add_iseq_to_hir function. This function is responsible for converting CRuby’s stack based…"
+        },
+        {
+          "key": "bernsteinbear.com/blog/coffee-alternative?utm_source=rss",
+          "title": "I am searching for a coffee alternative",
+          "link": "https://bernsteinbear.com/blog/coffee-alternative/?utm_source=rss",
+          "published": "2026-11-10T00:00:00Z",
+          "preview": "I had an in-person work team meeting last week. In the office, they had Bevi seltzer machines. When Bevi machines first arrived at Facebook, where I used to work, I looked down on them. They seemed to be a cost reduction, a sad imitation of The Good Stuff that came in cans and bottles in the fridge. Good Stuff such as…"
+        }
+      ]
+    },
+    "https://journal.stuffwithstuff.com/rss.xml": {
+      "etag": null,
+      "lastModified": "Sat, 14 Feb 2026 20:03:19 GMT",
+      "firstSeen": {},
+      "entries": [
+        {
+          "key": "journal.stuffwithstuff.com/2026/01/24/the-value-of-things",
+          "title": "The Value of Things",
+          "link": "http://journal.stuffwithstuff.com/2026/01/24/the-value-of-things/",
+          "published": "2026-01-24T08:00:00Z",
+          "preview": "One of the reasons I write is to help me organize my own mind. I have a compulsive need to figure things out and I’ll lay awake at night shuffling sentences around in my head until it hangs together. Then I just have to try to get it all down in Markdown before it dissolves back into chaos. Like a lot of people these…"
+        },
+        {
+          "key": "journal.stuffwithstuff.com/2025/07/13/setting-up-an-sdl3-mac-app-in-xcode-16",
+          "title": "Setting Up an SDL3 Mac App in XCode 16",
+          "link": "http://journal.stuffwithstuff.com/2025/07/13/setting-up-an-sdl3-mac-app-in-xcode-16/",
+          "published": "2025-07-13T07:00:00Z",
+          "preview": "This is mainly a note for my future self, but making it a blog post in case it helps anyone else. This weekend, I decided to try making a little SDL3 app on my new M4 MacBook Pro. It took me a few hours to figure out how to get XCode to play nice with the SDL3 framework given MacOS’s paranoia around unsigned code and…"
+        },
+        {
+          "key": "journal.stuffwithstuff.com/2025/05/30/consider-knitting",
+          "title": "Consider Knitting",
+          "link": "http://journal.stuffwithstuff.com/2025/05/30/consider-knitting/",
+          "published": "2025-05-30T07:00:00Z",
+          "preview": "Let’s say that, like me, you are a person who stares at a computer and writes code for a living. As a straight male who grew up in a time where knitting was very strongly female coded, it for the most part never occurred to me that knitting was a thing I could do and might enjoy. Regardless of your demographic…"
+        },
+        {
+          "key": "journal.stuffwithstuff.com/2025/05/26/access-control-syntax",
+          "title": "Access Control Syntax",
+          "link": "http://journal.stuffwithstuff.com/2025/05/26/access-control-syntax/",
+          "published": "2025-05-26T07:00:00Z",
+          "preview": "I’m still tinkering on a scripting language for my hobby fantasy console project. I’m ashamed to admit this, but up to this point, the language had absolutely no notion of modules. Literally every source file is dumped into one big global namespace and compiled together. I always planned to have some sort of module…"
+        },
+        {
+          "key": "journal.stuffwithstuff.com/2023/10/19/does-go-have-subtyping",
+          "title": "Does Go Have Subtyping?",
+          "link": "http://journal.stuffwithstuff.com/2023/10/19/does-go-have-subtyping/",
+          "published": "2023-10-19T07:00:00Z",
+          "preview": "I’ve been noodling on a static type system for my current hobby language. To try to keep the language as simple as possible, I’m trying to see if I can live without subtyping. Since most of my programming experience is in object-oriented languages, I’ve been learning more about languages that lack—or at least claim to…"
+        }
+      ]
+    },
+    "https://www.ruby-lang.org/en/feeds/news.rss": {
+      "etag": "W/\"6b1a920c-1c6bc\"",
+      "lastModified": "Thu, 10 Dec 2026 11:50:36 GMT",
+      "firstSeen": {},
+      "entries": [
+        {
+          "key": "ruby-lang.org/en/news/2026/12/08/ruby-4-1-0-preview2-released",
+          "title": "Ruby 4.1.0-preview2 Released",
+          "link": "https://www.ruby-lang.org/en/news/2026/12/08/ruby-4-1-0-preview2-released/",
+          "published": "2026-12-08T00:00:00Z",
+          "preview": "We are pleased to announce the release of Ruby 4.1.0-preview2. Ruby 4.1 introduces Ractor local GC, Windows support of YJIT, autoload_relative, and adds many improvements. Ractor improvements A lot of work has gone into making Ractors more stable, performant, and usable. These improvements bring Ractor implementation…"
+        },
+        {
+          "key": "ruby-lang.org/en/news/2026/11/18/ruby-4-0-10-released",
+          "title": "Ruby 4.0.10 Released",
+          "link": "https://www.ruby-lang.org/en/news/2026/11/18/ruby-4-0-10-released/",
+          "published": "2026-11-18T22:00:00Z",
+          "preview": "Ruby 4.0.10 has been released. This release includes security fixes. Please check the topic below for details. Security advisories: multiple vulnerabilities in Regexp and String case conversion This release also includes other bugfixes. Please see the GitHub releases for further details. Download https://cache.ruby-lan…"
+        },
+        {
+          "key": "ruby-lang.org/en/news/2026/11/18/ruby-3-4-13-released",
+          "title": "Ruby 3.4.13 Released",
+          "link": "https://www.ruby-lang.org/en/news/2026/11/18/ruby-3-4-13-released/",
+          "published": "2026-11-18T22:00:00Z",
+          "preview": "Ruby 3.4.13 has been released. This release includes security fixes. Please check the topic below for details. Security advisories: multiple vulnerabilities in Regexp and String case conversion This release also includes other bugfixes. Please see the GitHub releases for further details. Download https://cache.ruby-lan…"
+        },
+        {
+          "key": "ruby-lang.org/en/news/2026/11/18/ruby-3-3-14-released",
+          "title": "Ruby 3.3.14 Released",
+          "link": "https://www.ruby-lang.org/en/news/2026/11/18/ruby-3-3-14-released/",
+          "published": "2026-11-18T22:00:00Z",
+          "preview": "Ruby 3.3.14 has been released. This release includes security fixes. Please check the topic below for details. Security advisories: multiple vulnerabilities in Regexp and String case conversion Starting with this release, Ruby 3.3 also receives fixes for bugs that we judge need to be backported, not only security…"
+        },
+        {
+          "key": "ruby-lang.org/en/news/2026/11/18/multiple-vulnerabilities-in-regexp-and-string",
+          "title": "Security advisories: multiple vulnerabilities in Regexp and String case conversion",
+          "link": "https://www.ruby-lang.org/en/news/2026/11/18/multiple-vulnerabilities-in-regexp-and-string/",
+          "published": "2026-11-18T22:00:00Z",
+          "preview": "Seven vulnerabilities have been discovered in Ruby’s regular expression engine and in the case conversion of strings. We are aware of PoCs that prove some of them can be used to trigger remote code execution. We have released Ruby 4.0.10, 3.4.13 and 3.3.14 to fix them. We strongly recommend upgrading. CVE identifiers…"
+        }
+      ]
+    },
+    "https://blog.python.org/rss.xml": {
+      "etag": "W/\"6b182c30-5fe1\"",
+      "lastModified": "Tue, 08 Dec 2026 16:11:28 GMT",
+      "firstSeen": {},
+      "entries": [
+        {
+          "key": "blog.python.org/2026/12/python-3153-31411",
+          "title": "Python 3.15.3 and 3.14.11 are out",
+          "link": "https://blog.python.org/2026/12/python-3153-31411/",
+          "published": "2026-12-08T00:00:00Z",
+          "preview": ""
+        },
+        {
+          "key": "blog.python.org/2026/11/transifex-sponsors-python-docs",
+          "title": "XTM Transifex sponsors Python’s documentation translations",
+          "link": "https://blog.python.org/2026/11/transifex-sponsors-python-docs/",
+          "published": "2026-11-16T00:00:00Z",
+          "preview": "XTM Transifex is supporting Python’s documentation translation teams with a year of free access to its Growth plan."
+        },
+        {
+          "key": "blog.python.org/2026/11/python-3160-alpha-2-is-now-available",
+          "title": "Python 3.16.0 alpha 2 is now available",
+          "link": "https://blog.python.org/2026/11/python-3160-alpha-2-is-now-available/",
+          "published": "2026-11-10T00:00:00Z",
+          "preview": "The second developer preview of Python 3.16 is ready for testing."
+        },
+        {
+          "key": "blog.python.org/2026/10/python-3152-31410-31318-31216-31118",
+          "title": "Python 3.15.2, 3.14.10, 3.13.18, 3.12.16 and 3.11.18 are out",
+          "link": "https://blog.python.org/2026/10/python-3152-31410-31318-31216-31118/",
+          "published": "2026-10-26T00:00:00Z",
+          "preview": "Five expedited security releases to distrust the compromised eMudhra intermediate CA keys."
+        },
+        {
+          "key": "blog.python.org/2026/10/python-3151-3149-31317",
+          "title": "Python 3.15.1, 3.14.9 and 3.13.17 are out",
+          "link": "https://blog.python.org/2026/10/python-3151-3149-31317/",
+          "published": "2026-10-21T00:00:00Z",
+          "preview": "Three certified security releases for 3.15, 3.14 and 3.13."
+        }
+      ]
+    },
+    "https://crystal-lang.org/feed.xml": {
+      "etag": "W/\"be87fa28cbcee8273fc0f656c2c50d62\"",
+      "lastModified": "Wed, 02 Dec 2026 11:18:05 GMT",
+      "firstSeen": {},
+      "entries": [
+        {
+          "key": "crystal-lang.org/2026/11/13/1.22.3-released",
+          "title": "Crystal 1.22.3 is released!",
+          "link": "https://crystal-lang.org/2026/11/13/1.22.3-released/",
+          "published": "2026-11-13T00:00:00Z",
+          "preview": "We are announcing a new Crystal release 1.22.3 with important security patches, regression fixes, and normal bug fixes."
+        },
+        {
+          "key": "crystal-lang.org/2026/10/29/1.22.2-released",
+          "title": "Crystal 1.22.2 is released!",
+          "link": "https://crystal-lang.org/2026/10/29/1.22.2-released/",
+          "published": "2026-10-29T00:00:00Z",
+          "preview": "We are announcing a new Crystal release 1.22.2. This release contains no source changes and is only a package increment. It was necessary in order to maintain compatibility of the bundled libgc.a library."
+        },
+        {
+          "key": "crystal-lang.org/2026/10/22/1.22.1-released",
+          "title": "Crystal 1.22.1 is released!",
+          "link": "https://crystal-lang.org/2026/10/22/1.22.1-released/",
+          "published": "2026-10-22T00:00:00Z",
+          "preview": "We are announcing a new Crystal release 1.22.1 with important security patches and regression fixes, as well as some regular bug fixes."
+        },
+        {
+          "key": "crystal-lang.org/2026/10/12/1.22.0-released",
+          "title": "Crystal 1.22.0 is released!",
+          "link": "https://crystal-lang.org/2026/10/12/1.22.0-released/",
+          "published": "2026-10-12T00:00:00Z",
+          "preview": "We are announcing a new Crystal release 1.22.0 with several new features and bug fixes."
+        },
+        {
+          "key": "crystal-lang.org/2026/09/26/1.21.1-released",
+          "title": "Crystal 1.21.1 is released!",
+          "link": "https://crystal-lang.org/2026/09/26/1.21.1-released/",
+          "published": "2026-09-26T00:00:00Z",
+          "preview": "We are announcing a new Crystal release 1.21.1 with important security patches, and a regression fix for macOS."
+        }
+      ]
+    },
+    "https://blog.dlang.org/feed.xml": {
+      "etag": "W/\"6a7ad4ad-5a0ed\"",
+      "lastModified": "Tue, 11 Aug 2026 07:52:13 GMT",
+      "firstSeen": {},
+      "entries": [
+        {
+          "key": "blog.dlang.org/2026/08/10/language-plasticity-is-more-important-than-ever",
+          "title": "Language Plasticity is More Important Than Ever",
+          "link": "https://blog.dlang.org/2026/08/10/language-plasticity-is-more-important-than-ever/",
+          "published": "2026-08-10T00:00:00Z",
+          "preview": "Large language models are rewriting how we build software. From quick prototypes to full features, prompting an LLM to generate or refactor code in the D programming language feels increasingly natural. But as context windows grow and API bills mount, a subtler question emerges: does the language itself influence how…"
+        },
+        {
+          "key": "blog.dlang.org/2026/07/19/abusing-overload-sets-to-create-ad-hoc-template-apis",
+          "title": "(Ab)using Overload Sets to Create Ad-Hoc Template APIs",
+          "link": "https://blog.dlang.org/2026/07/19/abusing-overload-sets-to-create-ad-hoc-template-apis/",
+          "published": "2026-07-19T00:00:00Z",
+          "preview": "“Overload set” is a term of art that seemingly arises from the reuse of overload rules across the years. Overload sets quietly power a lot of D’s generic programming, and once you understand them explicitly, a whole class of API design opens up. import std; void bar(int) { \"int\".writeln; } void bar(float) {…"
+        },
+        {
+          "key": "blog.dlang.org/2026/07/01/symmetry-autumn-of-code-report-importc-enhancements",
+          "title": "Symmetry Autumn of Code Report: ImportC Enhancements",
+          "link": "https://blog.dlang.org/2026/07/01/symmetry-autumn-of-code-report-importc-enhancements/",
+          "published": "2026-07-01T00:00:00Z",
+          "preview": "Having a central compiler that can compile code from other interoperable languages has long been one of D’s major goals. And of course, the best supported language is C. Over the years, D has adopted a powerful initiative to compile C code directly through a feature called ImportC. The D programming community has…"
+        },
+        {
+          "key": "blog.dlang.org/2026/06/07/teaching-an-ai-to-know-itself-building-a-local-llm-agent-in-d",
+          "title": "Teaching an AI to Know Itself: Building a Local LLM Agent in D",
+          "link": "https://blog.dlang.org/2026/06/07/teaching-an-ai-to-know-itself-building-a-local-llm-agent-in-d/",
+          "published": "2026-06-07T00:00:00Z",
+          "preview": "I’ve been writing D for a long time. DaNode, my self-contained web server, has been running in production for over 12 years. DImGui is a full SDL + Vulkan renderer that supports skeletal animations via the Open Asset Import Library, HDR lighting, and compute shaders, written entirely in D calling into external…"
+        },
+        {
+          "key": "blog.dlang.org/2026/05/29/i-stopped-fighting-my-tools-and-built-a-game-engine-in-d",
+          "title": "I Stopped Fighting My Tools and Built a Game Engine in D",
+          "link": "https://blog.dlang.org/2026/05/29/i-stopped-fighting-my-tools-and-built-a-game-engine-in-d/",
+          "published": "2026-05-29T00:00:00Z",
+          "preview": "Building games should be fun. At some point, it stopped feeling that way for me. My primary workflow used to revolve around the Godot Engine and its scripting language. It was a great fit for my needs (2D games with a retro feel), but there was always a little bit of friction. Some of it was me wanting something…"
+        }
+      ]
+    }
+  }
+}
