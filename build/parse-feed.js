@@ -71,7 +71,23 @@ function readRssItem(itemElement) {
     };
 }
 
-export function parseFeedText(text) {
+function siteLinkOf(rootElement) {
+    let link = "";
+    if (rootElement.name === "feed") {
+        link = atomLink(rootElement);
+    } else {
+        const channelElement = DomUtils.getElementsByTagName("channel", rootElement.children, false, 1)[0];
+        if (channelElement !== undefined) {
+            link = childText(channelElement, "link");
+        }
+    }
+    if (parseWebUrl(link) === null) {
+        return null;
+    }
+    return link;
+}
+
+function readFeed(text) {
     const document = parseDocument(text, { xmlMode: true, withStartIndices: true, withEndIndices: true });
     const rootElement = document.children.find((node) => node.type === "tag");
     if (rootElement === undefined) {
@@ -86,7 +102,11 @@ export function parseFeedText(text) {
     } else {
         throw new Error("not a valid feed");
     }
-    return items.filter((item) => parseWebUrl(item.link) !== null);
+    return { siteLink: siteLinkOf(rootElement), items: items.filter((item) => parseWebUrl(item.link) !== null) };
+}
+
+export function parseFeedText(text) {
+    return readFeed(text).items;
 }
 
 export function parseFeedBody(body) {
@@ -96,5 +116,5 @@ export function parseFeedBody(body) {
     } else {
         text = body.toString("utf8");
     }
-    return parseFeedText(text);
+    return readFeed(text);
 }

@@ -3,6 +3,8 @@
     "http://feed-server/caracal.rss": {
       "etag": "\"caracal-1\"",
       "lastModified": "Wed, 09 Dec 2026 13:00:00 GMT",
+      "siteUrl": "https://caracal-lang.org/blog/",
+      "failingSince": null,
       "firstSeen": {},
       "entries": [
         {
@@ -24,6 +26,8 @@
     "http://feed-server/rust.atom": {
       "etag": "\"rust-1\"",
       "lastModified": "Wed, 09 Dec 2026 12:00:00 GMT",
+      "siteUrl": "https://blog.rust-lang.org/",
+      "failingSince": "2026-12-09T13:31:12Z",
       "firstSeen": {},
       "entries": [
         {
@@ -38,6 +42,8 @@
     "http://feed-server/dates.rss": {
       "etag": null,
       "lastModified": null,
+      "siteUrl": "https://example.com/",
+      "failingSince": null,
       "firstSeen": {
         "example.com/no-date": "2026-12-08T00:00:00Z"
       },

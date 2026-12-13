@@ -35,10 +35,10 @@ function numberedRanksAndTitles(first, last) {
     return ranksAndTitles;
 }
 
-async function writeAndReadSitePages({ entries = [], feedCount = 1, failures = [] } = {}) {
+async function writeAndReadSitePages({ entries = [], feedCount = 1, failures = [], sources = [] } = {}) {
     const outputDirectory = await mkdtemp(join(tmpdir(), "pltdi-feeds-"));
     try {
-        await writeSitePages({ entries, builtAt, feedCount, failures, outputDirectory });
+        await writeSitePages({ entries, builtAt, feedCount, failures, sources, outputDirectory });
         const pages = {};
         for (const fileName of await readdir(outputDirectory)) {
             pages[fileName] = await readFile(join(outputDirectory, fileName), "utf8");
@@ -248,7 +248,7 @@ test("the last page has the end text and no More link", async () => {
     const pages = await writeAndReadSitePages({ entries: numberedEntries(85) });
 
     const pageNames = Object.keys(pages).filter((fileName) => fileName.endsWith(".html")).sort();
-    assert.deepEqual(pageNames, ["404.html", "index.html", "page2.html", "page3.html"]);
+    assert.deepEqual(pageNames, ["404.html", "index.html", "page2.html", "page3.html", "sources.html"]);
     assert.deepEqual(listedRanksAndTitles(pages["page3.html"]), numberedRanksAndTitles(61, 85));
     assert.deepEqual(moreAreaOf(pages["page3.html"]), { text: "End of the list. All 85 entries are shown.", href: undefined });
 });
@@ -287,4 +287,58 @@ test("the footer shows each failed feed with its reason", async () => {
         /2 feeds failed in this build: blog\.llvm\.org\/index\.xml \(HTTP 503\) odin-lang\.org\/news\/index\.xml \(timeout after 10 s\) Their entries are from the build before\.$/,
     );
     assert.deepEqual(JSON.parse(pagesWithTwoFailures["entries.json"]).failures, [llvmFailure, odinFailure]);
+});
+
+const caracalSource = {
+    name: "Caracal Blog",
+    url: "https://caracal-lang.org/blog/feed.xml",
+    siteUrl: "https://caracal-lang.org/blog/",
+    entryCount: 5,
+    failingSince: null,
+    reason: null,
+};
+const llvmSource = {
+    name: "LLVM blog",
+    url: "https://blog.llvm.org/index.xml",
+    siteUrl: null,
+    entryCount: 1,
+    failingSince: "2026-12-09T13:31:12Z",
+    reason: "HTTP 503",
+};
+
+function sourceItems(page) {
+    const [main] = findElements(page, "main");
+    return DomUtils.getElementsByTagName("li", main);
+}
+
+function sourceItemText(item) {
+    const lines = DomUtils.getElementsByTagName("div", item);
+    return lines.flatMap((line) => line.children.filter((node) => node.type === "tag").map(plainText)).join(" ");
+}
+
+test("the sources page lists every feed in its order with its entry count and status", async () => {
+    const pages = await writeAndReadSitePages({ feedCount: 2, sources: [caracalSource, llvmSource] });
+    const sourcesPage = pages["sources.html"];
+    assert.ok(sourcesPage !== undefined, "the build wrote no sources.html");
+
+    assert.equal(plainText(findElements(sourcesPage, "h1")[0]), "Sources");
+    assert.equal(plainText(findElements(sourcesPage, "main")[0].children.find((node) => node.name === "p")), "2 feeds. Edit feeds.json on GitHub to add or remove one.");
+    assert.deepEqual(sourceItems(sourcesPage).map(sourceItemText), [
+        "Caracal Blog 5 entries caracal-lang.org/blog/feed.xml OK",
+        "LLVM blog 1 entry blog.llvm.org/index.xml failing since 2026-12-09 13:31 UTC: HTTP 503",
+    ]);
+});
+
+test("the name of a feed links to its site and falls back to the feed url", async () => {
+    const pages = await writeAndReadSitePages({ feedCount: 2, sources: [caracalSource, llvmSource] });
+
+    const nameTargets = sourceItems(pages["sources.html"]).map((item) => DomUtils.getElementsByTagName("a", item)[0].attribs.href);
+    assert.deepEqual(nameTargets, ["https://caracal-lang.org/blog/", "https://blog.llvm.org/index.xml"]);
+});
+
+test("the sources page marks by source as the current page", async () => {
+    const pages = await writeAndReadSitePages({ sources: [caracalSource] });
+
+    const currentLinks = findElements(pages["sources.html"], "a").filter((link) => link.attribs["aria-current"] === "page");
+    assert.deepEqual(currentLinks.map(plainText), ["by source"]);
 });

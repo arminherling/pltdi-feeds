@@ -7,11 +7,11 @@ const siteName = "PLTDI Feeds";
 const sitePath = "/pltdi-feeds/";
 const feedListUrl = "https://github.com/arminherling/pltdi-feeds/blob/main/feeds.json";
 
-function feedCountText(feedCount) {
-    if (feedCount === 1) {
-        return "1 feed";
+function countText(count, singular, plural) {
+    if (count === 1) {
+        return `1 ${singular}`;
     }
-    return `${feedCount} feeds`;
+    return `${count} ${plural}`;
 }
 
 function renderNavigationLink(label, href, isCurrentPage) {
@@ -37,8 +37,12 @@ ${renderNavigationLink("feeds.json", feedListUrl, false)}
 </header>`;
 }
 
+function urlWithoutScheme(url) {
+    return url.replace(/^https?:\/\//, "");
+}
+
 function failureText(failure) {
-    return `${escapeHtml(failure.url.replace(/^https?:\/\//, ""))} (${escapeHtml(failure.reason)})`;
+    return `${escapeHtml(urlWithoutScheme(failure.url))} (${escapeHtml(failure.reason)})`;
 }
 
 function renderFailureBox(failures) {
@@ -59,7 +63,7 @@ ${failureItems.join("\n")}
 function renderFooter({ builtAt, feedCount, failures }) {
     return `<footer class="site-footer">
 <div class="site-footer-inner">
-<p>Built <time datetime="${utcDatetimeText(builtAt)}">${utcMinuteText(builtAt)}</time> from ${feedCountText(feedCount)}.</p>${renderFailureBox(failures)}
+<p>Built <time datetime="${utcDatetimeText(builtAt)}">${utcMinuteText(builtAt)}</time> from ${countText(feedCount, "feed", "feeds")}.</p>${renderFailureBox(failures)}
 </div>
 </footer>`;
 }
@@ -126,9 +130,38 @@ function renderNotFoundPage({ builtAt, feedCount, failures }) {
     return renderPage({ title: `Page not found - ${siteName}`, linkPrefix: sitePath, currentPage: undefined, mainMarkup, builtAt, feedCount, failures });
 }
 
-export async function writeSitePages({ entries, builtAt, feedCount, failures = [], outputDirectory }) {
+function renderSourceStatus(source) {
+    if (source.failingSince === null) {
+        return `<span class="source-status">OK</span>`;
+    }
+    const failingSince = new Date(source.failingSince);
+    return `<span class="source-status source-failed">failing since <time datetime="${source.failingSince}">${utcMinuteText(failingSince)}</time>: ${escapeHtml(source.reason)}</span>`;
+}
+
+function renderSource(source) {
+    let nameTarget = source.url;
+    if (source.siteUrl !== null) {
+        nameTarget = source.siteUrl;
+    }
+    return `<li class="source">
+<div class="source-line"><a class="source-name" href="${escapeHtml(nameTarget)}">${escapeHtml(source.name)}</a><span class="source-count">${countText(source.entryCount, "entry", "entries")}</span></div>
+<div class="source-line"><span class="source-url">${escapeHtml(urlWithoutScheme(source.url))}</span>${renderSourceStatus(source)}</div>
+</li>`;
+}
+
+function renderSourcesPage({ sources, builtAt, feedCount, failures }) {
+    const mainMarkup = `<h1 class="page-title">Sources</h1>
+<p class="sources-intro">${countText(sources.length, "feed", "feeds")}. Edit <a href="${feedListUrl}">feeds.json on GitHub</a> to add or remove one.</p>
+<ul class="source-list">
+${sources.map(renderSource).join("\n")}
+</ul>`;
+    return renderPage({ title: `Sources - ${siteName}`, linkPrefix: "", currentPage: "sources", mainMarkup, builtAt, feedCount, failures });
+}
+
+export async function writeSitePages({ entries, builtAt, feedCount, failures = [], sources = [], outputDirectory }) {
     await mkdir(outputDirectory, { recursive: true });
     await writeListPages({ entries, builtAt, feedCount, failures, outputDirectory });
+    await writeFile(join(outputDirectory, "sources.html"), renderSourcesPage({ sources, builtAt, feedCount, failures }), "utf8");
     await writeEntriesFile({ entries, builtAt, feedCount, failures, outputDirectory });
     await writeFile(join(outputDirectory, "404.html"), renderNotFoundPage({ builtAt, feedCount, failures }), "utf8");
 }

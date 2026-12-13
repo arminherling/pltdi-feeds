@@ -135,7 +135,7 @@ test("RSS 2.0 dates with a numeric zone, GMT, UT or a one-digit day are read as 
 });
 
 test("an Atom entry with only an updated date uses that date", async () => {
-    const published = publishedByTitle(parseFeedBody(await readFeedFixtureBytes("swift.atom.gz")));
+    const published = publishedByTitle(parseFeedBody(await readFeedFixtureBytes("swift.atom.gz")).items);
 
     assert.equal(published["What's new in Swift: November 2026 Edition"], "2026-11-11T09:00:00.000Z");
     assert.equal(published["Swift 6.4 Released"], "2026-09-15T07:30:00.000Z");
@@ -145,7 +145,7 @@ test("a gzip body is decompressed before the parser reads it", async () => {
     const compressedBody = await readFeedFixtureBytes("swift.atom.gz");
     assert.equal(compressedBody.subarray(0, 2).toString("hex"), "1f8b");
 
-    const items = parseFeedBody(compressedBody);
+    const { items } = parseFeedBody(compressedBody);
 
     assert.deepEqual(items, parseFeedText(gunzipSync(compressedBody).toString("utf8")));
     assert.deepEqual(
@@ -163,4 +163,15 @@ test("a file that is not XML is the error not a valid feed", async () => {
     const text = await readFeedFixture("not-a-feed.html");
 
     assert.throws(() => parseFeedText(text), /not a valid feed/);
+});
+
+test("the site link of a feed is the channel link or the alternate link of the feed", async () => {
+    const rssFeed = parseFeedBody(await readFeedFixtureBytes("caracal-blog.rss"));
+    const atomFeed = parseFeedBody(await readFeedFixtureBytes("rust-blog.atom"));
+    const atomFeedWithOnlySelfLink = parseFeedBody(Buffer.from(`<feed xmlns="http://www.w3.org/2005/Atom"><link rel="self" href="https://example.com/feed.xml"/></feed>`));
+
+    assert.deepEqual(
+        [rssFeed.siteLink, atomFeed.siteLink, atomFeedWithOnlySelfLink.siteLink],
+        ["https://caracal-lang.org/blog/", "https://blog.rust-lang.org/", null],
+    );
 });

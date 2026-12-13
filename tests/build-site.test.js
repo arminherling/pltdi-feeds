@@ -178,6 +178,7 @@ async function buildAfterPreviousBuild({ routes = {}, stateText, feedTimeoutMill
         return {
             feedUrls: feeds.map((feed) => feed.url),
             site: JSON.parse(await readFile(join(outputDirectory, "entries.json"), "utf8")),
+            sourcesPage: await readFile(join(outputDirectory, "sources.html"), "utf8"),
             state: JSON.parse(stateTexts.at(-1)),
             stateTexts,
         };
@@ -231,7 +232,7 @@ test("an answer 304 to the ETag and the Last-Modified of the previous build keep
     assert.deepEqual(site.failures, []);
 });
 
-test("the state keeps the ETag, the Last-Modified and the entries of each feed", async () => {
+test("the state keeps the ETag, the Last-Modified, the site link and the entries of each feed", async () => {
     const { feedUrls, state } = await buildAfterPreviousBuild({
         routes: {
             "/caracal.rss": answerWith(200, await readFile(caracalFixture), { ETag: "\"caracal-2\"", "Last-Modified": "Sat, 12 Dec 2026 09:00:00 GMT" }),
@@ -242,15 +243,32 @@ test("the state keeps the ETag, the Last-Modified and the entries of each feed",
     const [caracalState, rustState] = feedUrls.map((feedUrl) => state.feeds[feedUrl]);
 
     for (const feedUrl of feedUrls) {
-        assert.deepEqual(Object.keys(state.feeds[feedUrl]), ["etag", "lastModified", "firstSeen", "entries"]);
+        assert.deepEqual(Object.keys(state.feeds[feedUrl]), ["etag", "lastModified", "siteUrl", "failingSince", "firstSeen", "entries"]);
     }
-    assert.deepEqual([caracalState.etag, caracalState.lastModified], ["\"caracal-2\"", "Sat, 12 Dec 2026 09:00:00 GMT"]);
+    assert.deepEqual(
+        [caracalState.etag, caracalState.lastModified, caracalState.siteUrl],
+        ["\"caracal-2\"", "Sat, 12 Dec 2026 09:00:00 GMT", "https://caracal-lang.org/blog/"],
+    );
     assert.deepEqual(caracalState.entries.map((entry) => entry.title).slice(0, 2), ["Devlog #5 Three-ish years of Caracal", "Devlog #4 Error reports and the IR layer"]);
     assert.deepEqual(Object.keys(caracalState.entries[0]), ["key", "title", "link", "published", "preview"]);
     assert.deepEqual(
-        [rustState.etag, rustState.lastModified, rustState.entries.map((entry) => entry.title)],
-        ["\"rust-1\"", "Wed, 09 Dec 2026 12:00:00 GMT", ["previous Rust entry"]],
+        [rustState.etag, rustState.lastModified, rustState.siteUrl, rustState.entries.map((entry) => entry.title)],
+        ["\"rust-1\"", "Wed, 09 Dec 2026 12:00:00 GMT", "https://blog.rust-lang.org/", ["previous Rust entry"]],
     );
+});
+
+test("a feed that fails again keeps the time of its first failure", async () => {
+    const { feedUrls, state, sourcesPage } = await buildAfterPreviousBuild({
+        routes: {
+            "/rust.atom": answerWith(503, ""),
+            "/dates.rss": answerWith(500, ""),
+        },
+    });
+
+    assert.deepEqual(feedUrls.map((feedUrl) => state.feeds[feedUrl].failingSince), [null, "2026-12-09T13:31:12Z", builtAtText]);
+    const sourcesText = sourcesPage.replace(/<[^>]*>/g, " ").replace(/\s+/g, " ");
+    assert.match(sourcesText, /Rust blog 1 entry \S+\/rust\.atom failing since 2026-12-09 13:31 UTC ?: HTTP 503/);
+    assert.match(sourcesText, /Dates 1 entry \S+\/dates\.rss failing since 2026-12-09 14:01 UTC ?: HTTP 500/);
 });
 
 test("a second build with the same feeds writes the same state", async () => {
