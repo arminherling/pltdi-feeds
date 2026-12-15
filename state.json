@@ -133,8 +133,8 @@
       ]
     },
     "https://blog.rust-lang.org/feed.xml": {
-      "etag": "W/\"6b1b0cd8-28625\"",
-      "lastModified": "Thu, 10 Dec 2026 20:34:32 GMT",
+      "etag": "W/\"6b1b0ce3-28625\"",
+      "lastModified": "Thu, 10 Dec 2026 20:34:43 GMT",
       "siteUrl": "https://blog.rust-lang.org/",
       "failingSince": null,
       "firstSeen": {},
@@ -173,6 +173,41 @@
           "link": "https://blog.rust-lang.org/2026/11/03/Rustup-1.29.3/",
           "published": "2026-11-03T00:00:00Z",
           "preview": "The rustup team has published a new point release of rustup, 1.29.3. Rustup is the recommended tool to install Rust, a programming language that empowers everyone to build reliable and efficient software. What's new in rustup 1.29.3 This new patch release has fixed some minor regressions over the previous one: Fixed…"
+        },
+        {
+          "key": "blog.rust-lang.org/2026/10/26/how-to-fund-rust-contributors",
+          "title": "How to fund Rust contributors",
+          "link": "https://blog.rust-lang.org/2026/10/26/how-to-fund-rust-contributors/",
+          "published": "2026-10-26T00:00:00Z",
+          "preview": "TLDR: To fund general maintenance, donate to the Rust Foundation Maintainers Fund or sponsor the RustNL Maintainers Team To fund specific features and improvements, sponsor fundable Rust Project Goals To fund individual contributors, donate to their GitHub Sponsors accounts There is always so much to do in the Rust…"
+        },
+        {
+          "key": "blog.rust-lang.org/2026/10/20/Rustup-1.29.2",
+          "title": "Announcing rustup 1.29.2",
+          "link": "https://blog.rust-lang.org/2026/10/20/Rustup-1.29.2/",
+          "published": "2026-10-20T00:00:00Z",
+          "preview": "The rustup team is happy to announce the release of rustup version 1.29.2. Rustup is the recommended tool to install Rust, a programming language that empowers everyone to build reliable and efficient software. What's new in rustup 1.29.2 This is a small release which only updates the rustls-webpki and…"
+        },
+        {
+          "key": "blog.rust-lang.org/2026/10/15/Rust-1.99.1",
+          "title": "Announcing Rust 1.99.1",
+          "link": "https://blog.rust-lang.org/2026/10/15/Rust-1.99.1/",
+          "published": "2026-10-15T00:00:00Z",
+          "preview": "The Rust team has published a new point release of Rust, 1.99.1. Rust is a programming language that is empowering everyone to build reliable and efficient software. If you have a previous version of Rust installed via rustup, getting Rust 1.99.1 is as easy as: rustup update stable If you don't have it already, you…"
+        },
+        {
+          "key": "blog.rust-lang.org/2026/10/02/demoting-i686-windows-targets-to-std-only",
+          "title": "Demoting i686 Windows targets to std-only",
+          "link": "https://blog.rust-lang.org/2026/10/02/demoting-i686-windows-targets-to-std-only/",
+          "published": "2026-10-02T00:00:00Z",
+          "preview": "With Rust 1.100.0, the following changes to 32-bit Windows targets will happen: i686-pc-windows-msvc Tier 1 with host tools target will be demoted to Tier 1 without host tools. i686-pc-windows-gnu Tier 2 with host tools target will be demoted to Tier 2 without host tools. Builds of the standard library will continue…"
+        },
+        {
+          "key": "blog.rust-lang.org/2026/10/01/Rust-1.99.0",
+          "title": "Announcing Rust 1.99.0",
+          "link": "https://blog.rust-lang.org/2026/10/01/Rust-1.99.0/",
+          "published": "2026-10-01T00:00:00Z",
+          "preview": "The Rust team is happy to announce a new version of Rust, 1.99.0. Rust is a programming language empowering everyone to build reliable and efficient software. If you have a previous version of Rust installed via rustup, you can get 1.99.0 with: $ rustup update stable If you don't have it already, you can get rustup…"
         }
       ]
     },
@@ -183,6 +218,13 @@
       "failingSince": null,
       "firstSeen": {},
       "entries": [
+        {
+          "key": "go.dev/blog/llm-era",
+          "title": "Go Contributions in the LLM Era",
+          "link": "https://go.dev/blog/llm-era",
+          "published": "2026-12-14T00:00:00Z",
+          "preview": "Expectations of and policy for LLM-generated contributions to Go."
+        },
         {
           "key": "go.dev/blog/17years",
           "title": "Go Turns 17",
@@ -217,12 +259,40 @@
           "link": "https://go.dev/blog/interactive-refactoring",
           "published": "2026-10-16T00:00:00Z",
           "preview": "Introducing interactive refactoring in gopls and the LSP: a new capability that brings dynamic, multi-step refactorings into your favorite editor."
+        },
+        {
+          "key": "go.dev/blog/http-connection-reuse",
+          "title": "Better HTTP/1 connection reuse",
+          "link": "https://go.dev/blog/http-connection-reuse",
+          "published": "2026-10-14T00:00:00Z",
+          "preview": "Go 1.27 includes a change to the HTTP client that can make programs sending many sequential HTTP/1 requests significantly faster."
+        },
+        {
+          "key": "go.dev/blog/archsimd",
+          "title": "Arch-specific SIMD in Go",
+          "link": "https://go.dev/blog/archsimd",
+          "published": "2026-10-02T00:00:00Z",
+          "preview": "Go 1.27 introduces experimental arch-specific SIMD vector APIs"
+        },
+        {
+          "key": "go.dev/blog/simd-experiment",
+          "title": "Platform-independent SIMD in Go",
+          "link": "https://go.dev/blog/simd-experiment",
+          "published": "2026-09-24T00:00:00Z",
+          "preview": "Go 1.27 adds an experimental platform-agnostic SIMD API"
+        },
+        {
+          "key": "go.dev/blog/size-specialized-allocations",
+          "title": "Size-Specialized Memory Allocation",
+          "link": "https://go.dev/blog/size-specialized-allocations",
+          "published": "2026-09-16T00:00:00Z",
+          "preview": "Go 1.27 improves performance of small allocations using size-specialized allocation functions."
         }
       ]
     },
     "https://www.swift.org/atom.xml": {
-      "etag": "\"961e5-6627895cb7340\"",
-      "lastModified": "Sat, 12 Dec 2026 23:58:29 GMT",
+      "etag": "\"961e5-662add274d400\"",
+      "lastModified": "Tue, 15 Dec 2026 15:29:20 GMT",
       "siteUrl": null,
       "failingSince": null,
       "firstSeen": {},
@@ -261,6 +331,111 @@
           "link": "https://www.swift.org/blog/module-tracking-in-debug-info/",
           "published": "2026-09-11T15:30:00Z",
           "preview": "When your Swift program hits a breakpoint and stops so you can inspect it, the debugger’s expression evaluator has to find the exact Swift module your code was built from. Until now, that lookup wasn’t always precise. The upcoming Swift 6.4 release will include changes, begun in Swift 6.3, that address this by…"
+        },
+        {
+          "key": "swift.org/blog/whats-new-in-swift-august-2026",
+          "title": "What's new in Swift: August 2026 Edition",
+          "link": "https://www.swift.org/blog/whats-new-in-swift-august-2026/",
+          "published": "2026-09-04T16:30:00Z",
+          "preview": "Welcome to “What’s new in Swift,” a curated digest of releases, videos, and discussions in the Swift project and community. Here’s an update from guest contributor Simon Leeb on Swift’s progress as a language for web scenarios: Hi, Simon here! I am the creator of the elementary-swift project, a collection of packages…"
+        },
+        {
+          "key": "swift.org/blog/embedded-swift-improvements-coming-in-swift-6.4",
+          "title": "Embedded Swift Improvements Coming in Swift 6.4",
+          "link": "https://www.swift.org/blog/embedded-swift-improvements-coming-in-swift-6.4/",
+          "published": "2026-08-20T13:45:00Z",
+          "preview": "Embedded Swift is a subset of Swift that’s designed for low resource usage, making it capable of running on constrained environments like microcontrollers. Using a special compilation mode, Embedded Swift produces significantly smaller binaries than regular Swift. While a subset of the full language, the vast majority…"
+        },
+        {
+          "key": "swift.org/blog/whats-new-in-swift-july-2026",
+          "title": "What's new in Swift: July 2026 Edition",
+          "link": "https://www.swift.org/blog/whats-new-in-swift-july-2026/",
+          "published": "2026-08-07T15:30:00Z",
+          "preview": "Welcome to “What’s new in Swift,” a curated digest of releases, videos, and discussions in the Swift project and community. Swift is built by contributors working on far more than the language and compiler. Alexander Sandberg reflects on what that kind of contribution looks like, and why there’s a place for you too…"
+        },
+        {
+          "key": "swift.org/blog/whats-new-in-swift-june-2026",
+          "title": "What's new in Swift: June 2026 Edition",
+          "link": "https://www.swift.org/blog/whats-new-in-swift-june-2026/",
+          "published": "2026-07-02T16:00:00Z",
+          "preview": "Welcome to “What’s new in Swift,” a curated digest of releases, videos, and discussions in the Swift project and community. June was an exciting month for Swift, featuring announcements at WWDC and community events around the globe. We invited the organizers of one of them to share with us: Hey, it’s Mikaela and…"
+        },
+        {
+          "key": "swift.org/blog/swift-package-index-update",
+          "title": "Swift Package Index Update",
+          "link": "https://www.swift.org/blog/swift-package-index-update/",
+          "published": "2026-06-23T14:00:00Z",
+          "preview": "Since its launch, Swift Package Index has become an essential part of the Swift ecosystem, helping developers discover quality packages, evaluate compatibility, and make informed decisions about dependencies. Started by Dave Verwer and Sven A. Schmidt, the project currently indexes thousands of packages and serves as…"
+        },
+        {
+          "key": "swift.org/blog/migrating-truetype-hinting-to-swift",
+          "title": "Swift at Apple: Migrating the TrueType Hinting Interpreter",
+          "link": "https://www.swift.org/blog/migrating-truetype-hinting-to-swift/",
+          "published": "2026-06-12T10:00:00Z",
+          "preview": "TrueType is a widely used vector font standard for rendering text in web pages, PDFs, operating systems, and applications. Familiar fonts like Helvetica, Garamond, and Monaco are all built on TrueType outlines. The format specifies a hinting interpreter intended to help outlines rasterize faithfully on low-resolution…"
+        },
+        {
+          "key": "swift.org/blog/announcing-networking-workgroup",
+          "title": "Announcing the Networking Workgroup",
+          "link": "https://www.swift.org/blog/announcing-networking-workgroup/",
+          "published": "2026-06-04T10:00:00Z",
+          "preview": "The Swift Ecosystem Steering Group is excited to announce the creation of the Networking workgroup! Workgroups are community-led efforts, formally recognized by the project, to advance key areas of Swift. The primary goal is to guide the evolution of networking libraries, protocols, and APIs in the Swift ecosystem…"
+        },
+        {
+          "key": "swift.org/blog/whats-new-in-swift-may-2026",
+          "title": "What's new in Swift: May 2026 Edition",
+          "link": "https://www.swift.org/blog/whats-new-in-swift-may-2026/",
+          "published": "2026-06-03T21:45:00Z",
+          "preview": "Welcome to “What’s new in Swift,” a curated digest of releases, videos, and discussions in the Swift project and community. To start, we’re focusing on some of the many local meetup groups sharing Swift content: Around the world, local meetup groups and conferences bring Swift developers together, and some even…"
+        },
+        {
+          "key": "swift.org/blog/bringing-goodnotes-to-web-with-swift",
+          "title": "Bringing Goodnotes to the web with Swift and WebAssembly",
+          "link": "https://www.swift.org/blog/bringing-goodnotes-to-web-with-swift/",
+          "published": "2026-06-01T12:00:00Z",
+          "preview": "Goodnotes has been helping millions of users take handwritten notes on iPad for over a decade, earning recognition as Apple’s iPad App of the Year in 2022. Today, the same Swift code that powers our iOS app also runs seamlessly in web browsers through WebAssembly, delivering the exact same ink rendering and…"
+        },
+        {
+          "key": "swift.org/blog/whats-new-in-swift-april-2026",
+          "title": "What's new in Swift: April 2026 Edition",
+          "link": "https://www.swift.org/blog/whats-new-in-swift-april-2026/",
+          "published": "2026-05-01T10:30:00Z",
+          "preview": "Welcome to “What’s new in Swift,” a curated digest of releases, videos, and discussions in the Swift project and community. The 1.0 release of valkey-swift was recently announced on the Valkey blog. We’ve invited one of the authors to be this month’s guest contributor: Hi, I’m Adam Fowler, an open source developer…"
+        },
+        {
+          "key": "swift.org/blog/expanding-swift-ide-support",
+          "title": "Expanding Swift's IDE Support",
+          "link": "https://www.swift.org/blog/expanding-swift-ide-support/",
+          "published": "2026-04-08T10:00:00Z",
+          "preview": "You can now write Swift in a broader range of popular IDEs, including Cursor, VSCodium, AWS’s Kiro, and Google’s Antigravity. By leveraging VS Code extension compatibility, these editors tap directly into the Open VSX Registry, where the official Swift extension is now live. Swift has long supported development using…"
+        },
+        {
+          "key": "swift.org/blog/whats-new-in-swift-march-2026",
+          "title": "What's new in Swift: March 2026 Edition",
+          "link": "https://www.swift.org/blog/whats-new-in-swift-march-2026/",
+          "published": "2026-03-31T14:30:00Z",
+          "preview": "Welcome to “What’s new in Swift,” a curated digest of releases, videos, and discussions in the Swift project and community. Swift 6.3 has been released, expanding Swift into new domains and improving developer ergonomics. A highlight of its release is work to improve cross-platform build tooling. Owen Voorhees shares…"
+        },
+        {
+          "key": "swift.org/blog/swift-6.3-released",
+          "title": "Swift 6.3 Released",
+          "link": "https://www.swift.org/blog/swift-6.3-released/",
+          "published": "2026-03-24T10:00:00Z",
+          "preview": "Swift is designed to be the language you reach for at every layer of the software stack. Whether you’re building embedded firmware, internet-scale services, or full-featured mobile apps, Swift delivers strong safety guarantees, performance control when you need it, and expressive language features and APIs. Swift 6.3…"
+        },
+        {
+          "key": "swift.org/blog/building-privacy-first-analytics-with-swift",
+          "title": "Swift at scale: building the TelemetryDeck analytics service",
+          "link": "https://www.swift.org/blog/building-privacy-first-analytics-with-swift/",
+          "published": "2026-03-06T11:00:00Z",
+          "preview": "TelemetryDeck is an app analytics service specifically for developers, designed to manage usage analytics that are anonymized, privacy-focused, and really easy to use. TelemetryDeck is managing the data of over 16 million people every month, helping thousands of app publishers improve their products, and we’re doing…"
+        },
+        {
+          "key": "swift.org/blog/whats-new-in-swift-february-2026",
+          "title": "What's new in Swift: February 2026 Edition",
+          "link": "https://www.swift.org/blog/whats-new-in-swift-february-2026/",
+          "published": "2026-03-02T14:05:00Z",
+          "preview": "Welcome to this edition of “What’s New in Swift,” where we share interesting projects and updates in the Swift community that deserve visibility to a broader audience. FOSDEM is the largest open source conference in the world, and this year Swift was featured in talks across multiple tracks and a dedicated…"
         }
       ]
     },
@@ -271,6 +446,41 @@
       "failingSince": null,
       "firstSeen": {},
       "entries": [
+        {
+          "key": "tunbury.org/2026/12/14/week-50",
+          "title": "Notes from week 50",
+          "link": "https://www.tunbury.org/2026/12/14/week-50/",
+          "published": "2026-12-14T09:00:00Z",
+          "preview": "This week, the Macs moved to Cambridge, and day10’s base images now refresh daily rather than weekly. The other day10 work was mostly finishing the base-package comparison, and doris turned out to need a newer kernel than Ubuntu 26.04 includes. On the fun side, Doom now runs on a RISC-V core written in Hardcaml, which…"
+        },
+        {
+          "key": "patrick.sirref.org/ocaml-roundup-november-2026",
+          "title": "OCaml Roundup: November 2026",
+          "link": "https://patrick.sirref.org/ocaml-roundup-november-2026/",
+          "published": "2026-12-14T00:00:00Z",
+          "preview": "November saw a lot of progress on low-level systems libraries powering Merry including: in the ZFS bindings, the readline alternative bruit, and in the process…"
+        },
+        {
+          "key": "youtube.com/watch/aQ27kHpNGd4?version=3",
+          "title": "Compiling OxCaml to LLVM through MLIR · FUN OCaml 2027",
+          "link": "https://www.youtube.com/watch/aQ27kHpNGd4?version=3",
+          "published": "2026-12-13T04:30:41Z",
+          "preview": "Can OCaml compile through MLIR and LLVM? Moonshot, an experimental fork of OxCaml, translates the typed AST into a custom MLIR dialect and lowers it to LLVM, keeping types, layouts and modes all the way down, for things like unboxed floats and auto-vectorization. Deval Gupta and Vishruth Thimmaiah present \"Compiling…"
+        },
+        {
+          "key": "youtube.com/watch/oGih3ouxXWo?version=3",
+          "title": "Build your own blog in OCaml with YOCaml · FUN OCaml 2027",
+          "link": "https://www.youtube.com/watch/oGih3ouxXWo?version=3",
+          "published": "2026-12-12T04:30:44Z",
+          "preview": "How do you build a blog in OCaml? With YOCaml, a static site generator popular in the OCaml community. In this hands-on workshop you set up the project, use existing data models, create your own, and leave with a blog that is easy to host. Xavier Van de Woestyne runs the workshop \"Your OCaml's Blog Using YOCaml\" at…"
+        },
+        {
+          "key": "tunbury.org/2026/12/10/hardcaml-rv32im",
+          "title": "Doom on an RV32IM core in Hardcaml",
+          "link": "https://www.tunbury.org/2026/12/10/hardcaml-rv32im/",
+          "published": "2026-12-10T18:00:00Z",
+          "preview": "After ZINC, the Nexys A7 was still on my desk, so I tried something frivolous. The ZINC core runs at 50 MHz, roughly a 486-class clock, and Doom was playable on a 486. Could a RISC-V core written in Hardcaml run Doom?"
+        },
         {
           "key": "youtube.com/watch/2Z8QIMOG-OQ?version=3",
           "title": "Where will OCaml hackers be in 2027? FUN OCaml, Bengaluru",
@@ -300,18 +510,298 @@
           "preview": "The OCaml compiler is written in OCaml. To build it, you need an OCaml compiler, which presents a chicken-and-egg problem. To sidestep this difficulty, the repository contains a binary version of the OCaml compiler, boot/ocamlc, the “bootstrap compiler”. This binary compiler is used to build the current compiler from…"
         },
         {
+          "key": "tunbury.org/2026/12/07/week-49",
+          "title": "Notes from week 49",
+          "link": "https://www.tunbury.org/2026/12/07/week-49/",
+          "published": "2026-12-07T09:00:00Z",
+          "preview": "Most of this week was day10 again, checking results that differed from OBuilder’s for reasons unrelated to the package. The ocaml.org crawler fix was merged and deployed, OCaml 4.14.5 reached the macOS playbooks, and the 32-bit OCaml nightly failed because upstream tests failed."
+        },
+        {
           "key": "anil.recoil.org/notes/2026w49",
           "title": ".plan-26-49: God save the (AI) King",
           "link": "https://anil.recoil.org/notes/2026w49",
           "published": "2026-12-06T00:00:00Z",
           "preview": "Reading the Dumfries House AI principles, musings on the CST 1A Tripos, and signing the Contributor Pledge."
+        },
+        {
+          "key": "tunbury.org/2026/12/02/zinc-fpga",
+          "title": "ZINC: an OCaml bytecode CPU on a Nexys A7",
+          "link": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
+          "published": "2026-12-02T18:00:00Z",
+          "preview": "I’ve had a Digilent Nexys A7-100T sitting in its box for a while. The reason it was still in the box is that I couldn’t think of what to do with it. LED counters, VGA, UARTs, soft RISC-V cores and retro CPUs on FPGAs are all well-trodden ground. I recently enjoyed a YouTube series about building a 6502 on an FPGA…"
+        },
+        {
+          "key": "gazagnaire.org/blog/2026-12-02-cormack-unikernels.html",
+          "title": "Unikernels in 2026: a conversation with Justin Cormack",
+          "link": "https://gazagnaire.org/blog/2026-12-02-cormack-unikernels.html",
+          "published": "2026-12-02T00:00:00Z",
+          "preview": "Notes from a chat with Justin Cormack: Git, container images and satellite updates are the same design, proofs are easier now, and using AI to collaborate is still unsolved."
+        },
+        {
+          "key": "alan.petitepomme.net/cwn/2026.12.01.html",
+          "title": "OCaml Weekly News, 01 Dec 2026",
+          "link": "https://alan.petitepomme.net/cwn/2026.12.01.html",
+          "published": "2026-12-01T12:00:00Z",
+          "preview": "Parseff: parser combinator library for OCaml 5 Eliom 13, Ocsigen Start 9 and Ocsigen Toolkit 5 First alpha release of OCaml 5.6.0"
+        },
+        {
+          "key": "tunbury.org/2026/11/30/week-48",
+          "title": "Notes from week 48",
+          "link": "https://www.tunbury.org/2026/11/30/week-48/",
+          "published": "2026-11-30T09:00:00Z",
+          "preview": "The good news this week is that day10 now downloads each source archive just once on each host. Otherwise, the week was mostly about getting OCaml 4.14.5 out to the workers and comparing what’s in the OBuilder and day10 base images, until a crawler made ocaml.org very slow on Sunday afternoon."
+        },
+        {
+          "key": "anil.recoil.org/notes/2026w48",
+          "title": ".plan-26-48: Smells like token spirit",
+          "link": "https://anil.recoil.org/notes/2026w48",
+          "published": "2026-11-29T00:00:00Z",
+          "preview": "Cambridge gets a local LLM service, a paper on displaced production accepted, reporting to MacArthur, presenting Tessera at Wolfson, and hardening more OCaml code."
+        },
+        {
+          "key": "ocsigen.org/blog/posts/eliom-13-ocsigen-start-9-ocsigen-toolkit-5.html",
+          "title": "Eliom 13, Ocsigen Start 9 and Ocsigen Toolkit 5",
+          "link": "https://ocsigen.org/blog/posts/eliom-13-ocsigen-start-9-ocsigen-toolkit-5.html",
+          "published": "2026-11-29T00:00:00Z",
+          "preview": "Eliom 13, Ocsigen Start 9 and Ocsigen Toolkit 5 are out. They are released together, as one modernized stack: hierarchical module names everywhere, a shared build system, new project templates, persistent data stored as JSON instead of Mars…"
+        },
+        {
+          "key": "tarides.com/blog/2026-11-26-wax",
+          "title": "Wax: A User-Friendly Syntax for WebAssembly",
+          "link": "https://tarides.com/blog/2026-11-26-wax",
+          "published": "2026-11-26T00:00:00Z",
+          "preview": "Wax is a Rust-like syntax for WebAssembly, with an OCaml toolchain that converts between Wax, WAT and binary Wasm in every direction."
+        },
+        {
+          "key": "alan.petitepomme.net/cwn/2026.11.24.html",
+          "title": "OCaml Weekly News, 24 Nov 2026",
+          "link": "https://alan.petitepomme.net/cwn/2026.11.24.html",
+          "published": "2026-11-24T12:00:00Z",
+          "preview": "console: making OCaml CLI tools look good! ocaml-emcc 1.0: OCaml programs and their C stubs to WebAssembly ochre, a syntax highlighter for OCaml Announcing the first release of Alice, a radical OCaml build system Opam-repository: new PR check ~opam-review~ hermetic, eio-chaos, eio-fs, eio-net: using Eio capabilities…"
+        },
+        {
+          "key": "tunbury.org/2026/11/23/week-47",
+          "title": "Notes from week 47",
+          "link": "https://www.tunbury.org/2026/11/23/week-47/",
+          "published": "2026-11-23T09:00:00Z",
+          "preview": "day10 now builds every package offline on all four platforms, matching obuilder; a use-after-free went away by building with OCaml 4.14; banning immutable let rec cycles breaks about 30% of opam-repository until 41 patches are applied; the Windows lazy-writer workaround held up in a controlled trial; and most machines…"
+        },
+        {
+          "key": "gazagnaire.org/blog/2026-11-23-eio-fs-net.html",
+          "title": "Chaos engineering as a library",
+          "link": "https://gazagnaire.org/blog/2026-11-23-eio-fs-net.html",
+          "published": "2026-11-23T00:00:00Z",
+          "preview": "Testing what a program does when the power goes out or the network drops, from an ordinary unit test that hands it a simulated disk and network."
+        },
+        {
+          "key": "anil.recoil.org/notes/2026w47",
+          "title": ".plan-26-47: One ring to rule them all, but not on Windows",
+          "link": "https://anil.recoil.org/notes/2026w47",
+          "published": "2026-11-22T00:00:00Z",
+          "preview": "Label crawlers go places, musing on software engineering, and enjoying a new classical LoTR album."
+        },
+        {
+          "key": "anil.recoil.org/notes/software-too-complex-for-humans",
+          "title": "Was software just always too complex for humans?",
+          "link": "https://anil.recoil.org/notes/software-too-complex-for-humans",
+          "published": "2026-11-22T00:00:00Z",
+          "preview": "Musings on whether we (as a species) royally screwed up by trying to run before we could walk with software in society"
+        },
+        {
+          "key": "blog.robur.coop/articles/2026-11-19-chaos.html",
+          "title": "Chaos, a simple NTP server as an unikernel for you!",
+          "link": "https://blog.robur.coop/articles/2026-11-19-chaos.html",
+          "published": "2026-11-19T00:00:00Z",
+          "preview": "How we implemented Chaos"
+        },
+        {
+          "key": "alan.petitepomme.net/cwn/2026.11.17.html",
+          "title": "OCaml Weekly News, 17 Nov 2026",
+          "link": "https://alan.petitepomme.net/cwn/2026.11.17.html",
+          "published": "2026-11-17T12:00:00Z",
+          "preview": "A Hardcaml port of Niklaus Wirth's Project Oberon RISC5 machine runs DOOM at 15 fps mfetch, a simple tool to fetch your dependencies Bootstrapping the OCaml compiler Dune 3.25 New release of Merlin and OCaml LSP Forester 6.0"
+        },
+        {
+          "key": "tunbury.org/2026/11/16/week-46",
+          "title": "Notes from week 46",
+          "link": "https://www.tunbury.org/2026/11/16/week-46/",
+          "published": "2026-11-16T09:00:00Z",
+          "preview": "day10 now builds on every platform obuilder does: Linux, Windows, macOS and FreeBSD; CephFS spent the week being slow; monteverde’s replacement drive has the same fault as the one it replaced; and Greenland is nearly done."
+        },
+        {
+          "key": "anil.recoil.org/notes/2026w46",
+          "title": ".plan-26-46: I bless the rains down in Madagascar",
+          "link": "https://anil.recoil.org/notes/2026w46",
+          "published": "2026-11-15T00:00:00Z",
+          "preview": "Tessera reaches Madagascar, gave an IUCN mitigation webinar, the Haven forest protocol soft-launches, started working a UK hydrology model, and making OxCaml more deployable with self-hosted ATProto pipelines."
+        },
+        {
+          "key": "lambdafoo.com/posts/2026-11-15-curry-mode.html",
+          "title": "curry: a modern Emacs mode for Haskell",
+          "link": "https://lambdafoo.com/posts/2026-11-15-curry-mode.html",
+          "published": "2026-11-15T00:00:00Z",
+          "preview": "Back in April I wrote about a month of Elisp and finished by mentioning that, having experienced neocaml (a modern Emacs mode for OCaml), I'd started writing a tree-sitter powered Emacs package for Haskell. That package is curry-mode, and I'm releasing version 0.1.0. curry-mode is a major mode for Haskell built on…"
+        },
+        {
+          "key": "signals-threads.simplecast.com/episodes/trading-at-the-speed-of-chat-with-chloe-casale-EM2186Gc",
+          "title": "Trading at the Speed of… Chat? with Chloe Casale",
+          "link": "https://signals-threads.simplecast.com/episodes/trading-at-the-speed-of-chat-with-chloe-casale-EM2186Gc",
+          "published": "2026-11-13T18:34:09Z",
+          "preview": "Chloe Casale was planning to be an auto mechanic before taking an intro CS class on a bet. After a stint as a Forward Deployed Engineer at Palantir, Chloe came to Jane Street with no background in OCaml or finance. Now she leads a team of “desk devs” building tools for client-facing traders."
+        },
+        {
+          "key": "youtube.com/watch/UExgCSJdIn4?version=3",
+          "title": "Trading at the speed of… chat?",
+          "link": "https://www.youtube.com/watch/UExgCSJdIn4?version=3",
+          "published": "2026-11-13T18:00:13Z",
+          "preview": "Chloe Casale was planning to be an auto mechanic before taking an intro CS class on a bet. After a stint as a Forward Deployed Engineer at Palantir, Chloe came to Jane Street with no background in OCaml or finance. Now she leads a team of “desk devs” building tools for client-facing traders. In this episode, Ron and…"
+        },
+        {
+          "key": "tarides.com/blog/2026-11-12-fixing-a-stack-overflow-shrank-js-of-ocaml-output-by-16",
+          "title": "Fixing a Stack Overflow Shrank Js_of_ocaml Output by 16%",
+          "link": "https://tarides.com/blog/2026-11-12-fixing-a-stack-overflow-shrank-js-of-ocaml-output-by-16",
+          "published": "2026-11-12T00:00:00Z",
+          "preview": "Fixing a stack overflow in js_of_ocaml cut local variables by 91% and compressed output by 16%, via variable coalescing and constant sinking."
+        },
+        {
+          "key": "alan.petitepomme.net/cwn/2026.11.10.html",
+          "title": "OCaml Weekly News, 10 Nov 2026",
+          "link": "https://alan.petitepomme.net/cwn/2026.11.10.html",
+          "published": "2026-11-10T12:00:00Z",
+          "preview": "neocaml 0.11 OSEC-2026-30: OCaml runtime \"ephemeron data is freed while still referenced\" OSEC-2026-28: github.com/ocaml/ocaml.org: Unauthenticated arbitrary file read via path traversal in ~/conferences/ocaml/**~ OCaml 4.14.5 released rocq-typescript-extraction (experimental): Extract Rocq definitions to TypeScript…"
+        },
+        {
+          "key": "patrick.sirref.org/ocaml-roundup-october-2026",
+          "title": "OCaml Roundup: October 2026",
+          "link": "https://patrick.sirref.org/ocaml-roundup-october-2026/",
+          "published": "2026-11-10T00:00:00Z",
+          "preview": "Lots going in October, including: Attending SOOCon26 in BelfastMerging derivers in ppxlibUpdating Graft to Forester 6.0Building a playground for Michael's…"
+        },
+        {
+          "key": "dra27.uk/blog/platform/2026/11/10/thank-you-appveyor.html",
+          "title": "Thank you, AppVeyor",
+          "link": "https://www.dra27.uk/blog/platform/2026/11/10/thank-you-appveyor.html",
+          "published": "2026-11-10T00:00:00Z",
+          "preview": "Just under 11 years ago, Christophe Troestler opened ocaml/ocaml#307 and the OCaml project’s association with AppVeyor began."
+        },
+        {
+          "key": "tunbury.org/2026/11/09/week-45",
+          "title": "Notes from week 45",
+          "link": "https://www.tunbury.org/2026/11/09/week-45/",
+          "published": "2026-11-09T09:00:00Z",
+          "preview": "day10 builds Windows packages again and agrees with GitHub Actions on all but a handful of explainable cells; OCaml 5 has been killed by Ctrl-Break since 2022; opam 2.6 reached every CI; a page cache saved 0.64 seconds; and one CephFS metadata server was doing all the work."
+        },
+        {
+          "key": "gazagnaire.org/blog/2026-11-09-alcotest-dune-release.html",
+          "title": "Alcotest: finding flaky OCaml tests with JUnit reports",
+          "link": "https://gazagnaire.org/blog/2026-11-09-alcotest-dune-release.html",
+          "published": "2026-11-09T00:00:00Z",
+          "preview": "Alcotest can now write JUnit reports with no change to your tests, enough to chart which tests are flaky and which broke, and tags put a flaky test aside. It also nests tests and runs under wasm, and dune-release gets Windows fixes."
+        },
+        {
+          "key": "anil.recoil.org/notes/2026w45",
+          "title": ".plan-26-45: Welcome to the House of Fun",
+          "link": "https://anil.recoil.org/notes/2026w45",
+          "published": "2026-11-08T00:00:00Z",
+          "preview": "Tessera wins the OpenUK software award, local AI agents pass the Red List exam, FoCS lecturing wraps up, OxCaml ox9 and an OpenWrt router rebellion, Eio sandbox fixes, a brief-powered Tangled spindle, a DuckDB index of UK labels, Tom Loosemore on personal agents, Taposaur, Rex, and a Madagascar field app."
+        },
+        {
+          "key": "anil.recoil.org/notes/oxcaml-ox9-improvements",
+          "title": "Checking out the latest features in OxCaml 5.4.0+ox9",
+          "link": "https://anil.recoil.org/notes/oxcaml-ox9-improvements",
+          "published": "2026-11-06T00:00:00Z",
+          "preview": "What changed between OxCaml 5.2.0+minus39 and 5.4.0+ox9, covering unboxed values, atomic fields, safer effects, and experimental polymorphism over layouts and modes."
+        },
+        {
+          "key": "blog.janestreet.com/writing-a-dsl-for-high-performance-parallel-programming-in-oxcaml",
+          "title": "Writing a DSL for high performance parallel programming in OxCaml",
+          "link": "https://blog.janestreet.com/writing-a-dsl-for-high-performance-parallel-programming-in-oxcaml/",
+          "published": "2026-11-06T00:00:00Z",
+          "preview": "The following is part of a series of posts about 2026 summer intern projects—for more, see “What the interns have wrought, special jumbo 2026 edition”"
+        },
+        {
+          "key": "batsov.com/articles/2026/11/05/neocaml-0-11-oxcaml-indentation-styles-and-odoc",
+          "title": "Neocaml 0.11: OxCaml, Indentation Styles, and odoc",
+          "link": "https://batsov.com/articles/2026/11/05/neocaml-0-11-oxcaml-indentation-styles-and-odoc/",
+          "published": "2026-11-05T05:30:00Z",
+          "preview": "I’m happy to announce that neocaml 0.11 is out! I never got around to writing about 0.10, which was mostly about neocaml-utop (a utop backend that talks to utop via its native editor protocol), but 0.11 is a different story."
+        },
+        {
+          "key": "gilwath.com/articles/from_scala_to_ocaml_part4.html",
+          "title": "Discovering OCaml as a Scala Developer Part 4: Testing against a real PostgreSQL",
+          "link": "https://gilwath.com/articles/from_scala_to_ocaml_part4.html",
+          "published": "2026-11-05T00:00:00Z",
+          "preview": "Writing integration tests for our task store against a real PostgreSQL database, with MUnit and Testcontainers on one side and Alcotest and testcontainers-ocaml on the other"
+        },
+        {
+          "key": "alan.petitepomme.net/cwn/2026.11.03.html",
+          "title": "OCaml Weekly News, 03 Nov 2026",
+          "link": "https://alan.petitepomme.net/cwn/2026.11.03.html",
+          "published": "2026-11-03T12:00:00Z",
+          "preview": "k7 0.9.0: record and replay CLI outputsdune tracingconsole: making OCaml CLI tools look good!imguiml 1.93.0Introcaml 5.5.2ocaml-ssl 0.8.1"
+        },
+        {
+          "key": "lexifi.com/blog/ocaml/template-language-cst",
+          "title": "From AST to CST: rebuilding the parser of our template language",
+          "link": "https://www.lexifi.com/blog/ocaml/template-language-cst/",
+          "published": "2026-11-03T00:00:00Z",
+          "preview": "This post is about a piece of infrastructure that we rebuilt over the last few months: the parser of the template language used inside LexiFi’s products. More precisely, it is about the switch from a classic parser producing an abstract syntax tree (AST) to one producing a concrete syntax tree (CST)."
+        },
+        {
+          "key": "tunbury.org/2026/11/02/week-44",
+          "title": "Notes from week 44",
+          "link": "https://www.tunbury.org/2026/11/02/week-44/",
+          "published": "2026-11-02T09:00:00Z",
+          "preview": "Greenland is being processed into the Zarr store on a single L4; day10 stopped refreshing its base images and started carrying every package it might need; a five-year-old lwt workaround turned out to be the bug; monteverde’s drive was failing after all; and a kernel CVE was mitigated across 90 hosts in an evening."
+        },
+        {
+          "key": "gazagnaire.org/blog/2026-11-02-console.html",
+          "title": "console: Making OCaml Command-Line Tools Look Good",
+          "link": "https://gazagnaire.org/blog/2026-11-02-console.html",
+          "published": "2026-11-02T00:00:00Z",
+          "preview": "An OCaml library for command-line tools that draw live tables and progress rows like full-screen apps but keep their output in the scrollback, shown with imitations of docker and cargo."
+        },
+        {
+          "key": "anil.recoil.org/notes/2026w44",
+          "title": ".plan-26-44: Commons People",
+          "link": "https://anil.recoil.org/notes/2026w44",
+          "published": "2026-11-01T00:00:00Z",
+          "preview": "Keynoted the OpenUK Space Tech Radar launch with Tessera shortlisted for an OpenUK award, building a UK label map for Tessera from open government data, Tangled upgrades towards a data commons, new Part II weeknoters, Pembroke recaps, a ZoologyCon practice talk, and rules for AI in academic writing."
+        },
+        {
+          "key": "blog.robur.coop/articles/2026-10-30-migrating-mollymawk-to-mkernel.html",
+          "title": "Migrating Mollymawk to mkernel, mnet, and vif",
+          "link": "https://blog.robur.coop/articles/2026-10-30-migrating-mollymawk-to-mkernel.html",
+          "published": "2026-10-30T00:00:00Z",
+          "preview": "Moving Mollymawk from MirageOS and Lwt to our new OCaml 5 unikernel ecosystem."
+        },
+        {
+          "key": "tarides.com/blog/2026-10-29-tessera-a-new-era-of-open-source-earth-intelligence-from-space",
+          "title": "Tessera: A New Era of Open-Source Earth Intelligence from Space",
+          "link": "https://tarides.com/blog/2026-10-29-tessera-a-new-era-of-open-source-earth-intelligence-from-space",
+          "published": "2026-10-29T00:00:00Z",
+          "preview": "Tessera is an open-source AI model, co-funded by Tarides, that turns petabytes of satellite imagery into Earth analysis you can run on a laptop."
+        },
+        {
+          "key": "alan.petitepomme.net/cwn/2026.10.27.html",
+          "title": "OCaml Weekly News, 27 Oct 2026",
+          "link": "https://alan.petitepomme.net/cwn/2026.10.27.html",
+          "published": "2026-10-27T12:00:00Z",
+          "preview": "uniker.nl - Unikernels in OCamlAnnouncing segmap, a fast data structure for renamingshexen.0.1intel_hex.1.0Js_of_ocaml / Wasm_of_ocaml 6.5TIFF Inspector: an ocaml-tiff based inspector, with an in-browser OCaml playgroundOCaml 5.5.2 releasedbytream.0.4First release of spvecocaml-emcc: compile OCaml programs with their…"
+        },
+        {
+          "key": "tunbury.org/2026/10/26/week-43",
+          "title": "Notes from week 43",
+          "link": "https://www.tunbury.org/2026/10/26/week-43/",
+          "published": "2026-10-26T09:00:00Z",
+          "preview": "ocaml.org memory and CPU improvements; the first Tessera block processed straight into the Zarr store; a CephFS kernel bug that returned zeros for files that were fine; and day10 updates."
         }
       ]
     },
     "https://ziglang.org/news/index.xml": {
-      "etag": "W/\"6b1de184-21a5\"",
-      "lastModified": "Sun, 13 Dec 2026 00:06:28 GMT",
-      "siteUrl": null,
+      "etag": "W/\"6b20843c-21a5\"",
+      "lastModified": "Tue, 15 Dec 2026 00:05:16 GMT",
+      "siteUrl": "https://ziglang.org/news/",
       "failingSince": null,
       "firstSeen": {},
       "entries": [
@@ -349,13 +839,195 @@
           "link": "https://ziglang.org/news/0.16.0-released/",
           "published": "2026-04-14T00:00:00Z",
           "preview": ""
+        },
+        {
+          "key": "ziglang.org/news/migrating-from-github-to-codeberg",
+          "title": "Migrating from GitHub to Codeberg",
+          "link": "https://ziglang.org/news/migrating-from-github-to-codeberg/",
+          "published": "2025-11-26T00:00:00Z",
+          "preview": ""
+        },
+        {
+          "key": "ziglang.org/news/first-outage",
+          "title": "The First ziglang.org Outage",
+          "link": "https://ziglang.org/news/first-outage/",
+          "published": "2025-09-08T00:00:00Z",
+          "preview": ""
+        },
+        {
+          "key": "ziglang.org/news/2025-financials",
+          "title": "2025 Financial Report and Fundraiser",
+          "link": "https://ziglang.org/news/2025-financials/",
+          "published": "2025-09-02T00:00:00Z",
+          "preview": ""
+        },
+        {
+          "key": "ziglang.org/news/announcing-community-mirrors",
+          "title": "Community Mirrors: A Better Way To Download Zig",
+          "link": "https://ziglang.org/news/announcing-community-mirrors/",
+          "published": "2025-06-30T00:00:00Z",
+          "preview": ""
+        },
+        {
+          "key": "ziglang.org/news/0.14.0-delayed",
+          "title": "Good News! 0.14.0 Delayed",
+          "link": "https://ziglang.org/news/0.14.0-delayed/",
+          "published": "2025-02-14T18:20:33Z",
+          "preview": ""
+        },
+        {
+          "key": "ziglang.org/news/second-donor-bounty",
+          "title": "Donor Bounty: Add Support for '-x' In Zig's macOS Linker",
+          "link": "https://ziglang.org/news/second-donor-bounty/",
+          "published": "2025-02-13T00:00:00Z",
+          "preview": ""
+        },
+        {
+          "key": "ziglang.org/news/what-to-expect-from-release-month",
+          "title": "What to Expect from Release Month",
+          "link": "https://ziglang.org/news/what-to-expect-from-release-month/",
+          "published": "2025-01-17T01:46:51Z",
+          "preview": ""
+        },
+        {
+          "key": "ziglang.org/news/300k-from-mitchellh",
+          "title": "300k USD Donation Pledged by Mitchell Hashimoto",
+          "link": "https://ziglang.org/news/300k-from-mitchellh/",
+          "published": "2024-10-01T00:00:00Z",
+          "preview": ""
+        },
+        {
+          "key": "ziglang.org/news/website-zine",
+          "title": "The Zig Website Has Been Re-engineered",
+          "link": "https://ziglang.org/news/website-zine/",
+          "published": "2024-09-30T00:00:00Z",
+          "preview": ""
+        },
+        {
+          "key": "ziglang.org/news/migrate-to-self-hosting",
+          "title": "Migrating from AWS to Self-Hosting",
+          "link": "https://ziglang.org/news/migrate-to-self-hosting/",
+          "published": "2024-09-12T20:52:45Z",
+          "preview": ""
+        },
+        {
+          "key": "ziglang.org/news/carmen-the-allocgator",
+          "title": "Introducing Carmen the Allocgator",
+          "link": "https://ziglang.org/news/carmen-the-allocgator/",
+          "published": "2024-06-10T00:00:00Z",
+          "preview": ""
+        },
+        {
+          "key": "ziglang.org/news/welcome-matthew-lugg",
+          "title": "Matthew Lugg Joins the Core Zig Team",
+          "link": "https://ziglang.org/news/welcome-matthew-lugg/",
+          "published": "2024-02-12T19:36:26Z",
+          "preview": ""
+        },
+        {
+          "key": "ziglang.org/news/first-donor-bounty",
+          "title": "Donor Bounty: Labeled Switch Continue Syntax",
+          "link": "https://ziglang.org/news/first-donor-bounty/",
+          "published": "2024-01-23T01:00:00Z",
+          "preview": ""
+        },
+        {
+          "key": "ziglang.org/news/announcing-donor-bounties",
+          "title": "Donor Bounties: A New Kind of Feature Bounty",
+          "link": "https://ziglang.org/news/announcing-donor-bounties/",
+          "published": "2024-01-23T00:00:00Z",
+          "preview": ""
+        },
+        {
+          "key": "ziglang.org/news/2024-financials",
+          "title": "2024 Financial Report and Fundraiser",
+          "link": "https://ziglang.org/news/2024-financials/",
+          "published": "2024-01-16T00:00:00Z",
+          "preview": ""
+        },
+        {
+          "key": "ziglang.org/news/bounties-damage-open-source-projects",
+          "title": "Bounties Damage Open Source Projects",
+          "link": "https://ziglang.org/news/bounties-damage-open-source-projects/",
+          "published": "2023-09-14T19:54:33Z",
+          "preview": ""
+        },
+        {
+          "key": "ziglang.org/news/welcome-jacob-young",
+          "title": "Jacob Young Joins the Core Zig Team",
+          "link": "https://ziglang.org/news/welcome-jacob-young/",
+          "published": "2023-07-31T22:23:08Z",
+          "preview": ""
+        },
+        {
+          "key": "ziglang.org/news/0.11.0-postponed-again",
+          "title": "The Upcoming Release Postponed Two More Weeks and Lacks Async Functions",
+          "link": "https://ziglang.org/news/0.11.0-postponed-again/",
+          "published": "2023-07-19T02:27:18Z",
+          "preview": ""
+        },
+        {
+          "key": "ziglang.org/news/goodbye-cpp",
+          "title": "Goodbye to the C++ Implementation of Zig",
+          "link": "https://ziglang.org/news/goodbye-cpp/",
+          "published": "2022-12-07T20:13:00Z",
+          "preview": ""
+        },
+        {
+          "key": "ziglang.org/news/financials-update",
+          "title": "Updated Public Financial Information",
+          "link": "https://ziglang.org/news/financials-update/",
+          "published": "2022-01-31T00:00:00Z",
+          "preview": ""
+        },
+        {
+          "key": "ziglang.org/news/jakub-konka-hired-full-time",
+          "title": "Jakub Konka Hired Full Time",
+          "link": "https://ziglang.org/news/jakub-konka-hired-full-time/",
+          "published": "2021-04-05T21:05:00Z",
+          "preview": ""
+        },
+        {
+          "key": "ziglang.org/news/website-i18n-redesign",
+          "title": "Website Redesigned with Community-Sourced Translations",
+          "link": "https://ziglang.org/news/website-i18n-redesign/",
+          "published": "2021-01-12T22:27:33Z",
+          "preview": ""
+        },
+        {
+          "key": "ziglang.org/news/zig-0.7.1",
+          "title": "Zig 0.7.1 Released: 69 Bugs Fixed",
+          "link": "https://ziglang.org/news/zig-0.7.1/",
+          "published": "2020-12-13T00:00:00Z",
+          "preview": ""
+        },
+        {
+          "key": "ziglang.org/news/fosdem-2021",
+          "title": "Zig at FOSDEM 2021: CfP is Open!",
+          "link": "https://ziglang.org/news/fosdem-2021/",
+          "published": "2020-12-05T00:00:00Z",
+          "preview": ""
+        },
+        {
+          "key": "ziglang.org/news/statement-regarding-zen-programming-language",
+          "title": "Zigソフトウェア財団とZenプログラミング言語に関する声明",
+          "link": "https://ziglang.org/news/statement-regarding-zen-programming-language/",
+          "published": "2020-09-14T00:00:00Z",
+          "preview": ""
+        },
+        {
+          "key": "ziglang.org/news/announcing-zig-software-foundation",
+          "title": "Announcing the Zig Software Foundation",
+          "link": "https://ziglang.org/news/announcing-zig-software-foundation/",
+          "published": "2020-07-11T00:00:00Z",
+          "preview": ""
         }
       ]
     },
     "https://odin-lang.org/categories/newsletter/index.xml": {
-      "etag": "W/\"6b16a662-2479\"",
-      "lastModified": "Mon, 07 Dec 2026 12:28:18 GMT",
-      "siteUrl": null,
+      "etag": "W/\"6b212178-2479\"",
+      "lastModified": "Tue, 15 Dec 2026 11:16:08 GMT",
+      "siteUrl": "https://odin-lang.org/categories/newsletter/",
       "failingSince": null,
       "firstSeen": {},
       "entries": [
@@ -393,6 +1065,160 @@
           "link": "https://odin-lang.org/news/newsletter-2026-spring-summer/",
           "published": "2026-08-07T00:00:00Z",
           "preview": "Highlights for Spring & Summer of 2026"
+        },
+        {
+          "key": "odin-lang.org/news/newsletter-2026-q1",
+          "title": "2025 Q4 and 2026 Q1 Newsletter",
+          "link": "https://odin-lang.org/news/newsletter-2026-q1/",
+          "published": "2026-02-11T00:00:00Z",
+          "preview": "Highlights for Quarter 1 of 2026"
+        },
+        {
+          "key": "odin-lang.org/news/newsletter-2025-q1",
+          "title": "2025 Q1 Newsletter",
+          "link": "https://odin-lang.org/news/newsletter-2025-q1/",
+          "published": "2025-04-01T00:00:00Z",
+          "preview": "Highlights for Quarter 1 of 2025"
+        },
+        {
+          "key": "odin-lang.org/news/newsletter-2024-12",
+          "title": "December 2024 Newsletter",
+          "link": "https://odin-lang.org/news/newsletter-2024-12/",
+          "published": "2024-12-06T00:00:00Z",
+          "preview": "Highlights for December - Interview with Karl Zylinski"
+        },
+        {
+          "key": "odin-lang.org/news/newsletter-2024-10",
+          "title": "October 2024 Newsletter",
+          "link": "https://odin-lang.org/news/newsletter-2024-10/",
+          "published": "2024-09-30T00:00:00Z",
+          "preview": "Highlights for October - Interview with Crews"
+        },
+        {
+          "key": "odin-lang.org/news/newsletter-2024-09",
+          "title": "September 2024 Newsletter",
+          "link": "https://odin-lang.org/news/newsletter-2024-09/",
+          "published": "2024-09-02T00:00:00Z",
+          "preview": "Highlights for September - Interview with Marshall B"
+        },
+        {
+          "key": "odin-lang.org/news/newsletter-2024-08",
+          "title": "August 2024 Newsletter",
+          "link": "https://odin-lang.org/news/newsletter-2024-08/",
+          "published": "2024-08-02T00:00:00Z",
+          "preview": "Highlights for August - Interview with Feoramund"
+        },
+        {
+          "key": "odin-lang.org/news/newsletter-2024-07",
+          "title": "July 2024 Newsletter",
+          "link": "https://odin-lang.org/news/newsletter-2024-07/",
+          "published": "2024-06-30T00:00:00Z",
+          "preview": "Highlights for July - Showcasing 4 Blogs Entries"
+        },
+        {
+          "key": "odin-lang.org/news/newsletter-2024-06",
+          "title": "June 2024 Newsletter",
+          "link": "https://odin-lang.org/news/newsletter-2024-06/",
+          "published": "2024-05-30T00:00:00Z",
+          "preview": "Highlights for June - Showcasing 4 Community Projects"
+        },
+        {
+          "key": "odin-lang.org/news/newsletter-2024-05",
+          "title": "May 2024 Newsletter",
+          "link": "https://odin-lang.org/news/newsletter-2024-05/",
+          "published": "2024-04-30T00:00:00Z",
+          "preview": "Highlights for May - Showcasing 5 Community Projects"
+        },
+        {
+          "key": "odin-lang.org/news/newsletter-2024-04",
+          "title": "April 2024 Newsletter",
+          "link": "https://odin-lang.org/news/newsletter-2024-04/",
+          "published": "2024-04-01T00:00:00Z",
+          "preview": "Highlights for April - Showcasing 2 Community Projects"
+        },
+        {
+          "key": "odin-lang.org/news/newsletter-2024-03",
+          "title": "March 2024 Newsletter",
+          "link": "https://odin-lang.org/news/newsletter-2024-03/",
+          "published": "2024-03-01T00:00:00Z",
+          "preview": "Highlights for March - Showcasing 4 Community Projects"
+        },
+        {
+          "key": "odin-lang.org/news/newsletter-2024-02",
+          "title": "February 2024 Newsletter",
+          "link": "https://odin-lang.org/news/newsletter-2024-02/",
+          "published": "2024-02-01T00:00:00Z",
+          "preview": "Highlights for February - Community Showcase Categorized"
+        },
+        {
+          "key": "odin-lang.org/news/newsletter-2024-01",
+          "title": "January 2024 Newsletter",
+          "link": "https://odin-lang.org/news/newsletter-2024-01/",
+          "published": "2024-01-01T00:00:00Z",
+          "preview": "Highlights for January - Community Showcase Categorized"
+        },
+        {
+          "key": "odin-lang.org/news/newsletter-2023-12",
+          "title": "December 2023 Newsletter",
+          "link": "https://odin-lang.org/news/newsletter-2023-12/",
+          "published": "2023-12-01T00:00:00Z",
+          "preview": "Highlights for December - Community Showcase Categorized"
+        },
+        {
+          "key": "odin-lang.org/news/newsletter-2023-11",
+          "title": "November 2023 Newsletter",
+          "link": "https://odin-lang.org/news/newsletter-2023-11/",
+          "published": "2023-11-01T00:00:00Z",
+          "preview": "Highlights for November - Community Showcase Categorized"
+        },
+        {
+          "key": "odin-lang.org/news/newsletter-2023-09",
+          "title": "September 2023 Newsletter",
+          "link": "https://odin-lang.org/news/newsletter-2023-09/",
+          "published": "2023-09-01T00:00:00Z",
+          "preview": "Highlights for September - Community Showcase Categorized"
+        },
+        {
+          "key": "odin-lang.org/news/newsletter-2023-08",
+          "title": "August 2023 Newsletter",
+          "link": "https://odin-lang.org/news/newsletter-2023-08/",
+          "published": "2023-08-01T00:00:00Z",
+          "preview": "Highlights for August - Community Showcase Categorized"
+        },
+        {
+          "key": "odin-lang.org/news/newsletter-2023-07",
+          "title": "July 2023 Newsletter",
+          "link": "https://odin-lang.org/news/newsletter-2023-07/",
+          "published": "2023-07-01T00:00:00Z",
+          "preview": "Highlights for July - Package News - Community Showcase - 3 Jam Games!"
+        },
+        {
+          "key": "odin-lang.org/news/newsletter-2023-06",
+          "title": "June 2023 Newsletter",
+          "link": "https://odin-lang.org/news/newsletter-2023-06/",
+          "published": "2023-06-01T00:00:00Z",
+          "preview": "Highlights from May & June - Package / Binding News - Primeagen Interview with GingerBill - Discord Showcase"
+        },
+        {
+          "key": "odin-lang.org/news/newsletter-2023-04",
+          "title": "April 2023 Newsletter",
+          "link": "https://odin-lang.org/news/newsletter-2023-04/",
+          "published": "2023-04-07T00:00:00Z",
+          "preview": "Release Note Highlights & Interview with phwo, author of Handmade Games"
+        },
+        {
+          "key": "odin-lang.org/news/newsletter-2022-12",
+          "title": "December 2022 Newsletter",
+          "link": "https://odin-lang.org/news/newsletter-2022-12/",
+          "published": "2022-12-07T00:00:00Z",
+          "preview": "Release Note Highlights & Interview with Cloin, author of Spall"
+        },
+        {
+          "key": "odin-lang.org/news/newsletter-2022-11",
+          "title": "November 2022 Newsletter",
+          "link": "https://odin-lang.org/news/newsletter-2022-11/",
+          "published": "2022-11-02T00:00:00Z",
+          "preview": "Release Note Highlights & Interview with Skytrias, author of Todool"
         }
       ]
     },
@@ -441,9 +1267,9 @@
       ]
     },
     "https://bernsteinbear.com/feed.xml": {
-      "etag": "W/\"6b1d9bc5-54580\"",
-      "lastModified": "Sat, 12 Dec 2026 19:08:53 GMT",
-      "siteUrl": null,
+      "etag": "W/\"6b213a6b-545de\"",
+      "lastModified": "Tue, 15 Dec 2026 13:02:35 GMT",
+      "siteUrl": "https://bernsteinbear.com",
       "failingSince": null,
       "firstSeen": {},
       "entries": [
@@ -481,6 +1307,41 @@
           "link": "https://bernsteinbear.com/blog/coffee-alternative/?utm_source=rss",
           "published": "2026-11-10T00:00:00Z",
           "preview": "I had an in-person work team meeting last week. In the office, they had Bevi seltzer machines. When Bevi machines first arrived at Facebook, where I used to work, I looked down on them. They seemed to be a cost reduction, a sad imitation of The Good Stuff that came in cans and bottles in the fridge. Good Stuff such as…"
+        },
+        {
+          "key": "bernsteinbear.com/blog/rails-is-a-jit-compiler?utm_source=rss",
+          "title": "Rails is a JIT compiler",
+          "link": "https://bernsteinbear.com/blog/rails-is-a-jit-compiler/?utm_source=rss",
+          "published": "2026-10-21T00:00:00Z",
+          "preview": "Originally published on Rails At Scale. The title was bait to get you to open this article. But fear not! We will be generating code at run-time today. (See the PR for a sneak peek.) Sam popped into the JIT channel asking how we might optimize Rails enums in Roundhouse, motivated by the following code snippet: class…"
+        },
+        {
+          "key": "bernsteinbear.com/blog/object-shapes?utm_source=rss",
+          "title": "Objects, attributes, maps, oh my!",
+          "link": "https://bernsteinbear.com/blog/object-shapes/?utm_source=rss",
+          "published": "2026-10-21T00:00:00Z",
+          "preview": "Or, IC UC we all C for ICs. In many dynamically typed programming languages, objects look like a big ol’ mapping of names to values. The languages encourage this flexibility. Consider for example Python: class C: def __init__(self): self.a = 1 self.b = 2 Or Ruby: class C def initialize @a = 1 @b = 2 end end Or…"
+        },
+        {
+          "key": "bernsteinbear.com/blog/support-local-variables?utm_source=rss",
+          "title": "Support Local Variables",
+          "link": "https://bernsteinbear.com/blog/support-local-variables/?utm_source=rss",
+          "published": "2026-09-04T00:00:00Z",
+          "preview": "Discovering and supporting all of the wild semantics for local variables in Ruby was so interesting that the ZJIT team decided to write a paper about it: Support Local Variables (PDF). It’s also the first bit of academic literature that documents and explains ZJIT. It’s published at VMIL 2026, where someone on our…"
+        },
+        {
+          "key": "bernsteinbear.com/blog/more-partial-ssi?utm_source=rss",
+          "title": "Another partial SSI trick with canonicalize",
+          "link": "https://bernsteinbear.com/blog/more-partial-ssi/?utm_source=rss",
+          "published": "2026-08-13T00:00:00Z",
+          "preview": "See the previous post for context and explanation of SSI. After reading Chris Fallin’s aegraph post, new ZJIT contributor dak2 landed a block-local version of the canonicalize function in #16828. The pseudocode of the block-local canonicalize function looks like this: for block in function.reverse_post_order()…"
+        },
+        {
+          "key": "bernsteinbear.com/blog/zkp?utm_source=rss",
+          "title": "A quick look at zero-knowledge proofs",
+          "link": "https://bernsteinbear.com/blog/zkp/?utm_source=rss",
+          "published": "2026-08-07T00:00:00Z",
+          "preview": "NB: This isn’t about crypto. I don’t care about crypto. Chris messaged me the other week asking if I wanted to implement zero-knowledge proofs. I initially was not interested, but then he said: What if I told you there’s a version of them that has nothing to do with cryptocurrencies? What if I told you it involves…"
         }
       ]
     },
@@ -529,8 +1390,8 @@
       ]
     },
     "https://www.ruby-lang.org/en/feeds/news.rss": {
-      "etag": "W/\"6b1a9258-1c6bc\"",
-      "lastModified": "Thu, 10 Dec 2026 11:51:52 GMT",
+      "etag": "W/\"6b20ac0a-1c6bc\"",
+      "lastModified": "Tue, 15 Dec 2026 02:55:06 GMT",
       "siteUrl": "https://www.ruby-lang.org/en/feeds/news.rss",
       "failingSince": null,
       "firstSeen": {},
@@ -569,16 +1430,58 @@
           "link": "https://www.ruby-lang.org/en/news/2026/11/18/multiple-vulnerabilities-in-regexp-and-string/",
           "published": "2026-11-18T22:00:00Z",
           "preview": "Seven vulnerabilities have been discovered in Ruby’s regular expression engine and in the case conversion of strings. We are aware of PoCs that prove some of them can be used to trigger remote code execution. We have released Ruby 4.0.10, 3.4.13 and 3.3.14 to fix them. We strongly recommend upgrading. CVE identifiers…"
+        },
+        {
+          "key": "ruby-lang.org/en/news/2026/10/23/ruby-3-3-13-released",
+          "title": "Ruby 3.3.13 Released",
+          "link": "https://www.ruby-lang.org/en/news/2026/10/23/ruby-3-3-13-released/",
+          "published": "2026-10-23T04:24:46Z",
+          "preview": "Ruby 3.3.13 has been released. This release includes security fixes. Please check the topics below for details. Security advisories: CVE-2026-80212 and CVE-2026-80213 Regexp compilation fixes related to GitLab’s CVE-2026-89078, CVE-2026-93577, CVE-2026-97229 and CVE-2026-110264 This release updates the default gem…"
+        },
+        {
+          "key": "ruby-lang.org/en/news/2026/10/23/ruby-3-4-12-released",
+          "title": "Ruby 3.4.12 Released",
+          "link": "https://www.ruby-lang.org/en/news/2026/10/23/ruby-3-4-12-released/",
+          "published": "2026-10-23T03:50:27Z",
+          "preview": "Ruby 3.4.12 has been released. This release includes fixes for bugs in Regexp compilation that GitLab’s CVE-2026-89078, CVE-2026-93577, CVE-2026-97229 and CVE-2026-110264 rely on. Please see the topic below for details. Regexp compilation fixes related to GitLab’s CVE-2026-89078, CVE-2026-93577, CVE-2026-97229 and…"
+        },
+        {
+          "key": "ruby-lang.org/en/news/2026/10/23/ruby-4-0-9-released",
+          "title": "Ruby 4.0.9 Released",
+          "link": "https://www.ruby-lang.org/en/news/2026/10/23/ruby-4-0-9-released/",
+          "published": "2026-10-23T03:11:22Z",
+          "preview": "Ruby 4.0.9 has been released. This release includes a fix for a bug in Regexp compilation that GitLab’s CVE-2026-110264 relies on. Please see the topic below for details. Regexp compilation fixes related to GitLab’s CVE-2026-89078, CVE-2026-93577, CVE-2026-97229 and CVE-2026-110264 Please see the GitHub releases for…"
+        },
+        {
+          "key": "ruby-lang.org/en/news/2026/10/23/regexp-fixes-for-gitlab-cves",
+          "title": "Regexp compilation fixes related to GitLab's CVE-2026-89078, CVE-2026-93577, CVE-2026-97229 and CVE-2026-110264",
+          "link": "https://www.ruby-lang.org/en/news/2026/10/23/regexp-fixes-for-gitlab-cves/",
+          "published": "2026-10-23T03:11:22Z",
+          "preview": "We have released Ruby 4.0.9, 3.4.12 and 3.3.13. They fix several bugs in Ruby’s regular expression engine (Onigmo) that GitLab found could be used for remote code execution on GitLab servers. GitLab published four CVEs for these issues, and the Ruby releases contain the fixes for the underlying bugs in Ruby…"
+        },
+        {
+          "key": "ruby-lang.org/en/news/2026/10/22/ruby-4-0-8-released",
+          "title": "Ruby 4.0.8 Released",
+          "link": "https://www.ruby-lang.org/en/news/2026/10/22/ruby-4-0-8-released/",
+          "published": "2026-10-22T06:54:51Z",
+          "preview": "Ruby 4.0.8 has been released. This is a routine update that includes bugfixes. Please see the GitHub releases for further details. Download https://cache.ruby-lang.org/pub/ruby/4.0/ruby-4.0.8.tar.gz SIZE: 23947459 SHA1: f79bc8217dd0edd7ecc0c1c0cb57e64a906258a5 SHA256: 0968e2ac4cbd6f1fd85d3092aed66cd3c2d8ba4a5e2493d6e6c…"
         }
       ]
     },
     "https://blog.python.org/rss.xml": {
-      "etag": "W/\"6b182c30-5fe1\"",
-      "lastModified": "Tue, 08 Dec 2026 16:11:28 GMT",
-      "siteUrl": null,
+      "etag": "W/\"6b2016f2-5ef8\"",
+      "lastModified": "Mon, 14 Dec 2026 16:18:58 GMT",
+      "siteUrl": "https://blog.python.org/",
       "failingSince": null,
       "firstSeen": {},
       "entries": [
+        {
+          "key": "blog.python.org/2026/12/abi3t",
+          "title": "Stable ABI for Free-Threaded Builds",
+          "link": "https://blog.python.org/2026/12/abi3t/",
+          "published": "2026-12-14T00:00:00Z",
+          "preview": ""
+        },
         {
           "key": "blog.python.org/2026/12/python-3153-31411",
           "title": "Python 3.15.3 and 3.14.11 are out",
@@ -613,6 +1516,314 @@
           "link": "https://blog.python.org/2026/10/python-3151-3149-31317/",
           "published": "2026-10-21T00:00:00Z",
           "preview": "Three certified security releases for 3.15, 3.14 and 3.13."
+        },
+        {
+          "key": "blog.python.org/2026/10/python-3160-alpha-1-is-now-available",
+          "title": "Python 3.16.0 alpha 1 is now available",
+          "link": "https://blog.python.org/2026/10/python-3160-alpha-1-is-now-available/",
+          "published": "2026-10-13T00:00:00Z",
+          "preview": "The first developer preview of Python 3.16 is ready for testing."
+        },
+        {
+          "key": "blog.python.org/2026/10/python-3150-final-is-here",
+          "title": "Python 3.15.0 (final) is here!",
+          "link": "https://blog.python.org/2026/10/python-3150-final-is-here/",
+          "published": "2026-10-09T00:00:00Z",
+          "preview": "Lazy imports, frozendict, Tachyon profiler, abi3t, extra colour, and much more!"
+        },
+        {
+          "key": "blog.python.org/2026/10/python-3150-rc3",
+          "title": "Python 3.15.0 candidate 3 is here!",
+          "link": "https://blog.python.org/2026/10/python-3150-rc3/",
+          "published": "2026-10-02T00:00:00Z",
+          "preview": "Following tradition, a surprise rc3!"
+        },
+        {
+          "key": "blog.python.org/2026/10/python-31022-31117",
+          "title": "Python 3.10.22, 3.11.17, 3.12.15, 3.13.16 and 3.14.8 are now available!",
+          "link": "https://blog.python.org/2026/10/python-31022-31117/",
+          "published": "2026-10-01T00:00:00Z",
+          "preview": "Security updates across Python 3.10–3.14, the final maintenance release of 3.13, and a farewell to Python 3.10."
+        },
+        {
+          "key": "blog.python.org/2026/09/language-summit-2026",
+          "title": "Python Language Summit 2026",
+          "link": "https://blog.python.org/2026/09/language-summit-2026/",
+          "published": "2026-09-30T12:00:11Z",
+          "preview": "The 2026 Python Language Summit was hosted in Kraków, Poland as part of EuroPython 2026. There were 15 talks covering free-threading, Rust, garbage collection, type annotations, and more."
+        },
+        {
+          "key": "blog.python.org/2026/09/language-summit-2026-lightning-talks",
+          "title": "Lightning Talks (Python Language Summit 2026)",
+          "link": "https://blog.python.org/2026/09/language-summit-2026-lightning-talks/",
+          "published": "2026-09-30T12:00:10Z",
+          "preview": "Lightning talks on a one-time ABI break, safer interruptions, EktuPy (Scratch but Python), an AGENTS.md file for CPython, and a call to read PEP 836."
+        },
+        {
+          "key": "blog.python.org/2026/09/language-summit-2026-pep-827-type-manipulation",
+          "title": "PEP 827: Type Manipulation (Python Language Summit 2026)",
+          "link": "https://blog.python.org/2026/09/language-summit-2026-pep-827-type-manipulation/",
+          "published": "2026-09-30T12:00:09Z",
+          "preview": "Michael J. Sullivan presents PEP 827 and discusses a key design decision: how to store type annotations?"
+        },
+        {
+          "key": "blog.python.org/2026/09/language-summit-2026-free-threading-post-era",
+          "title": "Free-Threaded Python Post-Era (Python Language Summit 2026)",
+          "link": "https://blog.python.org/2026/09/language-summit-2026-free-threading-post-era/",
+          "published": "2026-09-30T12:00:08Z",
+          "preview": "Tobias Wrigstad, Fridtjof Stoldt, and Donghee Na propose a safe and performant, high-level concurrency model for free-threaded Python"
+        },
+        {
+          "key": "blog.python.org/2026/09/language-summit-2026-developer-in-residence-update-and-future",
+          "title": "Developer-in-Residence Update & Future (Python Language Summit 2026)",
+          "link": "https://blog.python.org/2026/09/language-summit-2026-developer-in-residence-update-and-future/",
+          "published": "2026-09-30T12:00:07Z",
+          "preview": "Petr Viktorin gives an update on the Developer-in-Residence role and asks Python core developers for projects to prioritize"
+        },
+        {
+          "key": "blog.python.org/2026/09/language-summit-2026-spicycrab",
+          "title": "Spicycrab (Python Language Summit 2026)",
+          "link": "https://blog.python.org/2026/09/language-summit-2026-spicycrab/",
+          "published": "2026-09-30T12:00:06Z",
+          "preview": "Kushal Das shows off Spicycrab, a Python-to-Rust transpiler for Python users who need performance without learning Rust or leaving Python"
+        },
+        {
+          "key": "blog.python.org/2026/09/language-summit-2026-rust-for-cpython",
+          "title": "Rust for CPython (Python Language Summit 2026)",
+          "link": "https://blog.python.org/2026/09/language-summit-2026-rust-for-cpython/",
+          "published": "2026-09-30T12:00:05Z",
+          "preview": "David Hewitt shares a status update, first module, and potential acceptance criteria for the Rust for CPython project"
+        },
+        {
+          "key": "blog.python.org/2026/09/language-summit-2026-memory-snapshots",
+          "title": "Memory Snapshots for CPython (Python Language Summit 2026)",
+          "link": "https://blog.python.org/2026/09/language-summit-2026-memory-snapshots/",
+          "published": "2026-09-30T12:00:04Z",
+          "preview": "Hood Chatham proposes memory snapshots and an initialization phase for speedier Python startups"
+        },
+        {
+          "key": "blog.python.org/2026/09/language-summit-2026-memory-buffer-protocol",
+          "title": "Memory Buffer Protocol (Python Language Summit 2026)",
+          "link": "https://blog.python.org/2026/09/language-summit-2026-memory-buffer-protocol/",
+          "published": "2026-09-30T12:00:03Z",
+          "preview": "Nathan Goldbaum proposes safe concurrent access through buffer leases and custom data types for the Python Buffer Protocol."
+        },
+        {
+          "key": "blog.python.org/2026/09/language-summit-2026-garbage-collection-generational-incremental-both",
+          "title": "Garbage Collection: Generational? Incremental? Both! (Python Language Summit 2026)",
+          "link": "https://blog.python.org/2026/09/language-summit-2026-garbage-collection-generational-incremental-both/",
+          "published": "2026-09-30T12:00:02Z",
+          "preview": "Mark Shannon proposes a future garbage collection strategy for Python following the revert of the incremental garbage collector in Python 3.14"
+        },
+        {
+          "key": "blog.python.org/2026/09/language-summit-2026-macos-python",
+          "title": "macOS and Python (Python Language Summit 2026)",
+          "link": "https://blog.python.org/2026/09/language-summit-2026-macos-python/",
+          "published": "2026-09-30T12:00:01Z",
+          "preview": "Ned Deily weighs whether Python should continue shipping macOS installers"
+        },
+        {
+          "key": "blog.python.org/2026/09/language-summit-2026-namespaces",
+          "title": "One namespace to namespace them all (Python Language Summit 2026)",
+          "link": "https://blog.python.org/2026/09/language-summit-2026-namespaces/",
+          "published": "2026-09-30T12:00:00Z",
+          "preview": "Pablo Galindo Salgado proposes a top-level `std` namespace for the Python standard library to prevent module shadowing and free up module names."
+        },
+        {
+          "key": "blog.python.org/2026/09/python-docs-in-german",
+          "title": "The Python documentation is now available in German",
+          "link": "https://blog.python.org/2026/09/python-docs-in-german/",
+          "published": "2026-09-26T00:00:00Z",
+          "preview": "You can now read the Python documentation online in German!"
+        },
+        {
+          "key": "blog.python.org/2026/09/the-python-documentation-is-now-available-in-persian",
+          "title": "The Python documentation is now available in Persian",
+          "link": "https://blog.python.org/2026/09/the-python-documentation-is-now-available-in-persian/",
+          "published": "2026-09-23T00:00:00Z",
+          "preview": ""
+        },
+        {
+          "key": "blog.python.org/2026/09/python-3150-rc2",
+          "title": "Python 3.15.0 candidate 2 is here!",
+          "link": "https://blog.python.org/2026/09/python-3150-rc2/",
+          "published": "2026-09-01T00:00:00Z",
+          "preview": "Last chance to test before the big day!"
+        },
+        {
+          "key": "blog.python.org/2026/08/riscv-now-officially-supported",
+          "title": "RISC-V is now officially supported by CPython!",
+          "link": "https://blog.python.org/2026/08/riscv-now-officially-supported/",
+          "published": "2026-08-24T00:00:00Z",
+          "preview": "I’m happy to announce that RISC-V platforms are now officially supported by CPython. 🎉 🚀"
+        },
+        {
+          "key": "blog.python.org/2026/08/the-python-documentation-is-now-available-in-russian",
+          "title": "The Python documentation is now available in Russian!",
+          "link": "https://blog.python.org/2026/08/the-python-documentation-is-now-available-in-russian/",
+          "published": "2026-08-22T00:00:00Z",
+          "preview": ""
+        },
+        {
+          "key": "blog.python.org/2026/08/2026-packaging-council-nominees",
+          "title": "Announcing the Packaging Council Election Candidates for 2026!",
+          "link": "https://blog.python.org/2026/08/2026-packaging-council-nominees/",
+          "published": "2026-08-13T00:00:00Z",
+          "preview": "Announcing the 17 nominees for the inaugural Python Packaging Council election, and how to vote in the election."
+        },
+        {
+          "key": "blog.python.org/2026/08/python-31214-31116-31021",
+          "title": "Python 3.12.14, 3.11.16 and 3.10.21 are now available!",
+          "link": "https://blog.python.org/2026/08/python-31214-31116-31021/",
+          "published": "2026-08-12T00:00:00Z",
+          "preview": "[Python Releases Eclipse Your Security!](https://discuss.python.org/t/python-3-12-14-3-11-16-and-3-10-21-are-now-available/108537) New security releases for 3.10, 3.11 and 3.12 are now available."
+        },
+        {
+          "key": "blog.python.org/2026/08/python-3147-31315",
+          "title": "Python 3.14.7 and 3.13.15 are now available!",
+          "link": "https://blog.python.org/2026/08/python-3147-31315/",
+          "published": "2026-08-05T00:00:00Z",
+          "preview": "A pair of bug fix releases await your upgrade."
+        },
+        {
+          "key": "blog.python.org/2026/08/python-3150-rc1",
+          "title": "Python 3.15.0 candidate 1 is here!",
+          "link": "https://blog.python.org/2026/08/python-3150-rc1/",
+          "published": "2026-08-04T00:00:00Z",
+          "preview": "Get those wheels rolling!"
+        },
+        {
+          "key": "blog.python.org/2026/07/2026-packaging-council-nominations",
+          "title": "Get Ready: 2026 Python Packaging Council Nominations Opening Soon!",
+          "link": "https://blog.python.org/2026/07/2026-packaging-council-nominations/",
+          "published": "2026-07-23T00:00:00Z",
+          "preview": "The inaugural Python Packaging Council election nomination period opens on Tuesday, July 28th, 2:00 pm UTC and closes on Tuesday, August 11th, 2:00 pm UTC."
+        },
+        {
+          "key": "blog.python.org/2026/07/python-3150-beta-4",
+          "title": "Python 3.15.0 beta 4 is here!",
+          "link": "https://blog.python.org/2026/07/python-3150-beta-4/",
+          "published": "2026-07-18T00:00:00Z",
+          "preview": "The final 3.15 beta is out!"
+        },
+        {
+          "key": "blog.python.org/2026/06/2026-packaging-council-election-dates",
+          "title": "Packaging Council Inaugural Election Dates",
+          "link": "https://blog.python.org/2026/06/2026-packaging-council-election-dates/",
+          "published": "2026-06-28T00:00:00Z",
+          "preview": "A new Python Packaging Council (PPC) is being established, with their election of the inaugural PPC will be held in parallel to the 2026 PSF Board election."
+        },
+        {
+          "key": "blog.python.org/2026/06/mitigated-api-bypass-for-download-metadata-python-dot-org",
+          "title": "Mitigated API authentication bypass for python.org download metadata",
+          "link": "https://blog.python.org/2026/06/mitigated-api-bypass-for-download-metadata-python-dot-org/",
+          "published": "2026-06-23T00:00:00Z",
+          "preview": "Vulnerability mitigated in python.org with follow-up third-party audit from Trail of Bits"
+        },
+        {
+          "key": "blog.python.org/2026/06/python-3150-beta-3",
+          "title": "Python 3.15.0 beta 3 is here!",
+          "link": "https://blog.python.org/2026/06/python-3150-beta-3/",
+          "published": "2026-06-23T00:00:00Z",
+          "preview": "The penultimate 3.15 beta is out!"
+        },
+        {
+          "key": "blog.python.org/2026/06/python-3146-31314",
+          "title": "Python 3.14.6 and 3.13.14 are now available!",
+          "link": "https://blog.python.org/2026/06/python-3146-31314/",
+          "published": "2026-06-10T00:00:00Z",
+          "preview": "A pair of bug fix releases await your upgrade."
+        },
+        {
+          "key": "blog.python.org/2026/06/python-3150-beta-2",
+          "title": "Python 3.15.0 beta 2 is here!",
+          "link": "https://blog.python.org/2026/06/python-3150-beta-2/",
+          "published": "2026-06-02T00:00:00Z",
+          "preview": "The antepenultimate 3.15 beta is out!"
+        },
+        {
+          "key": "blog.python.org/2026/05/python-3145-is-out",
+          "title": "Python 3.14.5 is out!",
+          "link": "https://blog.python.org/2026/05/python-3145-is-out/",
+          "published": "2026-05-10T00:00:00Z",
+          "preview": "A special release with a new (old) garbage collector."
+        },
+        {
+          "key": "blog.python.org/2026/05/python-3150-beta-1",
+          "title": "Python 3.15.0 beta 1 is here!",
+          "link": "https://blog.python.org/2026/05/python-3150-beta-1/",
+          "published": "2026-05-07T00:00:00Z",
+          "preview": "The propreantepenultimate 3.15 beta is out!"
+        },
+        {
+          "key": "blog.python.org/2026/05/python-3145rc1",
+          "title": "Python 3.14.5 release candidate",
+          "link": "https://blog.python.org/2026/05/python-3145rc1/",
+          "published": "2026-05-04T00:00:00Z",
+          "preview": "A special release candidate with a new (old) garbage collector."
+        },
+        {
+          "key": "blog.python.org/2026/04/rust-for-cpython-2026-04",
+          "title": "Rust for CPython Progress Update April 2026",
+          "link": "https://blog.python.org/2026/04/rust-for-cpython-2026-04/",
+          "published": "2026-04-08T00:00:00Z",
+          "preview": "Rust for CPython project status update April 2026"
+        },
+        {
+          "key": "blog.python.org/2026/04/python-3150a8-3144-31313",
+          "title": "Python 3.15.0a8, 3.14.4 and 3.13.13 are out!",
+          "link": "https://blog.python.org/2026/04/python-3150a8-3144-31313/",
+          "published": "2026-04-07T00:00:00Z",
+          "preview": "A final alpha and two bug fixes are awaiting your upgrade."
+        },
+        {
+          "key": "blog.python.org/2026/03/jit-on-track",
+          "title": "Python 3.15's JIT is now back on track",
+          "link": "https://blog.python.org/2026/03/jit-on-track/",
+          "published": "2026-03-23T00:00:00Z",
+          "preview": "A look at Python's JIT in 3.15a7."
+        },
+        {
+          "key": "blog.python.org/2026/03/python-3150-alpha-7",
+          "title": "Python 3.15.0 alpha 7",
+          "link": "https://blog.python.org/2026/03/python-3150-alpha-7/",
+          "published": "2026-03-10T00:00:00Z",
+          "preview": "The penultimate 3.15 alpha is out!"
+        },
+        {
+          "key": "blog.python.org/2026/03/cpython-codebase-growth",
+          "title": "CPython: 36 Years of Source Code",
+          "link": "https://blog.python.org/2026/03/cpython-codebase-growth/",
+          "published": "2026-03-08T00:00:00Z",
+          "preview": "An analysis of the growth of CPython's codebase from its first commits to the present day"
+        },
+        {
+          "key": "blog.python.org/2026/03/python-31213-31115-31020",
+          "title": "Python 3.12.13, 3.11.15 and 3.10.20 are now available!",
+          "link": "https://blog.python.org/2026/03/python-31213-31115-31020/",
+          "published": "2026-03-03T00:00:00Z",
+          "preview": "[Python Releases For Your Security!](https://discuss.python.org/t/python-3-12-13-3-11-15-and-3-10-20-are-now-available/106363) New security releases for 3.10, 3.11 and 3.12 are now available."
+        },
+        {
+          "key": "blog.python.org/2026/03/the-python-insider-blog-has-moved",
+          "title": "The Python Insider Blog Has Moved!",
+          "link": "https://blog.python.org/2026/03/the-python-insider-blog-has-moved/",
+          "published": "2026-03-03T00:00:00Z",
+          "preview": "Python Insider now lives at blog.python.org, backed by a Git repository. All 307 posts from the Blogger era have been migrated, and old URLs redirect automatically."
+        },
+        {
+          "key": "blog.python.org/2026/02/join-the-python-security-response-team",
+          "title": "Join the Python Security Response Team!",
+          "link": "https://blog.python.org/2026/02/join-the-python-security-response-team/",
+          "published": "2026-02-17T00:00:00Z",
+          "preview": "The Python Security Response Team now has an approved public governance document (PEP 811) and is welcoming new members."
+        },
+        {
+          "key": "blog.python.org/2026/02/python-3150-alpha-6",
+          "title": "Python 3.15.0 alpha 6",
+          "link": "https://blog.python.org/2026/02/python-3150-alpha-6/",
+          "published": "2026-02-11T00:00:00Z",
+          "preview": "This is an early developer preview of Python 3.15 www.python.org/downloads/release/python-3150a6/ Major new features of the 3.15 series, compared to 3.14 Pyt..."
         }
       ]
     },
