@@ -293,7 +293,6 @@ const caracalSource = {
     name: "Caracal Blog",
     url: "https://caracal-lang.org/blog/feed.xml",
     siteUrl: "https://caracal-lang.org/blog/",
-    entryCount: 5,
     failingSince: null,
     reason: null,
 };
@@ -301,7 +300,6 @@ const llvmSource = {
     name: "LLVM blog",
     url: "https://blog.llvm.org/index.xml",
     siteUrl: null,
-    entryCount: 1,
     failingSince: "2026-12-09T13:31:12Z",
     reason: "HTTP 503",
 };
@@ -316,7 +314,7 @@ function sourceItemText(item) {
     return lines.flatMap((line) => line.children.filter((node) => node.type === "tag").map(plainText)).join(" ");
 }
 
-test("the sources page lists every feed in its order with its entry count and status", async () => {
+test("the sources page lists every feed in its order with its status", async () => {
     const pages = await writeAndReadSitePages({ feedCount: 2, sources: [caracalSource, llvmSource] });
     const sourcesPage = pages["sources.html"];
     assert.ok(sourcesPage !== undefined, "the build wrote no sources.html");
@@ -329,8 +327,8 @@ test("the sources page lists every feed in its order with its entry count and st
         "https://github.com/arminherling/pltdi-feeds/edit/main/feeds.json",
     ]);
     assert.deepEqual(sourceItems(sourcesPage).map(sourceItemText), [
-        "Caracal Blog 5 entries caracal-lang.org/blog/feed.xml OK",
-        "LLVM blog 1 entry blog.llvm.org/index.xml failing since 2026-12-09 13:31 UTC: HTTP 503",
+        "Caracal Blog caracal-lang.org/blog/feed.xml OK",
+        "LLVM blog blog.llvm.org/index.xml failing since 2026-12-09 13:31 UTC: HTTP 503",
     ]);
 });
 

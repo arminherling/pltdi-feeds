@@ -145,7 +145,7 @@ function renderSource(source) {
         nameTarget = source.siteUrl;
     }
     return `<li class="source">
-<div class="source-line"><a class="source-name" href="${escapeHtml(nameTarget)}">${escapeHtml(source.name)}</a><span class="source-count">${countText(source.entryCount, "entry", "entries")}</span></div>
+<div class="source-line"><a class="source-name" href="${escapeHtml(nameTarget)}">${escapeHtml(source.name)}</a></div>
 <div class="source-line"><span class="source-url">${escapeHtml(urlWithoutScheme(source.url))}</span>${renderSourceStatus(source)}</div>
 </li>`;
 }

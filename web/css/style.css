@@ -266,7 +266,6 @@ a:hover {
     font-weight: 500;
 }
 
-.source-count,
 .source-status {
     font-size: 13px;
     color: var(--text-muted);

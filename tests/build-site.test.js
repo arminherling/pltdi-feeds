@@ -267,8 +267,8 @@ test("a feed that fails again keeps the time of its first failure", async () => 
 
     assert.deepEqual(feedUrls.map((feedUrl) => state.feeds[feedUrl].failingSince), [null, "2026-12-09T13:31:12Z", builtAtText]);
     const sourcesText = sourcesPage.replace(/<[^>]*>/g, " ").replace(/\s+/g, " ");
-    assert.match(sourcesText, /Rust blog 1 entry \S+\/rust\.atom failing since 2026-12-09 13:31 UTC ?: HTTP 503/);
-    assert.match(sourcesText, /Dates 1 entry \S+\/dates\.rss failing since 2026-12-09 14:01 UTC ?: HTTP 500/);
+    assert.match(sourcesText, /Rust blog \S+\/rust\.atom failing since 2026-12-09 13:31 UTC ?: HTTP 503/);
+    assert.match(sourcesText, /Dates \S+\/dates\.rss failing since 2026-12-09 14:01 UTC ?: HTTP 500/);
 });
 
 test("a second build with the same feeds writes the same state", async () => {

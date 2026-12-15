@@ -53,21 +53,22 @@ test("entries from several feeds are sorted newest first", () => {
     );
 });
 
-test("a feed with more than five entries keeps its five newest", () => {
+test("a feed with more than 50 entries keeps its 50 newest", () => {
     const feeds = [{ name: "Feed A" }];
-    const rawItemsByFeed = [[
-        rawItem("third", "2026-12-03T10:00:00Z"),
-        rawItem("seventh", "2026-11-01T10:00:00Z"),
-        rawItem("first", "2026-12-05T10:00:00Z"),
-        rawItem("sixth", "2026-11-10T10:00:00Z"),
-        rawItem("second", "2026-12-04T10:00:00Z"),
-        rawItem("fifth", "2026-11-20T10:00:00Z"),
-        rawItem("fourth", "2026-12-01T10:00:00Z"),
-    ]];
+    const hourCount = 55;
+    const items = [];
+    for (let hour = hourCount; hour >= 1; hour -= 1) {
+        const published = new Date(builtAt.getTime() - hour * 3_600_000);
+        items.push(rawItem(`${hour} hours old`, published.toISOString()));
+    }
 
-    const entries = selectSiteEntries({ feeds, rawItemsByFeed, builtAt });
+    const entries = selectSiteEntries({ feeds, rawItemsByFeed: [items], builtAt });
 
-    assert.deepEqual(entries.map((entry) => entry.title), ["first", "second", "third", "fourth", "fifth"]);
+    const expectedTitles = [];
+    for (let hour = 1; hour <= 50; hour += 1) {
+        expectedTitles.push(`${hour} hours old`);
+    }
+    assert.deepEqual(entries.map((entry) => entry.title), expectedTitles);
 });
 
 test("an item without a readable date gets the build time", async () => {

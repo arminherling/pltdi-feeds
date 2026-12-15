@@ -75,14 +75,13 @@ function nextFeedState({ feedResult, previousFeedState, builtAt, firstSeen, entr
     return { etag: previous.etag, lastModified: previous.lastModified, siteUrl: previous.siteUrl, failingSince, firstSeen, entries };
 }
 
-function sourceOf({ feedResult, feedState, entries }) {
+function sourceOf({ feedResult, feedState }) {
     const { feed } = feedResult;
     let reason = null;
     if (feedResult.status === "failed") {
         reason = feedResult.reason;
     }
-    const entryCount = entries.filter((entry) => entry.source === feed.name).length;
-    return { name: feed.name, url: feed.url, siteUrl: feedState.siteUrl, entryCount, failingSince: feedState.failingSince, reason };
+    return { name: feed.name, url: feed.url, siteUrl: feedState.siteUrl, failingSince: feedState.failingSince, reason };
 }
 
 async function addSiteIcons({ entries, fetchIcon, outputDirectory }) {
@@ -129,7 +128,7 @@ export async function buildSite({ feedListPath, builtAt, outputDirectory, fetchI
     const entries = selectSiteEntries({ feeds, rawItemsByFeed, previousEntriesByFeed, firstSeenByFeed, builtAt });
     const { siteCount, iconCount } = await addSiteIcons({ entries, fetchIcon, outputDirectory });
     const failures = failuresOf(feedResults);
-    const sources = feedResults.map((feedResult) => sourceOf({ feedResult, feedState: feedStates[feedResult.feed.url], entries }));
+    const sources = feedResults.map((feedResult) => sourceOf({ feedResult, feedState: feedStates[feedResult.feed.url] }));
     await writeSitePages({ entries, builtAt, feedCount: feeds.length, failures, sources, outputDirectory });
     await copyWebFiles({ webDirectory: repositoryWebDirectory, outputDirectory });
     if (statePath !== undefined) {

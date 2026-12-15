@@ -54,18 +54,7 @@ jobs:
       - name: Commit the state if it changed
         env:
           GITHUB_TOKEN: ${{ github.token }}
-        working-directory: state-branch
-        run: |
-          git add state.json
-          if git diff --cached --quiet; then
-            echo "the state did not change"
-            exit 0
-          fi
-          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
-            commit --quiet --message "State after run ${GITHUB_RUN_NUMBER} of ${GITHUB_SHA::7}"
-          # the token goes in a header for this push and is not written to .git
-          auth="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$GITHUB_TOKEN" | base64 -w0)"
-          git -c http.extraheader="$auth" push --quiet "https://github.com/${GITHUB_REPOSITORY}.git" state
+        run: node tools/commit-state.js --directory state-branch
       - uses: actions/upload-pages-artifact@v5
         with:
           path: site

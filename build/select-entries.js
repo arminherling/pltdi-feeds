@@ -2,7 +2,7 @@ import { Parser } from "htmlparser2";
 import { utcDatetimeText } from "../web/js/format.js";
 import { canonicalLink } from "./web-url.js";
 
-const entriesPerFeed = 5;
+const entriesPerFeed = 50;
 const previewCharacterLimit = 320;
 const shortestPreviewLength = 20;
 const longestDroppedTail = 20;
