@@ -269,24 +269,15 @@ test("entries added by More have the same markup as page 2", async () => {
     assert.equal(action.moreAreaMarkup, page2.match(/<p class="more-area">[\s\S]*?<\/p>/)[0]);
 });
 
-test("the footer shows each failed feed with its reason", async () => {
+test("a failed feed is in entries json and not in the footer", async () => {
     const llvmFailure = { name: "LLVM blog", url: "https://blog.llvm.org/index.xml", reason: "HTTP 503" };
-    const odinFailure = { name: "Odin newsletter", url: "https://odin-lang.org/news/index.xml", reason: "timeout after 10 s" };
 
-    const pagesWithoutFailure = await writeAndReadSitePages({ entries: oneEntry });
-    const pagesWithOneFailure = await writeAndReadSitePages({ entries: oneEntry, failures: [llvmFailure] });
-    const pagesWithTwoFailures = await writeAndReadSitePages({ entries: oneEntry, failures: [llvmFailure, odinFailure] });
+    const pages = await writeAndReadSitePages({ entries: oneEntry, failures: [llvmFailure] });
 
-    assert.doesNotMatch(plainText(findElements(pagesWithoutFailure["index.html"], "footer")[0]), /failed/);
-    assert.match(
-        plainText(findElements(pagesWithOneFailure["index.html"], "footer")[0]),
-        /1 feed failed in this build: blog\.llvm\.org\/index\.xml \(HTTP 503\)\. Its entries are from the build before\.$/,
-    );
-    assert.match(
-        plainText(findElements(pagesWithTwoFailures["404.html"], "footer")[0]),
-        /2 feeds failed in this build: blog\.llvm\.org\/index\.xml \(HTTP 503\) odin-lang\.org\/news\/index\.xml \(timeout after 10 s\) Their entries are from the build before\.$/,
-    );
-    assert.deepEqual(JSON.parse(pagesWithTwoFailures["entries.json"]).failures, [llvmFailure, odinFailure]);
+    for (const pageName of ["index.html", "sources.html", "404.html"]) {
+        assert.equal(plainText(findElements(pages[pageName], "footer")[0]), "Built 2026-12-09 14:01 UTC from 1 feed.", pageName);
+    }
+    assert.deepEqual(JSON.parse(pages["entries.json"]).failures, [llvmFailure]);
 });
 
 const caracalSource = {

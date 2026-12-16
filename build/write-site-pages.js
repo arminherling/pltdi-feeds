@@ -42,34 +42,15 @@ function urlWithoutScheme(url) {
     return url.replace(/^https?:\/\//, "");
 }
 
-function failureText(failure) {
-    return `${escapeHtml(urlWithoutScheme(failure.url))} (${escapeHtml(failure.reason)})`;
-}
-
-function renderFailureBox(failures) {
-    if (failures.length === 0) {
-        return "";
-    }
-    if (failures.length === 1) {
-        return `\n<div class="failure-box"><p>1 feed failed in this build: ${failureText(failures[0])}. Its entries are from the build before.</p></div>`;
-    }
-    const failureItems = failures.map((failure) => `<li>${failureText(failure)}</li>`);
-    return `\n<div class="failure-box"><p>${failures.length} feeds failed in this build:</p>
-<ul>
-${failureItems.join("\n")}
-</ul>
-<p>Their entries are from the build before.</p></div>`;
-}
-
-function renderFooter({ builtAt, feedCount, failures }) {
+function renderFooter({ builtAt, feedCount }) {
     return `<footer class="site-footer">
 <div class="site-footer-inner">
-<p>Built <time datetime="${utcDatetimeText(builtAt)}">${utcMinuteText(builtAt)}</time> from ${countText(feedCount, "feed", "feeds")}.</p>${renderFailureBox(failures)}
+<p>Built <time datetime="${utcDatetimeText(builtAt)}">${utcMinuteText(builtAt)}</time> from ${countText(feedCount, "feed", "feeds")}.</p>
 </div>
 </footer>`;
 }
 
-function renderPage({ title, linkPrefix, currentPage, mainMarkup, builtAt, feedCount, failures, scriptMarkup = "" }) {
+function renderPage({ title, linkPrefix, currentPage, mainMarkup, builtAt, feedCount, scriptMarkup = "" }) {
     return `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -86,7 +67,7 @@ ${renderHeader({ linkPrefix, currentPage, builtAt })}
 <main id="content" class="site-main">
 ${mainMarkup}
 </main>
-${renderFooter({ builtAt, feedCount, failures })}
+${renderFooter({ builtAt, feedCount })}
 </body>
 </html>
 `;
@@ -99,7 +80,7 @@ function listPageTitle(pageNumber) {
     return `${siteName} - page ${pageNumber}`;
 }
 
-function renderListPage({ pageNumber, pageEntries, firstRank, totalCount, builtAt, feedCount, failures }) {
+function renderListPage({ pageNumber, pageEntries, firstRank, totalCount, builtAt, feedCount }) {
     let mainMarkup = `<p class="empty-list">No entries yet.</p>`;
     if (pageEntries.length > 0) {
         const entryMarkup = pageEntries.map((entry, index) => renderEntry(entry, firstRank + index, builtAt));
@@ -107,15 +88,15 @@ function renderListPage({ pageNumber, pageEntries, firstRank, totalCount, builtA
         mainMarkup = `<ol class="entry-list">\n${entryMarkup.join("\n")}\n</ol>\n${renderMoreArea({ shownCount, totalCount, builtAt })}`;
     }
     const scriptMarkup = `\n<script type="module" src="js/more.js"></script>`;
-    return renderPage({ title: listPageTitle(pageNumber), linkPrefix: "", currentPage: "latest", mainMarkup, builtAt, feedCount, failures, scriptMarkup });
+    return renderPage({ title: listPageTitle(pageNumber), linkPrefix: "", currentPage: "latest", mainMarkup, builtAt, feedCount, scriptMarkup });
 }
 
-async function writeListPages({ entries, builtAt, feedCount, failures, outputDirectory }) {
+async function writeListPages({ entries, builtAt, feedCount, outputDirectory }) {
     const pageCount = Math.max(1, Math.ceil(entries.length / entriesPerPage));
     for (let pageNumber = 1; pageNumber <= pageCount; pageNumber += 1) {
         const firstIndex = (pageNumber - 1) * entriesPerPage;
         const pageEntries = entries.slice(firstIndex, firstIndex + entriesPerPage);
-        const page = renderListPage({ pageNumber, pageEntries, firstRank: firstIndex + 1, totalCount: entries.length, builtAt, feedCount, failures });
+        const page = renderListPage({ pageNumber, pageEntries, firstRank: firstIndex + 1, totalCount: entries.length, builtAt, feedCount });
         await writeFile(join(outputDirectory, pageFileName(pageNumber)), page, "utf8");
     }
 }
@@ -125,10 +106,10 @@ async function writeEntriesFile({ entries, builtAt, feedCount, failures, outputD
     await writeFile(join(outputDirectory, "entries.json"), `${JSON.stringify(site)}\n`, "utf8");
 }
 
-function renderNotFoundPage({ builtAt, feedCount, failures }) {
+function renderNotFoundPage({ builtAt, feedCount }) {
     const mainMarkup = `<h1 class="page-title">Page not found</h1>
 <p>This address has no page. <a href="${sitePath}">Go to the newest entries</a></p>`;
-    return renderPage({ title: `Page not found - ${siteName}`, linkPrefix: sitePath, currentPage: undefined, mainMarkup, builtAt, feedCount, failures });
+    return renderPage({ title: `Page not found - ${siteName}`, linkPrefix: sitePath, currentPage: undefined, mainMarkup, builtAt, feedCount });
 }
 
 function renderSourceStatus(source) {
@@ -150,21 +131,21 @@ function renderSource(source) {
 </li>`;
 }
 
-function renderSourcesPage({ sources, builtAt, feedCount, failures }) {
+function renderSourcesPage({ sources, builtAt, feedCount }) {
     const mainMarkup = `<h1 class="page-title">Sources</h1>
 <p class="sources-intro">${countText(sources.length, "feed", "feeds")}. To suggest a feed, <a href="${repositoryUrl}/issues/new">open an issue</a> or <a href="${repositoryUrl}/edit/main/feeds.json">pull request</a> on GitHub.</p>
 <ul class="source-list">
 ${sources.map(renderSource).join("\n")}
 </ul>`;
-    return renderPage({ title: `Sources - ${siteName}`, linkPrefix: "", currentPage: "sources", mainMarkup, builtAt, feedCount, failures });
+    return renderPage({ title: `Sources - ${siteName}`, linkPrefix: "", currentPage: "sources", mainMarkup, builtAt, feedCount });
 }
 
 export async function writeSitePages({ entries, builtAt, feedCount, failures = [], sources = [], outputDirectory }) {
     await mkdir(outputDirectory, { recursive: true });
-    await writeListPages({ entries, builtAt, feedCount, failures, outputDirectory });
-    await writeFile(join(outputDirectory, "sources.html"), renderSourcesPage({ sources, builtAt, feedCount, failures }), "utf8");
+    await writeListPages({ entries, builtAt, feedCount, outputDirectory });
+    await writeFile(join(outputDirectory, "sources.html"), renderSourcesPage({ sources, builtAt, feedCount }), "utf8");
     await writeEntriesFile({ entries, builtAt, feedCount, failures, outputDirectory });
-    await writeFile(join(outputDirectory, "404.html"), renderNotFoundPage({ builtAt, feedCount, failures }), "utf8");
+    await writeFile(join(outputDirectory, "404.html"), renderNotFoundPage({ builtAt, feedCount }), "utf8");
 }
 
 function isNotTestFile(sourcePath) {
