@@ -3,6 +3,9 @@ name: site
 on:
   push:
     branches: [main]
+  # minutes 7 and 37 of each hour, UTC
+  schedule:
+    - cron: "7,37 * * * *"
   workflow_dispatch:
 
 permissions:
