@@ -124,8 +124,8 @@
       ]
     },
     "https://blog.llvm.org/index.xml": {
-      "etag": "W/\"6b16e55c-4067b2\"",
-      "lastModified": "Mon, 07 Dec 2026 16:57:00 GMT",
+      "etag": "W/\"6b16e409-4067b2\"",
+      "lastModified": "Mon, 07 Dec 2026 16:51:21 GMT",
       "siteUrl": "https://blog.llvm.org/",
       "failingSince": null,
       "firstSeen": {},
@@ -641,8 +641,8 @@
       ]
     },
     "https://www.swift.org/atom.xml": {
-      "etag": "\"961e5-662cb91c8c100\"",
-      "lastModified": "Thu, 17 Dec 2026 02:58:44 GMT",
+      "etag": "\"961e5-662ce14cc9200\"",
+      "lastModified": "Thu, 17 Dec 2026 05:58:32 GMT",
       "siteUrl": null,
       "failingSince": null,
       "firstSeen": {},
@@ -794,14 +794,44 @@
       "lastModified": null,
       "siteUrl": null,
       "failingSince": null,
-      "firstSeen": {},
+      "firstSeen": {
+        "blog.robur.coop/articles/2026-12-14-mnet-offload.html": "2026-12-17T06:21:13Z"
+      },
       "entries": [
+        {
+          "key": "blog.robur.coop/articles/2026-12-14-mnet-offload.html",
+          "title": "OCaml can be faster than C in another virtual memory space",
+          "link": "https://blog.robur.coop/articles/2026-12-14-mnet-offload.html",
+          "published": "2026-12-17T06:21:13Z",
+          "preview": "Offload options on Solo5"
+        },
+        {
+          "key": "youtube.com/watch/-2aBgsoinyM?version=3",
+          "title": "Design FPGA hardware in OCaml: HardCaml workshop · FUN OCaml 2027",
+          "link": "https://www.youtube.com/watch/-2aBgsoinyM?version=3",
+          "published": "2026-12-17T04:30:50Z",
+          "preview": "Can you design hardware in OCaml? Yes, with HardCaml. In this hands-on workshop you build an LED blinker, a UART echo and a PWM dimmer, simulate them, generate Verilog and run them on a real iCE40 FPGA with the open-source IceStorm toolchain. No FPGA or Verilog experience needed. Ayush Shukla runs the workshop…"
+        },
+        {
+          "key": "youtube.com/watch/a1aWHONzZ_c?version=3",
+          "title": "Cross-compile OCaml with Zig: no Docker, no sysroots · FUN OCaml 2027",
+          "link": "https://www.youtube.com/watch/a1aWHONzZ_c?version=3",
+          "published": "2026-12-16T04:31:11Z",
+          "preview": "How do you cross-compile OCaml? ZCaml pairs the OCaml compiler with Zig's toolchain (zig cc) to build one OCaml CLI for x86-64 and AArch64 Linux, without Docker or custom sysroots. Shreyas Mididoddi presents \"ZCaml My Caml: Everything Everywhere All at Once\" at FUN OCaml 2027. FUN OCaml 2027 is the OCaml conference in…"
+        },
         {
           "key": "alan.petitepomme.net/cwn/2026.12.15.html",
           "title": "OCaml Weekly News, 15 Dec 2026",
           "link": "https://alan.petitepomme.net/cwn/2026.12.15.html",
           "published": "2026-12-15T12:00:00Z",
           "preview": "Verifying the OCaml bootstrap Quartz – A \"full-stack\" web framework written in OCaml 💀"
+        },
+        {
+          "key": "youtube.com/watch/REGLi4oQQCQ?version=3",
+          "title": "Rebuilding the OCaml ecosystem with coding agents · FUN OCaml 2027",
+          "link": "https://www.youtube.com/watch/REGLi4oQQCQ?version=3",
+          "published": "2026-12-15T04:30:29Z",
+          "preview": "What happens when you rebuild a programming language's entire ecosystem with AI coding agents? Leandro Ostera did it for OCaml in under 60B tokens, using evals and oracles to turn a crazy idea into a running prototype. Leandro Ostera presents \"Making OCaml My Caml in Under 60B Tokens\" at FUN OCaml 2027. FUN OCaml 2027…"
         },
         {
           "key": "anil.recoil.org/notes/uk-u16-open-publishing",
@@ -816,6 +846,13 @@
           "link": "https://www.tunbury.org/2026/12/14/week-50/",
           "published": "2026-12-14T09:00:00Z",
           "preview": "This week, the Macs moved to Cambridge, and day10’s base images now refresh daily rather than weekly. The other day10 work was mostly finishing the base-package comparison, and doris turned out to need a newer kernel than Ubuntu 26.04 includes. On the fun side, Doom now runs on a RISC-V core written in Hardcaml, which…"
+        },
+        {
+          "key": "youtube.com/watch/DCtgvZmdH6M?version=3",
+          "title": "Running a startup on OCaml and a $3.50/month server · FUN OCaml 2027",
+          "link": "https://www.youtube.com/watch/DCtgvZmdH6M?version=3",
+          "published": "2026-12-14T04:30:42Z",
+          "preview": "Can a startup run in production on OCaml? Chaufr, a ride and chauffeur marketplace in Lagos, runs entirely on OCaml on one $3.50-a-month server: 42-second deploys of a 16 MB binary, no containers. Chukwuma Akunyili presents \"Chaufr: Running a Lagos Startup on OCaml and a $3.50/Month Server\" at FUN OCaml 2027. FUN…"
         },
         {
           "key": "patrick.sirref.org/ocaml-roundup-november-2026",
@@ -1110,41 +1147,6 @@
           "link": "https://alan.petitepomme.net/cwn/2026.11.03.html",
           "published": "2026-11-03T12:00:00Z",
           "preview": "k7 0.9.0: record and replay CLI outputsdune tracingconsole: making OCaml CLI tools look good!imguiml 1.93.0Introcaml 5.5.2ocaml-ssl 0.8.1"
-        },
-        {
-          "key": "lexifi.com/blog/ocaml/template-language-cst",
-          "title": "From AST to CST: rebuilding the parser of our template language",
-          "link": "https://www.lexifi.com/blog/ocaml/template-language-cst/",
-          "published": "2026-11-03T00:00:00Z",
-          "preview": "This post is about a piece of infrastructure that we rebuilt over the last few months: the parser of the template language used inside LexiFi’s products. More precisely, it is about the switch from a classic parser producing an abstract syntax tree (AST) to one producing a concrete syntax tree (CST)."
-        },
-        {
-          "key": "tunbury.org/2026/11/02/week-44",
-          "title": "Notes from week 44",
-          "link": "https://www.tunbury.org/2026/11/02/week-44/",
-          "published": "2026-11-02T09:00:00Z",
-          "preview": "Greenland is being processed into the Zarr store on a single L4; day10 stopped refreshing its base images and started carrying every package it might need; a five-year-old lwt workaround turned out to be the bug; monteverde’s drive was failing after all; and a kernel CVE was mitigated across 90 hosts in an evening."
-        },
-        {
-          "key": "gazagnaire.org/blog/2026-11-02-console.html",
-          "title": "console: Making OCaml Command-Line Tools Look Good",
-          "link": "https://gazagnaire.org/blog/2026-11-02-console.html",
-          "published": "2026-11-02T00:00:00Z",
-          "preview": "An OCaml library for command-line tools that draw live tables and progress rows like full-screen apps but keep their output in the scrollback, shown with imitations of docker and cargo."
-        },
-        {
-          "key": "anil.recoil.org/notes/2026w44",
-          "title": ".plan-26-44: Commons People",
-          "link": "https://anil.recoil.org/notes/2026w44",
-          "published": "2026-11-01T00:00:00Z",
-          "preview": "Keynoted the OpenUK Space Tech Radar launch with Tessera shortlisted for an OpenUK award, building a UK label map for Tessera from open government data, Tangled upgrades towards a data commons, new Part II weeknoters, Pembroke recaps, a ZoologyCon practice talk, and rules for AI in academic writing."
-        },
-        {
-          "key": "blog.robur.coop/articles/2026-10-30-migrating-mollymawk-to-mkernel.html",
-          "title": "Migrating Mollymawk to mkernel, mnet, and vif",
-          "link": "https://blog.robur.coop/articles/2026-10-30-migrating-mollymawk-to-mkernel.html",
-          "published": "2026-10-30T00:00:00Z",
-          "preview": "Moving Mollymawk from MirageOS and Lwt to our new OCaml 5 unikernel ecosystem."
         }
       ]
     },
@@ -1573,8 +1575,8 @@
       ]
     },
     "https://gleam.run/feed.xml": {
-      "etag": "W/\"6b2286d6-611e1\"",
-      "lastModified": "Wed, 16 Dec 2026 12:40:54 GMT",
+      "etag": "W/\"6b2286d2-611e1\"",
+      "lastModified": "Wed, 16 Dec 2026 12:40:50 GMT",
       "siteUrl": "https://gleam.run",
       "failingSince": null,
       "firstSeen": {},
