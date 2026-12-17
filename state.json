@@ -483,12 +483,19 @@
       ]
     },
     "https://blog.rust-lang.org/feed.xml": {
-      "etag": "W/\"6b1b0cd9-28625\"",
-      "lastModified": "Thu, 10 Dec 2026 20:34:33 GMT",
+      "etag": "W/\"6b23e8b6-25add\"",
+      "lastModified": "Thu, 17 Dec 2026 13:50:46 GMT",
       "siteUrl": "https://blog.rust-lang.org/",
       "failingSince": null,
       "firstSeen": {},
       "entries": [
+        {
+          "key": "blog.rust-lang.org/2026/12/17/Rustup-1.29.4",
+          "title": "Announcing rustup 1.29.4",
+          "link": "https://blog.rust-lang.org/2026/12/17/Rustup-1.29.4/",
+          "published": "2026-12-17T00:00:00Z",
+          "preview": "The rustup team has published a new point release of rustup, 1.29.4. Rustup is the recommended tool to install Rust, a programming language that empowers everyone to build reliable and efficient software. What's new in rustup 1.29.4 This is a small release which brings the following changes: rustls and OpenSSL are…"
+        },
         {
           "key": "blog.rust-lang.org/2026/11/27/Rust-1.100.1",
           "title": "Announcing Rust 1.100.1",
@@ -551,13 +558,6 @@
           "link": "https://blog.rust-lang.org/2026/10/02/demoting-i686-windows-targets-to-std-only/",
           "published": "2026-10-02T00:00:00Z",
           "preview": "With Rust 1.100.0, the following changes to 32-bit Windows targets will happen: i686-pc-windows-msvc Tier 1 with host tools target will be demoted to Tier 1 without host tools. i686-pc-windows-gnu Tier 2 with host tools target will be demoted to Tier 2 without host tools. Builds of the standard library will continue…"
-        },
-        {
-          "key": "blog.rust-lang.org/2026/10/01/Rust-1.99.0",
-          "title": "Announcing Rust 1.99.0",
-          "link": "https://blog.rust-lang.org/2026/10/01/Rust-1.99.0/",
-          "published": "2026-10-01T00:00:00Z",
-          "preview": "The Rust team is happy to announce a new version of Rust, 1.99.0. Rust is a programming language empowering everyone to build reliable and efficient software. If you have a previous version of Rust installed via rustup, you can get 1.99.0 with: $ rustup update stable If you don't have it already, you can get rustup…"
         }
       ]
     },
@@ -641,8 +641,8 @@
       ]
     },
     "https://www.swift.org/atom.xml": {
-      "etag": "\"961e5-662d38ac43580\"",
-      "lastModified": "Thu, 17 Dec 2026 12:29:26 GMT",
+      "etag": "\"961e5-662d31e493680\"",
+      "lastModified": "Thu, 17 Dec 2026 11:59:06 GMT",
       "siteUrl": null,
       "failingSince": null,
       "firstSeen": {},
@@ -1377,8 +1377,8 @@
       ]
     },
     "https://odin-lang.org/categories/newsletter/index.xml": {
-      "etag": "W/\"6b23d8c9-2479\"",
-      "lastModified": "Thu, 17 Dec 2026 12:42:49 GMT",
+      "etag": "W/\"6b23d8ca-2479\"",
+      "lastModified": "Thu, 17 Dec 2026 12:42:50 GMT",
       "siteUrl": "https://odin-lang.org/categories/newsletter/",
       "failingSince": null,
       "firstSeen": {},
