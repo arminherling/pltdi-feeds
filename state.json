@@ -1812,8 +1812,8 @@
       ]
     },
     "https://www.ruby-lang.org/en/feeds/news.rss": {
-      "etag": "W/\"6b20ac09-1c6bc\"",
-      "lastModified": "Tue, 15 Dec 2026 02:55:05 GMT",
+      "etag": "W/\"6b20ac0a-1c6bc\"",
+      "lastModified": "Tue, 15 Dec 2026 02:55:06 GMT",
       "siteUrl": "https://www.ruby-lang.org/en/feeds/news.rss",
       "failingSince": null,
       "firstSeen": {},
