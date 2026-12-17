@@ -483,8 +483,8 @@
       ]
     },
     "https://blog.rust-lang.org/feed.xml": {
-      "etag": "W/\"6b1b0cd9-28625\"",
-      "lastModified": "Thu, 10 Dec 2026 20:34:33 GMT",
+      "etag": "W/\"6b1b0ce3-28625\"",
+      "lastModified": "Thu, 10 Dec 2026 20:34:43 GMT",
       "siteUrl": "https://blog.rust-lang.org/",
       "failingSince": null,
       "firstSeen": {},
