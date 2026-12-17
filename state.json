@@ -124,8 +124,8 @@
       ]
     },
     "https://blog.llvm.org/index.xml": {
-      "etag": "W/\"6b16e409-4067b2\"",
-      "lastModified": "Mon, 07 Dec 2026 16:51:21 GMT",
+      "etag": "W/\"6b16e408-4067b2\"",
+      "lastModified": "Mon, 07 Dec 2026 16:51:20 GMT",
       "siteUrl": "https://blog.llvm.org/",
       "failingSince": null,
       "firstSeen": {},
@@ -483,8 +483,8 @@
       ]
     },
     "https://blog.rust-lang.org/feed.xml": {
-      "etag": "W/\"6b23e8b6-25add\"",
-      "lastModified": "Thu, 17 Dec 2026 13:50:46 GMT",
+      "etag": "W/\"6b23e899-25add\"",
+      "lastModified": "Thu, 17 Dec 2026 13:50:17 GMT",
       "siteUrl": "https://blog.rust-lang.org/",
       "failingSince": null,
       "firstSeen": {},
@@ -641,8 +641,8 @@
       ]
     },
     "https://www.swift.org/atom.xml": {
-      "etag": "\"961e5-662d31e493680\"",
-      "lastModified": "Thu, 17 Dec 2026 11:59:06 GMT",
+      "etag": "\"961e5-662d526b1b340\"",
+      "lastModified": "Thu, 17 Dec 2026 14:24:37 GMT",
       "siteUrl": null,
       "failingSince": null,
       "firstSeen": {},
@@ -1575,8 +1575,8 @@
       ]
     },
     "https://gleam.run/feed.xml": {
-      "etag": "W/\"6b2286d2-611e1\"",
-      "lastModified": "Wed, 16 Dec 2026 12:40:50 GMT",
+      "etag": "W/\"6b2286d6-611e1\"",
+      "lastModified": "Wed, 16 Dec 2026 12:40:54 GMT",
       "siteUrl": "https://gleam.run",
       "failingSince": null,
       "firstSeen": {},
