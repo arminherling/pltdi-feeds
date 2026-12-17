@@ -124,8 +124,8 @@
       ]
     },
     "https://blog.llvm.org/index.xml": {
-      "etag": "W/\"6b16e55c-4067b2\"",
-      "lastModified": "Mon, 07 Dec 2026 16:57:00 GMT",
+      "etag": "W/\"6b16e408-4067b2\"",
+      "lastModified": "Mon, 07 Dec 2026 16:51:20 GMT",
       "siteUrl": "https://blog.llvm.org/",
       "failingSince": null,
       "firstSeen": {},
@@ -569,6 +569,13 @@
       "firstSeen": {},
       "entries": [
         {
+          "key": "go.dev/blog/go-256ecc-pqc",
+          "title": "Go, 256-bit ECC, and Post-Quantum Cryptography",
+          "link": "https://go.dev/blog/go-256ecc-pqc",
+          "published": "2026-12-17T00:00:00Z",
+          "preview": "How the latest Go release incorporates the NSA’s guidance towards post-quantum cryptography."
+        },
+        {
           "key": "go.dev/blog/llm-era",
           "title": "Go Contributions in the LLM Era",
           "link": "https://go.dev/blog/llm-era",
@@ -630,19 +637,12 @@
           "link": "https://go.dev/blog/simd-experiment",
           "published": "2026-09-24T00:00:00Z",
           "preview": "Go 1.27 adds an experimental platform-agnostic SIMD API"
-        },
-        {
-          "key": "go.dev/blog/size-specialized-allocations",
-          "title": "Size-Specialized Memory Allocation",
-          "link": "https://go.dev/blog/size-specialized-allocations",
-          "published": "2026-09-16T00:00:00Z",
-          "preview": "Go 1.27 improves performance of small allocations using size-specialized allocation functions."
         }
       ]
     },
     "https://www.swift.org/atom.xml": {
-      "etag": "\"a256f-662db01c03ec0\"",
-      "lastModified": "Thu, 17 Dec 2026 21:23:47 GMT",
+      "etag": "\"a256f-662dbdfd67e40\"",
+      "lastModified": "Thu, 17 Dec 2026 22:25:53 GMT",
       "siteUrl": null,
       "failingSince": null,
       "firstSeen": {},
@@ -1377,8 +1377,8 @@
       ]
     },
     "https://odin-lang.org/categories/newsletter/index.xml": {
-      "etag": "W/\"6b242856-2479\"",
-      "lastModified": "Thu, 17 Dec 2026 18:22:14 GMT",
+      "etag": "W/\"6b246252-2479\"",
+      "lastModified": "Thu, 17 Dec 2026 22:29:38 GMT",
       "siteUrl": "https://odin-lang.org/categories/newsletter/",
       "failingSince": null,
       "firstSeen": {},
@@ -1575,8 +1575,8 @@
       ]
     },
     "https://gleam.run/feed.xml": {
-      "etag": "W/\"6b2286d6-611e1\"",
-      "lastModified": "Wed, 16 Dec 2026 12:40:54 GMT",
+      "etag": "W/\"6b2286d2-611e1\"",
+      "lastModified": "Wed, 16 Dec 2026 12:40:50 GMT",
       "siteUrl": "https://gleam.run",
       "failingSince": null,
       "firstSeen": {},
@@ -1812,8 +1812,8 @@
       ]
     },
     "https://www.ruby-lang.org/en/feeds/news.rss": {
-      "etag": "W/\"6b20ac09-1c6bc\"",
-      "lastModified": "Tue, 15 Dec 2026 02:55:05 GMT",
+      "etag": "W/\"6b20ac0a-1c6bc\"",
+      "lastModified": "Tue, 15 Dec 2026 02:55:06 GMT",
       "siteUrl": "https://www.ruby-lang.org/en/feeds/news.rss",
       "failingSince": null,
       "firstSeen": {},
