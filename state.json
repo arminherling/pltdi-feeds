@@ -483,8 +483,8 @@
       ]
     },
     "https://blog.rust-lang.org/feed.xml": {
-      "etag": "W/\"6b23e8b6-25add\"",
-      "lastModified": "Thu, 17 Dec 2026 13:50:46 GMT",
+      "etag": "W/\"6b23e899-25add\"",
+      "lastModified": "Thu, 17 Dec 2026 13:50:17 GMT",
       "siteUrl": "https://blog.rust-lang.org/",
       "failingSince": null,
       "firstSeen": {},
@@ -641,8 +641,8 @@
       ]
     },
     "https://www.swift.org/atom.xml": {
-      "etag": "\"a256f-662e2a06ea280\"",
-      "lastModified": "Fri, 18 Dec 2026 06:29:14 GMT",
+      "etag": "\"a256f-662e23294afc0\"",
+      "lastModified": "Fri, 18 Dec 2026 05:58:31 GMT",
       "siteUrl": null,
       "failingSince": null,
       "firstSeen": {},
@@ -1575,8 +1575,8 @@
       ]
     },
     "https://gleam.run/feed.xml": {
-      "etag": "W/\"6b2286d2-611e1\"",
-      "lastModified": "Wed, 16 Dec 2026 12:40:50 GMT",
+      "etag": "W/\"6b2286d6-611e1\"",
+      "lastModified": "Wed, 16 Dec 2026 12:40:54 GMT",
       "siteUrl": "https://gleam.run",
       "failingSince": null,
       "firstSeen": {},
