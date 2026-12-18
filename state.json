@@ -48,7 +48,7 @@
       "etag": "\"1294d25350060a5475dfba0cb34c2de7\"",
       "lastModified": "Tue, 17 Nov 2026 09:00:55 GMT",
       "siteUrl": "https://blog.sigplan.org",
-      "failingSince": null,
+      "failingSince": "2026-12-18T16:14:20Z",
       "firstSeen": {},
       "entries": [
         {
@@ -1377,8 +1377,8 @@
       ]
     },
     "https://odin-lang.org/categories/newsletter/index.xml": {
-      "etag": "W/\"6b247844-2479\"",
-      "lastModified": "Fri, 18 Dec 2026 00:03:16 GMT",
+      "etag": "W/\"6b247842-2479\"",
+      "lastModified": "Fri, 18 Dec 2026 00:03:14 GMT",
       "siteUrl": "https://odin-lang.org/categories/newsletter/",
       "failingSince": null,
       "firstSeen": {},
