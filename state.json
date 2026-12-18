@@ -483,12 +483,19 @@
       ]
     },
     "https://blog.rust-lang.org/feed.xml": {
-      "etag": "W/\"6b23e899-25add\"",
-      "lastModified": "Thu, 17 Dec 2026 13:50:17 GMT",
+      "etag": "W/\"6b2550bc-26c33\"",
+      "lastModified": "Fri, 18 Dec 2026 15:26:52 GMT",
       "siteUrl": "https://blog.rust-lang.org/",
       "failingSince": null,
       "firstSeen": {},
       "entries": [
+        {
+          "key": "blog.rust-lang.org/2026/12/18/crates-io-api-crate-versions",
+          "title": "crates.io: API changes for crate versions",
+          "link": "https://blog.rust-lang.org/2026/12/18/crates-io-api-crate-versions/",
+          "published": "2026-12-18T00:00:00Z",
+          "preview": "TL;DR On 2027-02-01, GET /api/v1/crates/{name} will stop returning versions, keywords and categories by default. On the same day, GET /api/v1/crates/{name}/versions will always be paginated, with 10 versions per page by default. API clients that ignore meta.next_page will silently miss versions after this change. If…"
+        },
         {
           "key": "blog.rust-lang.org/2026/12/17/Rustup-1.29.4",
           "title": "Announcing rustup 1.29.4",
@@ -551,13 +558,6 @@
           "link": "https://blog.rust-lang.org/2026/10/15/Rust-1.99.1/",
           "published": "2026-10-15T00:00:00Z",
           "preview": "The Rust team has published a new point release of Rust, 1.99.1. Rust is a programming language that is empowering everyone to build reliable and efficient software. If you have a previous version of Rust installed via rustup, getting Rust 1.99.1 is as easy as: rustup update stable If you don't have it already, you…"
-        },
-        {
-          "key": "blog.rust-lang.org/2026/10/02/demoting-i686-windows-targets-to-std-only",
-          "title": "Demoting i686 Windows targets to std-only",
-          "link": "https://blog.rust-lang.org/2026/10/02/demoting-i686-windows-targets-to-std-only/",
-          "published": "2026-10-02T00:00:00Z",
-          "preview": "With Rust 1.100.0, the following changes to 32-bit Windows targets will happen: i686-pc-windows-msvc Tier 1 with host tools target will be demoted to Tier 1 without host tools. i686-pc-windows-gnu Tier 2 with host tools target will be demoted to Tier 2 without host tools. Builds of the standard library will continue…"
         }
       ]
     },
@@ -1377,8 +1377,8 @@
       ]
     },
     "https://odin-lang.org/categories/newsletter/index.xml": {
-      "etag": "W/\"6b247842-2479\"",
-      "lastModified": "Fri, 18 Dec 2026 00:03:14 GMT",
+      "etag": "W/\"6b247844-2479\"",
+      "lastModified": "Fri, 18 Dec 2026 00:03:16 GMT",
       "siteUrl": "https://odin-lang.org/categories/newsletter/",
       "failingSince": null,
       "firstSeen": {},
@@ -1575,8 +1575,8 @@
       ]
     },
     "https://gleam.run/feed.xml": {
-      "etag": "W/\"6b2286d6-611e1\"",
-      "lastModified": "Wed, 16 Dec 2026 12:40:54 GMT",
+      "etag": "W/\"6b2286d2-611e1\"",
+      "lastModified": "Wed, 16 Dec 2026 12:40:50 GMT",
       "siteUrl": "https://gleam.run",
       "failingSince": null,
       "firstSeen": {},
@@ -1654,8 +1654,8 @@
       ]
     },
     "https://bernsteinbear.com/feed.xml": {
-      "etag": "W/\"6b252eef-545de\"",
-      "lastModified": "Fri, 18 Dec 2026 13:02:39 GMT",
+      "etag": "W/\"6b252edb-545de\"",
+      "lastModified": "Fri, 18 Dec 2026 13:02:19 GMT",
       "siteUrl": "https://bernsteinbear.com",
       "failingSince": null,
       "firstSeen": {},
