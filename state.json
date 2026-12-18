@@ -48,7 +48,7 @@
       "etag": "\"1294d25350060a5475dfba0cb34c2de7\"",
       "lastModified": "Tue, 17 Nov 2026 09:00:55 GMT",
       "siteUrl": "https://blog.sigplan.org",
-      "failingSince": null,
+      "failingSince": "2026-12-18T23:10:50Z",
       "firstSeen": {},
       "entries": [
         {
@@ -124,8 +124,8 @@
       ]
     },
     "https://blog.llvm.org/index.xml": {
-      "etag": "W/\"6b16e55c-4067b2\"",
-      "lastModified": "Mon, 07 Dec 2026 16:57:00 GMT",
+      "etag": "W/\"6b16e409-4067b2\"",
+      "lastModified": "Mon, 07 Dec 2026 16:51:21 GMT",
       "siteUrl": "https://blog.llvm.org/",
       "failingSince": null,
       "firstSeen": {},
@@ -641,8 +641,8 @@
       ]
     },
     "https://www.swift.org/atom.xml": {
-      "etag": "\"a256f-662eec601a900\"",
-      "lastModified": "Fri, 18 Dec 2026 20:58:44 GMT",
+      "etag": "\"a256f-662ef33fa2040\"",
+      "lastModified": "Fri, 18 Dec 2026 21:29:29 GMT",
       "siteUrl": null,
       "failingSince": null,
       "firstSeen": {},
@@ -1377,8 +1377,8 @@
       ]
     },
     "https://odin-lang.org/categories/newsletter/index.xml": {
-      "etag": "W/\"6b247844-2479\"",
-      "lastModified": "Fri, 18 Dec 2026 00:03:16 GMT",
+      "etag": "W/\"6b247842-2479\"",
+      "lastModified": "Fri, 18 Dec 2026 00:03:14 GMT",
       "siteUrl": "https://odin-lang.org/categories/newsletter/",
       "failingSince": null,
       "firstSeen": {},
@@ -1654,8 +1654,8 @@
       ]
     },
     "https://bernsteinbear.com/feed.xml": {
-      "etag": "W/\"6b252edb-545de\"",
-      "lastModified": "Fri, 18 Dec 2026 13:02:19 GMT",
+      "etag": "W/\"6b252eef-545de\"",
+      "lastModified": "Fri, 18 Dec 2026 13:02:39 GMT",
       "siteUrl": "https://bernsteinbear.com",
       "failingSince": null,
       "firstSeen": {},
@@ -1812,8 +1812,8 @@
       ]
     },
     "https://www.ruby-lang.org/en/feeds/news.rss": {
-      "etag": "W/\"6b24f4b1-1c6bc\"",
-      "lastModified": "Fri, 18 Dec 2026 08:54:09 GMT",
+      "etag": "W/\"6b24f4ac-1c6bc\"",
+      "lastModified": "Fri, 18 Dec 2026 08:54:04 GMT",
       "siteUrl": "https://www.ruby-lang.org/en/feeds/news.rss",
       "failingSince": null,
       "firstSeen": {},
