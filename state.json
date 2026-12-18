@@ -124,8 +124,8 @@
       ]
     },
     "https://blog.llvm.org/index.xml": {
-      "etag": "W/\"6b16e408-4067b2\"",
-      "lastModified": "Mon, 07 Dec 2026 16:51:20 GMT",
+      "etag": "W/\"6b16e55c-4067b2\"",
+      "lastModified": "Mon, 07 Dec 2026 16:57:00 GMT",
       "siteUrl": "https://blog.llvm.org/",
       "failingSince": null,
       "firstSeen": {},
@@ -483,8 +483,8 @@
       ]
     },
     "https://blog.rust-lang.org/feed.xml": {
-      "etag": "W/\"6b23e8b6-25add\"",
-      "lastModified": "Thu, 17 Dec 2026 13:50:46 GMT",
+      "etag": "W/\"6b23e899-25add\"",
+      "lastModified": "Thu, 17 Dec 2026 13:50:17 GMT",
       "siteUrl": "https://blog.rust-lang.org/",
       "failingSince": null,
       "firstSeen": {},
@@ -799,6 +799,13 @@
       },
       "entries": [
         {
+          "key": "youtube.com/watch/CEpzF8ua0rw?version=3",
+          "title": "YOCaml: an OCaml static site generator, hands-on · FUN OCaml 2027",
+          "link": "https://www.youtube.com/watch/CEpzF8ua0rw?version=3",
+          "published": "2026-12-18T04:30:41Z",
+          "preview": "How do you build a blog in OCaml? With YOCaml, a static site generator popular in the OCaml community. In this hands-on workshop you set up the project, use existing data models, create your own, and leave with a blog that is easy to host. Xavier Van de Woestyne runs the workshop \"Your OCaml's Blog Using YOCaml\" at…"
+        },
+        {
           "key": "blog.robur.coop/articles/2026-12-14-mnet-offload.html",
           "title": "OCaml can be faster than C in another virtual memory space",
           "link": "https://blog.robur.coop/articles/2026-12-14-mnet-offload.html",
@@ -811,6 +818,13 @@
           "link": "https://www.youtube.com/watch/-2aBgsoinyM?version=3",
           "published": "2026-12-17T04:30:50Z",
           "preview": "Can you design hardware in OCaml? Yes, with HardCaml. In this hands-on workshop you build an LED blinker, a UART echo and a PWM dimmer, simulate them, generate Verilog and run them on a real iCE40 FPGA with the open-source IceStorm toolchain. No FPGA or Verilog experience needed. Ayush Shukla runs the workshop…"
+        },
+        {
+          "key": "tarides.com/blog/2026-12-17-ocaml-workshop-2026-four-views-from-paris",
+          "title": "OCaml Workshop 2026: Four Views from Paris",
+          "link": "https://tarides.com/blog/2026-12-17-ocaml-workshop-2026-four-views-from-paris",
+          "published": "2026-12-17T00:00:00Z",
+          "preview": "The OCaml Workshop 2026 in Paris through the eyes of a first-time chair and engineers who presented Short-paths, Slipshow and OCaml security."
         },
         {
           "key": "youtube.com/watch/a1aWHONzZ_c?version=3",
@@ -1133,20 +1147,6 @@
           "link": "https://batsov.com/articles/2026/11/05/neocaml-0-11-oxcaml-indentation-styles-and-odoc/",
           "published": "2026-11-05T05:30:00Z",
           "preview": "I’m happy to announce that neocaml 0.11 is out! I never got around to writing about 0.10, which was mostly about neocaml-utop (a utop backend that talks to utop via its native editor protocol), but 0.11 is a different story."
-        },
-        {
-          "key": "gilwath.com/articles/from_scala_to_ocaml_part4.html",
-          "title": "Discovering OCaml as a Scala Developer Part 4: Testing against a real PostgreSQL",
-          "link": "https://gilwath.com/articles/from_scala_to_ocaml_part4.html",
-          "published": "2026-11-05T00:00:00Z",
-          "preview": "Writing integration tests for our task store against a real PostgreSQL database, with MUnit and Testcontainers on one side and Alcotest and testcontainers-ocaml on the other"
-        },
-        {
-          "key": "alan.petitepomme.net/cwn/2026.11.03.html",
-          "title": "OCaml Weekly News, 03 Nov 2026",
-          "link": "https://alan.petitepomme.net/cwn/2026.11.03.html",
-          "published": "2026-11-03T12:00:00Z",
-          "preview": "k7 0.9.0: record and replay CLI outputsdune tracingconsole: making OCaml CLI tools look good!imguiml 1.93.0Introcaml 5.5.2ocaml-ssl 0.8.1"
         }
       ]
     },
@@ -1377,8 +1377,8 @@
       ]
     },
     "https://odin-lang.org/categories/newsletter/index.xml": {
-      "etag": "W/\"6b247844-2479\"",
-      "lastModified": "Fri, 18 Dec 2026 00:03:16 GMT",
+      "etag": "W/\"6b247842-2479\"",
+      "lastModified": "Fri, 18 Dec 2026 00:03:14 GMT",
       "siteUrl": "https://odin-lang.org/categories/newsletter/",
       "failingSince": null,
       "firstSeen": {},
@@ -1654,8 +1654,8 @@
       ]
     },
     "https://bernsteinbear.com/feed.xml": {
-      "etag": "W/\"6b23dd4b-545de\"",
-      "lastModified": "Thu, 17 Dec 2026 13:02:03 GMT",
+      "etag": "W/\"6b23dd4a-545de\"",
+      "lastModified": "Thu, 17 Dec 2026 13:02:02 GMT",
       "siteUrl": "https://bernsteinbear.com",
       "failingSince": null,
       "firstSeen": {},
@@ -1812,8 +1812,8 @@
       ]
     },
     "https://www.ruby-lang.org/en/feeds/news.rss": {
-      "etag": "W/\"6b20ac0a-1c6bc\"",
-      "lastModified": "Tue, 15 Dec 2026 02:55:06 GMT",
+      "etag": "W/\"6b20ac09-1c6bc\"",
+      "lastModified": "Tue, 15 Dec 2026 02:55:05 GMT",
       "siteUrl": "https://www.ruby-lang.org/en/feeds/news.rss",
       "failingSince": null,
       "firstSeen": {},
