@@ -124,8 +124,8 @@
       ]
     },
     "https://blog.llvm.org/index.xml": {
-      "etag": "W/\"6b16e408-4067b2\"",
-      "lastModified": "Mon, 07 Dec 2026 16:51:20 GMT",
+      "etag": "W/\"6b16e409-4067b2\"",
+      "lastModified": "Mon, 07 Dec 2026 16:51:21 GMT",
       "siteUrl": "https://blog.llvm.org/",
       "failingSince": null,
       "firstSeen": {},
@@ -641,12 +641,19 @@
       ]
     },
     "https://www.swift.org/atom.xml": {
-      "etag": "\"a256f-662eec601a900\"",
-      "lastModified": "Fri, 18 Dec 2026 20:58:44 GMT",
+      "etag": "\"9fe67-662f148e6f580\"",
+      "lastModified": "Fri, 18 Dec 2026 23:58:30 GMT",
       "siteUrl": null,
       "failingSince": null,
       "firstSeen": {},
       "entries": [
+        {
+          "key": "swift.org/blog/whats-new-in-swift-december-2026",
+          "title": "What's new in Swift: December 2026 Edition",
+          "link": "https://www.swift.org/blog/whats-new-in-swift-december-2026/",
+          "published": "2026-12-18T13:30:00Z",
+          "preview": "Welcome to “What’s new in Swift,” a curated digest of releases, videos, and discussions in the Swift project and community. To start things off, our guest contributor shares the story of building a real-time object detector in Swift and how it compares to an earlier version written in Python: Hi, I’m Mihai. Earlier…"
+        },
         {
           "key": "swift.org/blog/swift-sdk-for-mcp-reaches-1.0",
           "title": "The Official Swift SDK for MCP Reaches 1.0",
@@ -779,13 +786,6 @@
           "link": "https://www.swift.org/blog/swift-6.3-released/",
           "published": "2026-03-24T10:00:00Z",
           "preview": "Swift is designed to be the language you reach for at every layer of the software stack. Whether you’re building embedded firmware, internet-scale services, or full-featured mobile apps, Swift delivers strong safety guarantees, performance control when you need it, and expressive language features and APIs. Swift 6.3…"
-        },
-        {
-          "key": "swift.org/blog/building-privacy-first-analytics-with-swift",
-          "title": "Swift at scale: building the TelemetryDeck analytics service",
-          "link": "https://www.swift.org/blog/building-privacy-first-analytics-with-swift/",
-          "published": "2026-03-06T11:00:00Z",
-          "preview": "TelemetryDeck is an app analytics service specifically for developers, designed to manage usage analytics that are anonymized, privacy-focused, and really easy to use. TelemetryDeck is managing the data of over 16 million people every month, helping thousands of app publishers improve their products, and we’re doing…"
         }
       ]
     },
@@ -794,23 +794,21 @@
       "lastModified": null,
       "siteUrl": null,
       "failingSince": null,
-      "firstSeen": {
-        "blog.robur.coop/articles/2026-12-14-mnet-offload.html": "2026-12-17T06:21:13Z"
-      },
+      "firstSeen": {},
       "entries": [
+        {
+          "key": "blog.robur.coop/articles/2026-12-14-mnet-offload.html",
+          "title": "OCaml can be faster than C in another virtual memory space",
+          "link": "https://blog.robur.coop/articles/2026-12-14-mnet-offload.html",
+          "published": "2026-12-19T00:00:00Z",
+          "preview": "Offload options on Solo5"
+        },
         {
           "key": "youtube.com/watch/CEpzF8ua0rw?version=3",
           "title": "YOCaml: an OCaml static site generator, hands-on · FUN OCaml 2027",
           "link": "https://www.youtube.com/watch/CEpzF8ua0rw?version=3",
           "published": "2026-12-18T04:30:41Z",
           "preview": "How do you build a blog in OCaml? With YOCaml, a static site generator popular in the OCaml community. In this hands-on workshop you set up the project, use existing data models, create your own, and leave with a blog that is easy to host. Xavier Van de Woestyne runs the workshop \"Your OCaml's Blog Using YOCaml\" at…"
-        },
-        {
-          "key": "blog.robur.coop/articles/2026-12-14-mnet-offload.html",
-          "title": "OCaml can be faster than C in another virtual memory space",
-          "link": "https://blog.robur.coop/articles/2026-12-14-mnet-offload.html",
-          "published": "2026-12-17T06:21:13Z",
-          "preview": "Offload options on Solo5"
         },
         {
           "key": "youtube.com/watch/-2aBgsoinyM?version=3",
