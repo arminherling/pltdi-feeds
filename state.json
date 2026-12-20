@@ -48,7 +48,7 @@
       "etag": "\"1294d25350060a5475dfba0cb34c2de7\"",
       "lastModified": "Tue, 17 Nov 2026 09:00:55 GMT",
       "siteUrl": "https://blog.sigplan.org",
-      "failingSince": "2026-12-20T10:11:56Z",
+      "failingSince": null,
       "firstSeen": {},
       "entries": [
         {
@@ -1573,8 +1573,8 @@
       ]
     },
     "https://gleam.run/feed.xml": {
-      "etag": "W/\"6b2286d2-611e1\"",
-      "lastModified": "Wed, 16 Dec 2026 12:40:50 GMT",
+      "etag": "W/\"6b2286d6-611e1\"",
+      "lastModified": "Wed, 16 Dec 2026 12:40:54 GMT",
       "siteUrl": "https://gleam.run",
       "failingSince": null,
       "firstSeen": {},
