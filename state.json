@@ -48,7 +48,7 @@
       "etag": "\"1294d25350060a5475dfba0cb34c2de7\"",
       "lastModified": "Tue, 17 Nov 2026 09:00:55 GMT",
       "siteUrl": "https://blog.sigplan.org",
-      "failingSince": null,
+      "failingSince": "2026-12-21T07:15:52Z",
       "firstSeen": {},
       "entries": [
         {
@@ -124,8 +124,8 @@
       ]
     },
     "https://blog.llvm.org/index.xml": {
-      "etag": "W/\"6b16e55c-4067b2\"",
-      "lastModified": "Mon, 07 Dec 2026 16:57:00 GMT",
+      "etag": "W/\"6b16e408-4067b2\"",
+      "lastModified": "Mon, 07 Dec 2026 16:51:20 GMT",
       "siteUrl": "https://blog.llvm.org/",
       "failingSince": null,
       "firstSeen": {},
@@ -797,6 +797,27 @@
       "firstSeen": {},
       "entries": [
         {
+          "key": "youtube.com/watch/p7ktSVxGrww?version=3",
+          "title": "60 billion tokens: an AI-rewritten OCaml ecosystem · FUN OCaml 2027",
+          "link": "https://www.youtube.com/watch/p7ktSVxGrww?version=3",
+          "published": "2026-12-21T04:30:35Z",
+          "preview": "What happens when you rebuild a programming language's entire ecosystem with AI coding agents? Leandro Ostera did it for OCaml in under 60B tokens, using evals and oracles to turn a crazy idea into a running prototype. Leandro Ostera presents \"Making OCaml My Caml in Under 60B Tokens\" at FUN OCaml 2027. FUN OCaml 2027…"
+        },
+        {
+          "key": "youtube.com/watch/1V6fZYPIr-U?version=3",
+          "title": "42-second deploys without containers: OCaml in production · FUN OCaml 2027",
+          "link": "https://www.youtube.com/watch/1V6fZYPIr-U?version=3",
+          "published": "2026-12-20T04:30:45Z",
+          "preview": "Can a startup run in production on OCaml? Chaufr, a ride and chauffeur marketplace in Lagos, runs entirely on OCaml on one $3.50-a-month server: 42-second deploys of a 16 MB binary, no containers. Chukwuma Akunyili presents \"Chaufr: Running a Lagos Startup on OCaml and a $3.50/Month Server\" at FUN OCaml 2027. FUN…"
+        },
+        {
+          "key": "youtube.com/watch/eTH-s-WlGzU?version=3",
+          "title": "An MLIR backend for OCaml: unboxed floats, vectorization · FUN OCaml 2027",
+          "link": "https://www.youtube.com/watch/eTH-s-WlGzU?version=3",
+          "published": "2026-12-19T04:30:29Z",
+          "preview": "Can OCaml compile through MLIR and LLVM? Moonshot, an experimental fork of OxCaml, translates the typed AST into a custom MLIR dialect and lowers it to LLVM, keeping types, layouts and modes all the way down, for things like unboxed floats and auto-vectorization. Deval Gupta and Vishruth Thimmaiah present \"Compiling…"
+        },
+        {
           "key": "blog.robur.coop/articles/2026-12-14-mnet-offload.html",
           "title": "OCaml can be faster than C in another virtual memory space",
           "link": "https://blog.robur.coop/articles/2026-12-14-mnet-offload.html",
@@ -1124,27 +1145,6 @@
           "link": "https://anil.recoil.org/notes/2026w45",
           "published": "2026-11-08T00:00:00Z",
           "preview": "Tessera wins the OpenUK software award, local AI agents pass the Red List exam, FoCS lecturing wraps up, OxCaml ox9 and an OpenWrt router rebellion, Eio sandbox fixes, a brief-powered Tangled spindle, a DuckDB index of UK labels, Tom Loosemore on personal agents, Taposaur, Rex, and a Madagascar field app."
-        },
-        {
-          "key": "anil.recoil.org/notes/oxcaml-ox9-improvements",
-          "title": "Checking out the latest features in OxCaml 5.4.0+ox9",
-          "link": "https://anil.recoil.org/notes/oxcaml-ox9-improvements",
-          "published": "2026-11-06T00:00:00Z",
-          "preview": "What changed between OxCaml 5.2.0+minus39 and 5.4.0+ox9, covering unboxed values, atomic fields, safer effects, and experimental polymorphism over layouts and modes."
-        },
-        {
-          "key": "blog.janestreet.com/writing-a-dsl-for-high-performance-parallel-programming-in-oxcaml",
-          "title": "Writing a DSL for high performance parallel programming in OxCaml",
-          "link": "https://blog.janestreet.com/writing-a-dsl-for-high-performance-parallel-programming-in-oxcaml/",
-          "published": "2026-11-06T00:00:00Z",
-          "preview": "The following is part of a series of posts about 2026 summer intern projects—for more, see “What the interns have wrought, special jumbo 2026 edition”"
-        },
-        {
-          "key": "batsov.com/articles/2026/11/05/neocaml-0-11-oxcaml-indentation-styles-and-odoc",
-          "title": "Neocaml 0.11: OxCaml, Indentation Styles, and odoc",
-          "link": "https://batsov.com/articles/2026/11/05/neocaml-0-11-oxcaml-indentation-styles-and-odoc/",
-          "published": "2026-11-05T05:30:00Z",
-          "preview": "I’m happy to announce that neocaml 0.11 is out! I never got around to writing about 0.10, which was mostly about neocaml-utop (a utop backend that talks to utop via its native editor protocol), but 0.11 is a different story."
         }
       ]
     },
@@ -1573,8 +1573,8 @@
       ]
     },
     "https://gleam.run/feed.xml": {
-      "etag": "W/\"6b2286d6-611e1\"",
-      "lastModified": "Wed, 16 Dec 2026 12:40:54 GMT",
+      "etag": "W/\"6b2286d2-611e1\"",
+      "lastModified": "Wed, 16 Dec 2026 12:40:50 GMT",
       "siteUrl": "https://gleam.run",
       "failingSince": null,
       "firstSeen": {},
@@ -1734,7 +1734,7 @@
       "etag": null,
       "lastModified": "Sat, 14 Feb 2026 20:03:19 GMT",
       "siteUrl": "http://journal.stuffwithstuff.com/",
-      "failingSince": null,
+      "failingSince": "2026-12-21T07:15:52Z",
       "firstSeen": {},
       "entries": [
         {
@@ -1810,8 +1810,8 @@
       ]
     },
     "https://www.ruby-lang.org/en/feeds/news.rss": {
-      "etag": "W/\"6b24f4ac-1c6bc\"",
-      "lastModified": "Fri, 18 Dec 2026 08:54:04 GMT",
+      "etag": "W/\"6b24f4b1-1c6bc\"",
+      "lastModified": "Fri, 18 Dec 2026 08:54:09 GMT",
       "siteUrl": "https://www.ruby-lang.org/en/feeds/news.rss",
       "failingSince": null,
       "firstSeen": {},
