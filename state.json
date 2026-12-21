@@ -124,8 +124,8 @@
       ]
     },
     "https://blog.llvm.org/index.xml": {
-      "etag": "W/\"6b16e408-4067b2\"",
-      "lastModified": "Mon, 07 Dec 2026 16:51:20 GMT",
+      "etag": "W/\"6b16e55c-4067b2\"",
+      "lastModified": "Mon, 07 Dec 2026 16:57:00 GMT",
       "siteUrl": "https://blog.llvm.org/",
       "failingSince": null,
       "firstSeen": {},
@@ -641,8 +641,8 @@
       ]
     },
     "https://www.swift.org/atom.xml": {
-      "etag": "\"9fe67-6632685be1d00\"",
-      "lastModified": "Mon, 21 Dec 2026 15:29:24 GMT",
+      "etag": "\"9fe67-663289b067fc0\"",
+      "lastModified": "Mon, 21 Dec 2026 17:58:31 GMT",
       "siteUrl": null,
       "failingSince": null,
       "firstSeen": {},
@@ -1149,8 +1149,8 @@
       ]
     },
     "https://ziglang.org/news/index.xml": {
-      "etag": "W/\"6b29509a-21a5\"",
-      "lastModified": "Mon, 21 Dec 2026 16:15:22 GMT",
+      "etag": "W/\"6b296df3-21a5\"",
+      "lastModified": "Mon, 21 Dec 2026 18:20:35 GMT",
       "siteUrl": "https://ziglang.org/news/",
       "failingSince": null,
       "firstSeen": {},
