@@ -124,8 +124,8 @@
       ]
     },
     "https://blog.llvm.org/index.xml": {
-      "etag": "W/\"6b16e409-4067b2\"",
-      "lastModified": "Mon, 07 Dec 2026 16:51:21 GMT",
+      "etag": "W/\"6b16e408-4067b2\"",
+      "lastModified": "Mon, 07 Dec 2026 16:51:20 GMT",
       "siteUrl": "https://blog.llvm.org/",
       "failingSince": null,
       "firstSeen": {},
@@ -641,8 +641,8 @@
       ]
     },
     "https://www.swift.org/atom.xml": {
-      "etag": "\"9fe67-6632909b61200\"",
-      "lastModified": "Mon, 21 Dec 2026 18:29:28 GMT",
+      "etag": "\"9fe67-663289b067fc0\"",
+      "lastModified": "Mon, 21 Dec 2026 17:58:31 GMT",
       "siteUrl": null,
       "failingSince": null,
       "firstSeen": {},
@@ -1652,8 +1652,8 @@
       ]
     },
     "https://bernsteinbear.com/feed.xml": {
-      "etag": "W/\"6b2923d7-545de\"",
-      "lastModified": "Mon, 21 Dec 2026 13:04:23 GMT",
+      "etag": "W/\"6b2923d6-545de\"",
+      "lastModified": "Mon, 21 Dec 2026 13:04:22 GMT",
       "siteUrl": "https://bernsteinbear.com",
       "failingSince": null,
       "firstSeen": {},
