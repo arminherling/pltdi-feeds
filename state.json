@@ -124,8 +124,8 @@
       ]
     },
     "https://blog.llvm.org/index.xml": {
-      "etag": "W/\"6b16e409-4067b2\"",
-      "lastModified": "Mon, 07 Dec 2026 16:51:21 GMT",
+      "etag": "W/\"6b16e55c-4067b2\"",
+      "lastModified": "Mon, 07 Dec 2026 16:57:00 GMT",
       "siteUrl": "https://blog.llvm.org/",
       "failingSince": null,
       "firstSeen": {},
@@ -641,8 +641,8 @@
       ]
     },
     "https://www.swift.org/atom.xml": {
-      "etag": "\"9fe67-6631c089cecc0\"",
-      "lastModified": "Mon, 21 Dec 2026 02:58:35 GMT",
+      "etag": "\"9fe67-6631e8bfc4b40\"",
+      "lastModified": "Mon, 21 Dec 2026 05:58:29 GMT",
       "siteUrl": null,
       "failingSince": null,
       "firstSeen": {},
@@ -1573,8 +1573,8 @@
       ]
     },
     "https://gleam.run/feed.xml": {
-      "etag": "W/\"6b2286d6-611e1\"",
-      "lastModified": "Wed, 16 Dec 2026 12:40:54 GMT",
+      "etag": "W/\"6b2286d2-611e1\"",
+      "lastModified": "Wed, 16 Dec 2026 12:40:50 GMT",
       "siteUrl": "https://gleam.run",
       "failingSince": null,
       "firstSeen": {},
