@@ -48,7 +48,7 @@
       "etag": "\"1294d25350060a5475dfba0cb34c2de7\"",
       "lastModified": "Tue, 17 Nov 2026 09:00:55 GMT",
       "siteUrl": "https://blog.sigplan.org",
-      "failingSince": null,
+      "failingSince": "2026-12-22T06:43:54Z",
       "firstSeen": {},
       "entries": [
         {
@@ -124,8 +124,8 @@
       ]
     },
     "https://blog.llvm.org/index.xml": {
-      "etag": "W/\"6b16e55c-4067b2\"",
-      "lastModified": "Mon, 07 Dec 2026 16:57:00 GMT",
+      "etag": "W/\"6b16e409-4067b2\"",
+      "lastModified": "Mon, 07 Dec 2026 16:51:21 GMT",
       "siteUrl": "https://blog.llvm.org/",
       "failingSince": null,
       "firstSeen": {},
@@ -797,6 +797,13 @@
       "firstSeen": {},
       "entries": [
         {
+          "key": "tunbury.org/2026/12/21/week-51",
+          "title": "Notes from week 51",
+          "link": "https://www.tunbury.org/2026/12/21/week-51/",
+          "published": "2026-12-21T09:00:00Z",
+          "preview": "day10’s base images now hold every depext package. The R630s gave up on their 10G links for a reliable 1G connection, and ZINC now has a screen, a keyboard, an SD card and Ethernet, and can boot without the Raspberry Pi."
+        },
+        {
           "key": "youtube.com/watch/p7ktSVxGrww?version=3",
           "title": "60 billion tokens: an AI-rewritten OCaml ecosystem · FUN OCaml 2027",
           "link": "https://www.youtube.com/watch/p7ktSVxGrww?version=3",
@@ -1138,13 +1145,6 @@
           "link": "https://gazagnaire.org/blog/2026-11-09-alcotest-dune-release.html",
           "published": "2026-11-09T00:00:00Z",
           "preview": "Alcotest can now write JUnit reports with no change to your tests, enough to chart which tests are flaky and which broke, and tags put a flaky test aside. It also nests tests and runs under wasm, and dune-release gets Windows fixes."
-        },
-        {
-          "key": "anil.recoil.org/notes/2026w45",
-          "title": ".plan-26-45: Welcome to the House of Fun",
-          "link": "https://anil.recoil.org/notes/2026w45",
-          "published": "2026-11-08T00:00:00Z",
-          "preview": "Tessera wins the OpenUK software award, local AI agents pass the Red List exam, FoCS lecturing wraps up, OxCaml ox9 and an OpenWrt router rebellion, Eio sandbox fixes, a brief-powered Tangled spindle, a DuckDB index of UK labels, Tom Loosemore on personal agents, Taposaur, Rex, and a Madagascar field app."
         }
       ]
     },
@@ -1734,7 +1734,7 @@
       "etag": null,
       "lastModified": "Sat, 14 Feb 2026 20:03:19 GMT",
       "siteUrl": "http://journal.stuffwithstuff.com/",
-      "failingSince": null,
+      "failingSince": "2026-12-22T06:43:54Z",
       "firstSeen": {},
       "entries": [
         {
