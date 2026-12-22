@@ -48,7 +48,7 @@
       "etag": "\"1294d25350060a5475dfba0cb34c2de7\"",
       "lastModified": "Tue, 17 Nov 2026 09:00:55 GMT",
       "siteUrl": "https://blog.sigplan.org",
-      "failingSince": "2026-12-22T12:40:23Z",
+      "failingSince": null,
       "firstSeen": {},
       "entries": [
         {
@@ -641,8 +641,8 @@
       ]
     },
     "https://www.swift.org/atom.xml": {
-      "etag": "\"9fe67-663381ff91580\"",
-      "lastModified": "Tue, 22 Dec 2026 12:29:26 GMT",
+      "etag": "\"9fe67-66337b1a510c0\"",
+      "lastModified": "Tue, 22 Dec 2026 11:58:35 GMT",
       "siteUrl": null,
       "failingSince": null,
       "firstSeen": {},
@@ -1652,8 +1652,8 @@
       ]
     },
     "https://bernsteinbear.com/feed.xml": {
-      "etag": "W/\"6b2923d7-545de\"",
-      "lastModified": "Mon, 21 Dec 2026 13:04:23 GMT",
+      "etag": "W/\"6b2a74fd-545de\"",
+      "lastModified": "Tue, 22 Dec 2026 13:02:53 GMT",
       "siteUrl": "https://bernsteinbear.com",
       "failingSince": null,
       "firstSeen": {},
