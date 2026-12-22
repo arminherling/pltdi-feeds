@@ -124,8 +124,8 @@
       ]
     },
     "https://blog.llvm.org/index.xml": {
-      "etag": "W/\"6b16e55c-4067b2\"",
-      "lastModified": "Mon, 07 Dec 2026 16:57:00 GMT",
+      "etag": "W/\"6b16e409-4067b2\"",
+      "lastModified": "Mon, 07 Dec 2026 16:51:21 GMT",
       "siteUrl": "https://blog.llvm.org/",
       "failingSince": null,
       "firstSeen": {},
@@ -641,8 +641,8 @@
       ]
     },
     "https://www.swift.org/atom.xml": {
-      "etag": "\"9fe67-6632da25dd340\"",
-      "lastModified": "Mon, 21 Dec 2026 23:58:29 GMT",
+      "etag": "\"9fe67-6632e10c11a40\"",
+      "lastModified": "Tue, 22 Dec 2026 00:29:21 GMT",
       "siteUrl": null,
       "failingSince": null,
       "firstSeen": {},
