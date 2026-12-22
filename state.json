@@ -48,7 +48,7 @@
       "etag": "\"1294d25350060a5475dfba0cb34c2de7\"",
       "lastModified": "Tue, 17 Nov 2026 09:00:55 GMT",
       "siteUrl": "https://blog.sigplan.org",
-      "failingSince": null,
+      "failingSince": "2026-12-22T19:38:42Z",
       "firstSeen": {},
       "entries": [
         {
@@ -641,8 +641,8 @@
       ]
     },
     "https://www.swift.org/atom.xml": {
-      "etag": "\"9fe67-6633cb91ae8c0\"",
-      "lastModified": "Tue, 22 Dec 2026 17:58:35 GMT",
+      "etag": "\"9fe67-6633d2731e480\"",
+      "lastModified": "Tue, 22 Dec 2026 18:29:22 GMT",
       "siteUrl": null,
       "failingSince": null,
       "firstSeen": {},
@@ -1652,8 +1652,8 @@
       ]
     },
     "https://bernsteinbear.com/feed.xml": {
-      "etag": "W/\"6b2aa277-545de\"",
-      "lastModified": "Tue, 22 Dec 2026 16:16:55 GMT",
+      "etag": "W/\"6b2aa273-545de\"",
+      "lastModified": "Tue, 22 Dec 2026 16:16:51 GMT",
       "siteUrl": "https://bernsteinbear.com",
       "failingSince": null,
       "firstSeen": {},
@@ -1734,7 +1734,7 @@
       "etag": null,
       "lastModified": "Sat, 14 Feb 2026 20:03:19 GMT",
       "siteUrl": "http://journal.stuffwithstuff.com/",
-      "failingSince": null,
+      "failingSince": "2026-12-22T19:38:42Z",
       "firstSeen": {},
       "entries": [
         {
@@ -1810,8 +1810,8 @@
       ]
     },
     "https://www.ruby-lang.org/en/feeds/news.rss": {
-      "etag": "W/\"6b24f4b1-1c6bc\"",
-      "lastModified": "Fri, 18 Dec 2026 08:54:09 GMT",
+      "etag": "W/\"6b24f4ac-1c6bc\"",
+      "lastModified": "Fri, 18 Dec 2026 08:54:04 GMT",
       "siteUrl": "https://www.ruby-lang.org/en/feeds/news.rss",
       "failingSince": null,
       "firstSeen": {},
