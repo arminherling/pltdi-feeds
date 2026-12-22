@@ -48,7 +48,7 @@
       "etag": "\"1294d25350060a5475dfba0cb34c2de7\"",
       "lastModified": "Tue, 17 Nov 2026 09:00:55 GMT",
       "siteUrl": "https://blog.sigplan.org",
-      "failingSince": null,
+      "failingSince": "2026-12-22T12:40:23Z",
       "firstSeen": {},
       "entries": [
         {
@@ -641,8 +641,8 @@
       ]
     },
     "https://www.swift.org/atom.xml": {
-      "etag": "\"9fe67-663359c1062c0\"",
-      "lastModified": "Tue, 22 Dec 2026 09:29:23 GMT",
+      "etag": "\"9fe67-663381ff91580\"",
+      "lastModified": "Tue, 22 Dec 2026 12:29:26 GMT",
       "siteUrl": null,
       "failingSince": null,
       "firstSeen": {},
