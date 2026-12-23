@@ -48,7 +48,7 @@
       "etag": "\"1294d25350060a5475dfba0cb34c2de7\"",
       "lastModified": "Tue, 17 Nov 2026 09:00:55 GMT",
       "siteUrl": "https://blog.sigplan.org",
-      "failingSince": null,
+      "failingSince": "2026-12-23T18:39:00Z",
       "firstSeen": {},
       "entries": [
         {
@@ -124,8 +124,8 @@
       ]
     },
     "https://blog.llvm.org/index.xml": {
-      "etag": "W/\"6b16e55c-4067b2\"",
-      "lastModified": "Mon, 07 Dec 2026 16:57:00 GMT",
+      "etag": "W/\"6b16e408-4067b2\"",
+      "lastModified": "Mon, 07 Dec 2026 16:51:20 GMT",
       "siteUrl": "https://blog.llvm.org/",
       "failingSince": null,
       "firstSeen": {},
@@ -1152,7 +1152,7 @@
       "etag": "W/\"6b29be87-21a5\"",
       "lastModified": "Tue, 22 Dec 2026 00:04:23 GMT",
       "siteUrl": "https://ziglang.org/news/",
-      "failingSince": "2026-12-23T18:15:11Z",
+      "failingSince": null,
       "firstSeen": {},
       "entries": [
         {
@@ -1652,8 +1652,8 @@
       ]
     },
     "https://bernsteinbear.com/feed.xml": {
-      "etag": "W/\"6b2bc668-545de\"",
-      "lastModified": "Wed, 23 Dec 2026 13:02:32 GMT",
+      "etag": "W/\"6b2bc664-545de\"",
+      "lastModified": "Wed, 23 Dec 2026 13:02:28 GMT",
       "siteUrl": "https://bernsteinbear.com",
       "failingSince": null,
       "firstSeen": {},
@@ -1734,7 +1734,7 @@
       "etag": null,
       "lastModified": "Sat, 14 Feb 2026 20:03:19 GMT",
       "siteUrl": "http://journal.stuffwithstuff.com/",
-      "failingSince": null,
+      "failingSince": "2026-12-23T18:39:00Z",
       "firstSeen": {},
       "entries": [
         {
