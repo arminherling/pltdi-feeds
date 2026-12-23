@@ -124,8 +124,8 @@
       ]
     },
     "https://blog.llvm.org/index.xml": {
-      "etag": "W/\"6b16e409-4067b2\"",
-      "lastModified": "Mon, 07 Dec 2026 16:51:21 GMT",
+      "etag": "W/\"6b16e55c-4067b2\"",
+      "lastModified": "Mon, 07 Dec 2026 16:57:00 GMT",
       "siteUrl": "https://blog.llvm.org/",
       "failingSince": null,
       "firstSeen": {},
@@ -641,8 +641,8 @@
       ]
     },
     "https://www.swift.org/atom.xml": {
-      "etag": "\"9fe67-66347378bca80\"",
-      "lastModified": "Wed, 23 Dec 2026 06:29:46 GMT",
+      "etag": "\"9fe67-66346c8251d40\"",
+      "lastModified": "Wed, 23 Dec 2026 05:58:37 GMT",
       "siteUrl": null,
       "failingSince": null,
       "firstSeen": {},
@@ -797,6 +797,13 @@
       "firstSeen": {},
       "entries": [
         {
+          "key": "alan.petitepomme.net/cwn/2026.12.22.html",
+          "title": "OCaml Weekly News, 22 Dec 2026",
+          "link": "https://alan.petitepomme.net/cwn/2026.12.22.html",
+          "published": "2026-12-22T12:00:00Z",
+          "preview": "runtime_events_tools 0.5.5 release Improvements to \"Selection Range\" Solo5, mnet, mkernel and utcp. When OCaml can be faster than C in another virtual space OSEC-2026-31: dream CRLF injection in response headers dream 2.0.0 and 1.0.1 Opam packages are now being checked with Bitbison.io for supply chain attacks…"
+        },
+        {
           "key": "tunbury.org/2026/12/21/week-51",
           "title": "Notes from week 51",
           "link": "https://www.tunbury.org/2026/12/21/week-51/",
@@ -816,6 +823,13 @@
           "link": "https://www.youtube.com/watch/1V6fZYPIr-U?version=3",
           "published": "2026-12-20T04:30:45Z",
           "preview": "Can a startup run in production on OCaml? Chaufr, a ride and chauffeur marketplace in Lagos, runs entirely on OCaml on one $3.50-a-month server: 42-second deploys of a 16 MB binary, no containers. Chukwuma Akunyili presents \"Chaufr: Running a Lagos Startup on OCaml and a $3.50/Month Server\" at FUN OCaml 2027. FUN…"
+        },
+        {
+          "key": "anil.recoil.org/notes/2026w51",
+          "title": ".plan-26-51: Fairytale of New Lean",
+          "link": "https://anil.recoil.org/notes/2026w51",
+          "published": "2026-12-20T00:00:00Z",
+          "preview": "TESSERA v2 accepted at ICLR, the Society for Hopeful Technologists, sketching planetary wiki UIs, Scrutineer patches, amazingly compiling Lean to OxCaml."
         },
         {
           "key": "youtube.com/watch/eTH-s-WlGzU?version=3",
@@ -1131,20 +1145,6 @@
           "link": "https://www.dra27.uk/blog/platform/2026/11/10/thank-you-appveyor.html",
           "published": "2026-11-10T00:00:00Z",
           "preview": "Just under 11 years ago, Christophe Troestler opened ocaml/ocaml#307 and the OCaml project’s association with AppVeyor began."
-        },
-        {
-          "key": "tunbury.org/2026/11/09/week-45",
-          "title": "Notes from week 45",
-          "link": "https://www.tunbury.org/2026/11/09/week-45/",
-          "published": "2026-11-09T09:00:00Z",
-          "preview": "day10 builds Windows packages again and agrees with GitHub Actions on all but a handful of explainable cells; OCaml 5 has been killed by Ctrl-Break since 2022; opam 2.6 reached every CI; a page cache saved 0.64 seconds; and one CephFS metadata server was doing all the work."
-        },
-        {
-          "key": "gazagnaire.org/blog/2026-11-09-alcotest-dune-release.html",
-          "title": "Alcotest: finding flaky OCaml tests with JUnit reports",
-          "link": "https://gazagnaire.org/blog/2026-11-09-alcotest-dune-release.html",
-          "published": "2026-11-09T00:00:00Z",
-          "preview": "Alcotest can now write JUnit reports with no change to your tests, enough to chart which tests are flaky and which broke, and tags put a flaky test aside. It also nests tests and runs under wasm, and dune-release gets Windows fixes."
         }
       ]
     },
@@ -1652,8 +1652,8 @@
       ]
     },
     "https://bernsteinbear.com/feed.xml": {
-      "etag": "W/\"6b2aa273-545de\"",
-      "lastModified": "Tue, 22 Dec 2026 16:16:51 GMT",
+      "etag": "W/\"6b2b73b8-545de\"",
+      "lastModified": "Wed, 23 Dec 2026 07:09:44 GMT",
       "siteUrl": "https://bernsteinbear.com",
       "failingSince": null,
       "firstSeen": {},
@@ -1810,8 +1810,8 @@
       ]
     },
     "https://www.ruby-lang.org/en/feeds/news.rss": {
-      "etag": "W/\"6b24f4ac-1c6bc\"",
-      "lastModified": "Fri, 18 Dec 2026 08:54:04 GMT",
+      "etag": "W/\"6b24f4b1-1c6bc\"",
+      "lastModified": "Fri, 18 Dec 2026 08:54:09 GMT",
       "siteUrl": "https://www.ruby-lang.org/en/feeds/news.rss",
       "failingSince": null,
       "firstSeen": {},
