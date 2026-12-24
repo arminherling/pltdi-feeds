@@ -48,7 +48,7 @@
       "etag": "\"1294d25350060a5475dfba0cb34c2de7\"",
       "lastModified": "Tue, 17 Nov 2026 09:00:55 GMT",
       "siteUrl": "https://blog.sigplan.org",
-      "failingSince": "2026-12-24T00:30:54Z",
+      "failingSince": null,
       "firstSeen": {},
       "entries": [
         {
@@ -124,8 +124,8 @@
       ]
     },
     "https://blog.llvm.org/index.xml": {
-      "etag": "W/\"6b16e408-4067b2\"",
-      "lastModified": "Mon, 07 Dec 2026 16:51:20 GMT",
+      "etag": "W/\"6b16e55c-4067b2\"",
+      "lastModified": "Mon, 07 Dec 2026 16:57:00 GMT",
       "siteUrl": "https://blog.llvm.org/",
       "failingSince": null,
       "firstSeen": {},
@@ -641,8 +641,8 @@
       ]
     },
     "https://www.swift.org/atom.xml": {
-      "etag": "\"9fe67-66353c8a5ac00\"",
-      "lastModified": "Wed, 23 Dec 2026 21:29:20 GMT",
+      "etag": "\"9fe67-66355dda1c380\"",
+      "lastModified": "Wed, 23 Dec 2026 23:58:22 GMT",
       "siteUrl": null,
       "failingSince": null,
       "firstSeen": {},
@@ -1652,8 +1652,8 @@
       ]
     },
     "https://bernsteinbear.com/feed.xml": {
-      "etag": "W/\"6b2c2a81-545de\"",
-      "lastModified": "Wed, 23 Dec 2026 20:09:37 GMT",
+      "etag": "W/\"6b2c2a86-545de\"",
+      "lastModified": "Wed, 23 Dec 2026 20:09:42 GMT",
       "siteUrl": "https://bernsteinbear.com",
       "failingSince": null,
       "firstSeen": {},
@@ -1734,7 +1734,7 @@
       "etag": null,
       "lastModified": "Sat, 14 Feb 2026 20:03:19 GMT",
       "siteUrl": "http://journal.stuffwithstuff.com/",
-      "failingSince": "2026-12-24T00:30:54Z",
+      "failingSince": null,
       "firstSeen": {},
       "entries": [
         {
@@ -1810,8 +1810,8 @@
       ]
     },
     "https://www.ruby-lang.org/en/feeds/news.rss": {
-      "etag": "W/\"6b24f4ac-1c6bc\"",
-      "lastModified": "Fri, 18 Dec 2026 08:54:04 GMT",
+      "etag": "W/\"6b24f4b1-1c6bc\"",
+      "lastModified": "Fri, 18 Dec 2026 08:54:09 GMT",
       "siteUrl": "https://www.ruby-lang.org/en/feeds/news.rss",
       "failingSince": null,
       "firstSeen": {},
