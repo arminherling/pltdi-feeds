@@ -641,8 +641,8 @@
       ]
     },
     "https://www.swift.org/atom.xml": {
-      "etag": "\"9fe67-6635ae5bf7440\"",
-      "lastModified": "Thu, 24 Dec 2026 05:58:33 GMT",
+      "etag": "\"9fe67-6635b54413fc0\"",
+      "lastModified": "Thu, 24 Dec 2026 06:29:27 GMT",
       "siteUrl": null,
       "failingSince": null,
       "firstSeen": {},
@@ -1652,8 +1652,8 @@
       ]
     },
     "https://bernsteinbear.com/feed.xml": {
-      "etag": "W/\"6b2c2a86-545de\"",
-      "lastModified": "Wed, 23 Dec 2026 20:09:42 GMT",
+      "etag": "W/\"6b2c2a81-545de\"",
+      "lastModified": "Wed, 23 Dec 2026 20:09:37 GMT",
       "siteUrl": "https://bernsteinbear.com",
       "failingSince": null,
       "firstSeen": {},
