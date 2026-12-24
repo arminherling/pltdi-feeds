@@ -641,8 +641,8 @@
       ]
     },
     "https://www.swift.org/atom.xml": {
-      "etag": "\"9fe67-6635fecf84340\"",
-      "lastModified": "Thu, 24 Dec 2026 11:58:29 GMT",
+      "etag": "\"9fe67-663605bc65a00\"",
+      "lastModified": "Thu, 24 Dec 2026 12:29:28 GMT",
       "siteUrl": null,
       "failingSince": null,
       "firstSeen": {},
@@ -1149,8 +1149,8 @@
       ]
     },
     "https://ziglang.org/news/index.xml": {
-      "etag": "W/\"6b2c7d36-21a5\"",
-      "lastModified": "Thu, 24 Dec 2026 02:02:30 GMT",
+      "etag": "W/\"6b2d1237-21a5\"",
+      "lastModified": "Thu, 24 Dec 2026 12:38:15 GMT",
       "siteUrl": "https://ziglang.org/news/",
       "failingSince": null,
       "firstSeen": {},
@@ -1810,8 +1810,8 @@
       ]
     },
     "https://www.ruby-lang.org/en/feeds/news.rss": {
-      "etag": "W/\"6b24f4b1-1c6bc\"",
-      "lastModified": "Fri, 18 Dec 2026 08:54:09 GMT",
+      "etag": "W/\"6b24f4ac-1c6bc\"",
+      "lastModified": "Fri, 18 Dec 2026 08:54:04 GMT",
       "siteUrl": "https://www.ruby-lang.org/en/feeds/news.rss",
       "failingSince": null,
       "firstSeen": {},
