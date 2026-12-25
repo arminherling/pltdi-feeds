@@ -124,8 +124,8 @@
       ]
     },
     "https://blog.llvm.org/index.xml": {
-      "etag": "W/\"6b16e409-4067b2\"",
-      "lastModified": "Mon, 07 Dec 2026 16:51:21 GMT",
+      "etag": "W/\"6b16e408-4067b2\"",
+      "lastModified": "Mon, 07 Dec 2026 16:51:20 GMT",
       "siteUrl": "https://blog.llvm.org/",
       "failingSince": null,
       "firstSeen": {},
@@ -641,8 +641,8 @@
       ]
     },
     "https://www.swift.org/atom.xml": {
-      "etag": "\"9fe67-66374798e77c0\"",
-      "lastModified": "Fri, 25 Dec 2026 12:29:27 GMT",
+      "etag": "\"9fe67-663740ac06100\"",
+      "lastModified": "Fri, 25 Dec 2026 11:58:28 GMT",
       "siteUrl": null,
       "failingSince": null,
       "firstSeen": {},
@@ -1652,8 +1652,8 @@
       ]
     },
     "https://bernsteinbear.com/feed.xml": {
-      "etag": "W/\"6b2d17fa-545de\"",
-      "lastModified": "Thu, 24 Dec 2026 13:02:50 GMT",
+      "etag": "W/\"6b2e696f-545de\"",
+      "lastModified": "Fri, 25 Dec 2026 13:02:39 GMT",
       "siteUrl": "https://bernsteinbear.com",
       "failingSince": null,
       "firstSeen": {},
@@ -1810,12 +1810,19 @@
       ]
     },
     "https://www.ruby-lang.org/en/feeds/news.rss": {
-      "etag": "W/\"6b2e1bbe-1c6bc\"",
-      "lastModified": "Fri, 25 Dec 2026 07:31:10 GMT",
+      "etag": "W/\"6b2e6ada-23127\"",
+      "lastModified": "Fri, 25 Dec 2026 13:08:42 GMT",
       "siteUrl": "https://www.ruby-lang.org/en/feeds/news.rss",
       "failingSince": null,
       "firstSeen": {},
       "entries": [
+        {
+          "key": "ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released",
+          "title": "Ruby 4.1.0 Released",
+          "link": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
+          "published": "2026-12-25T00:00:00Z",
+          "preview": "We are pleased to announce the release of Ruby 4.1.0. Ruby 4.1 makes ZJIT faster, Lower memory usage, supports post-quantum cryptography in OpenSSL and RubyGems, runs garbage collection per Ractor, brings YJIT and official binaries to Windows, and adds many improvements. ZJIT gets faster ZJIT is a just-in-time (JIT)…"
+        },
         {
           "key": "ruby-lang.org/en/news/2026/12/08/ruby-4-1-0-preview2-released",
           "title": "Ruby 4.1.0-preview2 Released",
@@ -1878,13 +1885,6 @@
           "link": "https://www.ruby-lang.org/en/news/2026/10/23/regexp-fixes-for-gitlab-cves/",
           "published": "2026-10-23T03:11:22Z",
           "preview": "We have released Ruby 4.0.9, 3.4.12 and 3.3.13. They fix several bugs in Ruby’s regular expression engine (Onigmo) that GitLab found could be used for remote code execution on GitLab servers. GitLab published four CVEs for these issues, and the Ruby releases contain the fixes for the underlying bugs in Ruby…"
-        },
-        {
-          "key": "ruby-lang.org/en/news/2026/10/22/ruby-4-0-8-released",
-          "title": "Ruby 4.0.8 Released",
-          "link": "https://www.ruby-lang.org/en/news/2026/10/22/ruby-4-0-8-released/",
-          "published": "2026-10-22T06:54:51Z",
-          "preview": "Ruby 4.0.8 has been released. This is a routine update that includes bugfixes. Please see the GitHub releases for further details. Download https://cache.ruby-lang.org/pub/ruby/4.0/ruby-4.0.8.tar.gz SIZE: 23947459 SHA1: f79bc8217dd0edd7ecc0c1c0cb57e64a906258a5 SHA256: 0968e2ac4cbd6f1fd85d3092aed66cd3c2d8ba4a5e2493d6e6c…"
         }
       ]
     },
