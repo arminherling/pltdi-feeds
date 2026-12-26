@@ -641,8 +641,8 @@
       ]
     },
     "https://www.swift.org/atom.xml": {
-      "etag": "\"9fe67-6637e882ddc80\"",
-      "lastModified": "Sat, 26 Dec 2026 00:29:22 GMT",
+      "etag": "\"9fe67-6637e19e91a00\"",
+      "lastModified": "Fri, 25 Dec 2026 23:58:32 GMT",
       "siteUrl": null,
       "failingSince": null,
       "firstSeen": {},
@@ -1810,8 +1810,8 @@
       ]
     },
     "https://www.ruby-lang.org/en/feeds/news.rss": {
-      "etag": "W/\"6b2ee0b0-23825\"",
-      "lastModified": "Fri, 25 Dec 2026 21:31:28 GMT",
+      "etag": "W/\"6b2ee0b4-23825\"",
+      "lastModified": "Fri, 25 Dec 2026 21:31:32 GMT",
       "siteUrl": "https://www.ruby-lang.org/en/feeds/news.rss",
       "failingSince": null,
       "firstSeen": {},
