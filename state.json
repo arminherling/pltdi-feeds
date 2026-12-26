@@ -483,8 +483,8 @@
       ]
     },
     "https://blog.rust-lang.org/feed.xml": {
-      "etag": "W/\"6b2d2716-2f8df\"",
-      "lastModified": "Thu, 24 Dec 2026 14:07:18 GMT",
+      "etag": "W/\"6b2d2717-2f8df\"",
+      "lastModified": "Thu, 24 Dec 2026 14:07:19 GMT",
       "siteUrl": "https://blog.rust-lang.org/",
       "failingSince": null,
       "firstSeen": {},
@@ -1652,8 +1652,8 @@
       ]
     },
     "https://bernsteinbear.com/feed.xml": {
-      "etag": "W/\"6b2fbae5-545de\"",
-      "lastModified": "Sat, 26 Dec 2026 13:02:29 GMT",
+      "etag": "W/\"6b2fbae3-545de\"",
+      "lastModified": "Sat, 26 Dec 2026 13:02:27 GMT",
       "siteUrl": "https://bernsteinbear.com",
       "failingSince": null,
       "firstSeen": {},
