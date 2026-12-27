@@ -48,7 +48,7 @@
       "etag": "\"1294d25350060a5475dfba0cb34c2de7\"",
       "lastModified": "Tue, 17 Nov 2026 09:00:55 GMT",
       "siteUrl": "https://blog.sigplan.org",
-      "failingSince": "2026-12-27T12:17:07Z",
+      "failingSince": null,
       "firstSeen": {},
       "entries": [
         {
@@ -483,8 +483,8 @@
       ]
     },
     "https://blog.rust-lang.org/feed.xml": {
-      "etag": "W/\"6b2d2716-2f8df\"",
-      "lastModified": "Thu, 24 Dec 2026 14:07:18 GMT",
+      "etag": "W/\"6b2d2717-2f8df\"",
+      "lastModified": "Thu, 24 Dec 2026 14:07:19 GMT",
       "siteUrl": "https://blog.rust-lang.org/",
       "failingSince": null,
       "firstSeen": {},
@@ -1652,8 +1652,8 @@
       ]
     },
     "https://bernsteinbear.com/feed.xml": {
-      "etag": "W/\"6b2fbae5-545de\"",
-      "lastModified": "Sat, 26 Dec 2026 13:02:29 GMT",
+      "etag": "W/\"6b2fbadf-545de\"",
+      "lastModified": "Sat, 26 Dec 2026 13:02:23 GMT",
       "siteUrl": "https://bernsteinbear.com",
       "failingSince": null,
       "firstSeen": {},
@@ -1734,7 +1734,7 @@
       "etag": null,
       "lastModified": "Sat, 14 Feb 2026 20:03:19 GMT",
       "siteUrl": "http://journal.stuffwithstuff.com/",
-      "failingSince": "2026-12-27T12:17:07Z",
+      "failingSince": null,
       "firstSeen": {},
       "entries": [
         {
@@ -1889,8 +1889,8 @@
       ]
     },
     "https://blog.python.org/rss.xml": {
-      "etag": "W/\"6b30f613-5ef3\"",
-      "lastModified": "Sun, 27 Dec 2026 11:27:15 GMT",
+      "etag": "W/\"6b30f615-5ef3\"",
+      "lastModified": "Sun, 27 Dec 2026 11:27:17 GMT",
       "siteUrl": "https://blog.python.org/",
       "failingSince": null,
       "firstSeen": {},
