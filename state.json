@@ -641,8 +641,8 @@
       ]
     },
     "https://www.swift.org/atom.xml": {
-      "etag": "\"9fe67-6639c468da580\"",
-      "lastModified": "Sun, 27 Dec 2026 11:58:30 GMT",
+      "etag": "\"9fe67-6639eca1acac0\"",
+      "lastModified": "Sun, 27 Dec 2026 14:58:27 GMT",
       "siteUrl": null,
       "failingSince": null,
       "firstSeen": {},
@@ -1810,8 +1810,8 @@
       ]
     },
     "https://www.ruby-lang.org/en/feeds/news.rss": {
-      "etag": "W/\"6b2fa405-23825\"",
-      "lastModified": "Sat, 26 Dec 2026 11:24:53 GMT",
+      "etag": "W/\"6b2fa3fe-23825\"",
+      "lastModified": "Sat, 26 Dec 2026 11:24:46 GMT",
       "siteUrl": "https://www.ruby-lang.org/en/feeds/news.rss",
       "failingSince": null,
       "firstSeen": {},
@@ -1889,12 +1889,19 @@
       ]
     },
     "https://blog.python.org/rss.xml": {
-      "etag": "W/\"6b31082e-5ef3\"",
-      "lastModified": "Sun, 27 Dec 2026 12:44:30 GMT",
+      "etag": "W/\"6b3127dd-5e50\"",
+      "lastModified": "Sun, 27 Dec 2026 14:59:41 GMT",
       "siteUrl": "https://blog.python.org/",
       "failingSince": null,
       "firstSeen": {},
       "entries": [
+        {
+          "key": "blog.python.org/2026/12/spe-refresh",
+          "title": "Modernising speed.python.org",
+          "link": "https://blog.python.org/2026/12/spe-refresh/",
+          "published": "2026-12-27T00:00:00Z",
+          "preview": "What happened to the benchmark results on the Python Speed Center homepage?"
+        },
         {
           "key": "blog.python.org/2026/12/python-3160-alpha-3-is-now-available",
           "title": "Python 3.16.0 alpha 3 is now available",
@@ -2237,13 +2244,6 @@
           "link": "https://blog.python.org/2026/03/the-python-insider-blog-has-moved/",
           "published": "2026-03-03T00:00:00Z",
           "preview": "Python Insider now lives at blog.python.org, backed by a Git repository. All 307 posts from the Blogger era have been migrated, and old URLs redirect automatically."
-        },
-        {
-          "key": "blog.python.org/2026/02/join-the-python-security-response-team",
-          "title": "Join the Python Security Response Team!",
-          "link": "https://blog.python.org/2026/02/join-the-python-security-response-team/",
-          "published": "2026-02-17T00:00:00Z",
-          "preview": "The Python Security Response Team now has an approved public governance document (PEP 811) and is welcoming new members."
         }
       ]
     },
