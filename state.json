@@ -124,8 +124,8 @@
       ]
     },
     "https://blog.llvm.org/index.xml": {
-      "etag": "W/\"6b16e408-4067b2\"",
-      "lastModified": "Mon, 07 Dec 2026 16:51:20 GMT",
+      "etag": "W/\"6b16e409-4067b2\"",
+      "lastModified": "Mon, 07 Dec 2026 16:51:21 GMT",
       "siteUrl": "https://blog.llvm.org/",
       "failingSince": null,
       "firstSeen": {},
@@ -641,8 +641,8 @@
       ]
     },
     "https://www.swift.org/atom.xml": {
-      "etag": "\"9fe67-663a3d1cdabc0\"",
-      "lastModified": "Sun, 27 Dec 2026 20:58:31 GMT",
+      "etag": "\"9fe67-663a440126e40\"",
+      "lastModified": "Sun, 27 Dec 2026 21:29:21 GMT",
       "siteUrl": null,
       "failingSince": null,
       "firstSeen": {},
@@ -1149,8 +1149,8 @@
       ]
     },
     "https://ziglang.org/news/index.xml": {
-      "etag": "W/\"6b313c20-21a5\"",
-      "lastModified": "Sun, 27 Dec 2026 16:26:08 GMT",
+      "etag": "W/\"6b3199c6-21a5\"",
+      "lastModified": "Sun, 27 Dec 2026 23:05:42 GMT",
       "siteUrl": "https://ziglang.org/news/",
       "failingSince": null,
       "firstSeen": {},
@@ -1652,8 +1652,8 @@
       ]
     },
     "https://bernsteinbear.com/feed.xml": {
-      "etag": "W/\"6b310c5c-545de\"",
-      "lastModified": "Sun, 27 Dec 2026 13:02:20 GMT",
+      "etag": "W/\"6b310c57-545de\"",
+      "lastModified": "Sun, 27 Dec 2026 13:02:15 GMT",
       "siteUrl": "https://bernsteinbear.com",
       "failingSince": null,
       "firstSeen": {},
