@@ -124,8 +124,8 @@
       ]
     },
     "https://blog.llvm.org/index.xml": {
-      "etag": "W/\"6b16e55c-4067b2\"",
-      "lastModified": "Mon, 07 Dec 2026 16:57:00 GMT",
+      "etag": "W/\"6b16e408-4067b2\"",
+      "lastModified": "Mon, 07 Dec 2026 16:51:20 GMT",
       "siteUrl": "https://blog.llvm.org/",
       "failingSince": null,
       "firstSeen": {},
@@ -483,8 +483,8 @@
       ]
     },
     "https://blog.rust-lang.org/feed.xml": {
-      "etag": "W/\"6b2d2717-2f8df\"",
-      "lastModified": "Thu, 24 Dec 2026 14:07:19 GMT",
+      "etag": "W/\"6b2d2719-2f8df\"",
+      "lastModified": "Thu, 24 Dec 2026 14:07:21 GMT",
       "siteUrl": "https://blog.rust-lang.org/",
       "failingSince": null,
       "firstSeen": {},
@@ -641,8 +641,8 @@
       ]
     },
     "https://www.swift.org/atom.xml": {
-      "etag": "\"9fe67-6639c468da580\"",
-      "lastModified": "Sun, 27 Dec 2026 11:58:30 GMT",
+      "etag": "\"9fe67-6639cb4c325c0\"",
+      "lastModified": "Sun, 27 Dec 2026 12:29:19 GMT",
       "siteUrl": null,
       "failingSince": null,
       "firstSeen": {},
@@ -1810,8 +1810,8 @@
       ]
     },
     "https://www.ruby-lang.org/en/feeds/news.rss": {
-      "etag": "W/\"6b2fa3fe-23825\"",
-      "lastModified": "Sat, 26 Dec 2026 11:24:46 GMT",
+      "etag": "W/\"6b2fa405-23825\"",
+      "lastModified": "Sat, 26 Dec 2026 11:24:53 GMT",
       "siteUrl": "https://www.ruby-lang.org/en/feeds/news.rss",
       "failingSince": null,
       "firstSeen": {},
