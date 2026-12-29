@@ -48,7 +48,7 @@
       "etag": "\"1294d25350060a5475dfba0cb34c2de7\"",
       "lastModified": "Tue, 17 Nov 2026 09:00:55 GMT",
       "siteUrl": "https://blog.sigplan.org",
-      "failingSince": "2026-12-29T18:40:13Z",
+      "failingSince": null,
       "firstSeen": {},
       "entries": [
         {
@@ -124,8 +124,8 @@
       ]
     },
     "https://blog.llvm.org/index.xml": {
-      "etag": "W/\"6b16e408-4067b2\"",
-      "lastModified": "Mon, 07 Dec 2026 16:51:20 GMT",
+      "etag": "W/\"6b16e409-4067b2\"",
+      "lastModified": "Mon, 07 Dec 2026 16:51:21 GMT",
       "siteUrl": "https://blog.llvm.org/",
       "failingSince": null,
       "firstSeen": {},
@@ -641,8 +641,8 @@
       ]
     },
     "https://www.swift.org/atom.xml": {
-      "etag": "\"9fe67-663c9f8158480\"",
-      "lastModified": "Tue, 29 Dec 2026 18:29:22 GMT",
+      "etag": "\"9fe67-663c989d0c200\"",
+      "lastModified": "Tue, 29 Dec 2026 17:58:32 GMT",
       "siteUrl": null,
       "failingSince": null,
       "firstSeen": {},
@@ -1734,7 +1734,7 @@
       "etag": null,
       "lastModified": "Sat, 14 Feb 2026 20:03:19 GMT",
       "siteUrl": "http://journal.stuffwithstuff.com/",
-      "failingSince": "2026-12-29T18:40:13Z",
+      "failingSince": null,
       "firstSeen": {},
       "entries": [
         {
@@ -2248,8 +2248,8 @@
       ]
     },
     "https://crystal-lang.org/feed.xml": {
-      "etag": "W/\"fb1125b97b9eacb8f6fcab5ebfb3f9db\"",
-      "lastModified": "Thu, 17 Dec 2026 11:12:11 GMT",
+      "etag": "W/\"fe186f624b6b992f6bf398aa7ef9e625\"",
+      "lastModified": "Tue, 29 Dec 2026 18:59:08 GMT",
       "siteUrl": "https://crystal-lang.org/",
       "failingSince": null,
       "firstSeen": {},
