@@ -641,8 +641,8 @@
       ]
     },
     "https://www.swift.org/atom.xml": {
-      "etag": "\"9fe67-663bcf72a2600\"",
-      "lastModified": "Tue, 29 Dec 2026 02:58:32 GMT",
+      "etag": "\"9fe67-663bd66af57c0\"",
+      "lastModified": "Tue, 29 Dec 2026 03:29:43 GMT",
       "siteUrl": null,
       "failingSince": null,
       "firstSeen": {},
@@ -1810,8 +1810,8 @@
       ]
     },
     "https://www.ruby-lang.org/en/feeds/news.rss": {
-      "etag": "W/\"6b33215f-23825\"",
-      "lastModified": "Tue, 29 Dec 2026 02:56:31 GMT",
+      "etag": "W/\"6b332160-23825\"",
+      "lastModified": "Tue, 29 Dec 2026 02:56:32 GMT",
       "siteUrl": "https://www.ruby-lang.org/en/feeds/news.rss",
       "failingSince": null,
       "firstSeen": {},
@@ -1889,8 +1889,8 @@
       ]
     },
     "https://blog.python.org/rss.xml": {
-      "etag": "W/\"6b3127da-5e50\"",
-      "lastModified": "Sun, 27 Dec 2026 14:59:38 GMT",
+      "etag": "W/\"6b3127dd-5e50\"",
+      "lastModified": "Sun, 27 Dec 2026 14:59:41 GMT",
       "siteUrl": "https://blog.python.org/",
       "failingSince": null,
       "firstSeen": {},
