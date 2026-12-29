@@ -641,8 +641,8 @@
       ]
     },
     "https://www.swift.org/atom.xml": {
-      "etag": "\"9fe67-663b7f11341c0\"",
-      "lastModified": "Mon, 28 Dec 2026 20:58:55 GMT",
+      "etag": "\"9fe67-663ba7350b580\"",
+      "lastModified": "Mon, 28 Dec 2026 23:58:30 GMT",
       "siteUrl": null,
       "failingSince": null,
       "firstSeen": {},
@@ -1652,8 +1652,8 @@
       ]
     },
     "https://bernsteinbear.com/feed.xml": {
-      "etag": "W/\"6b325e16-545de\"",
-      "lastModified": "Mon, 28 Dec 2026 13:03:18 GMT",
+      "etag": "W/\"6b325e1b-545de\"",
+      "lastModified": "Mon, 28 Dec 2026 13:03:23 GMT",
       "siteUrl": "https://bernsteinbear.com",
       "failingSince": null,
       "firstSeen": {},
@@ -1810,8 +1810,8 @@
       ]
     },
     "https://www.ruby-lang.org/en/feeds/news.rss": {
-      "etag": "W/\"6b326654-23825\"",
-      "lastModified": "Mon, 28 Dec 2026 13:38:28 GMT",
+      "etag": "W/\"6b326659-23825\"",
+      "lastModified": "Mon, 28 Dec 2026 13:38:33 GMT",
       "siteUrl": "https://www.ruby-lang.org/en/feeds/news.rss",
       "failingSince": null,
       "firstSeen": {},
