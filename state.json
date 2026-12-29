@@ -797,6 +797,13 @@
       "firstSeen": {},
       "entries": [
         {
+          "key": "anil.recoil.org/notes/2026w52",
+          "title": ".plan-26-52: Keep those patches rollin' rollin' rollin'",
+          "link": "https://anil.recoil.org/notes/2026w52",
+          "published": "2026-12-27T00:00:00Z",
+          "preview": "Releasing cohttp 7.0 after a Christmas of security hardening, property testing HTTP with Hegel, tracking Santa with Tessera v2, and chilling."
+        },
+        {
           "key": "alan.petitepomme.net/cwn/2026.12.22.html",
           "title": "OCaml Weekly News, 22 Dec 2026",
           "link": "https://alan.petitepomme.net/cwn/2026.12.22.html",
@@ -1138,13 +1145,6 @@
           "link": "https://patrick.sirref.org/ocaml-roundup-october-2026/",
           "published": "2026-11-10T00:00:00Z",
           "preview": "Lots going in October, including: Attending SOOCon26 in BelfastMerging derivers in ppxlibUpdating Graft to Forester 6.0Building a playground for Michael's…"
-        },
-        {
-          "key": "dra27.uk/blog/platform/2026/11/10/thank-you-appveyor.html",
-          "title": "Thank you, AppVeyor",
-          "link": "https://www.dra27.uk/blog/platform/2026/11/10/thank-you-appveyor.html",
-          "published": "2026-11-10T00:00:00Z",
-          "preview": "Just under 11 years ago, Christophe Troestler opened ocaml/ocaml#307 and the OCaml project’s association with AppVeyor began."
         }
       ]
     },
@@ -1810,8 +1810,8 @@
       ]
     },
     "https://www.ruby-lang.org/en/feeds/news.rss": {
-      "etag": "W/\"6b332160-23825\"",
-      "lastModified": "Tue, 29 Dec 2026 02:56:32 GMT",
+      "etag": "W/\"6b33215f-23825\"",
+      "lastModified": "Tue, 29 Dec 2026 02:56:31 GMT",
       "siteUrl": "https://www.ruby-lang.org/en/feeds/news.rss",
       "failingSince": null,
       "firstSeen": {},
