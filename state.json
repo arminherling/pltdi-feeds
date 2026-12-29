@@ -641,8 +641,8 @@
       ]
     },
     "https://www.swift.org/atom.xml": {
-      "etag": "\"9fe67-663c706345a80\"",
-      "lastModified": "Tue, 29 Dec 2026 14:58:34 GMT",
+      "etag": "\"9fe67-663c7742cd1c0\"",
+      "lastModified": "Tue, 29 Dec 2026 15:29:19 GMT",
       "siteUrl": null,
       "failingSince": null,
       "firstSeen": {},
@@ -1734,7 +1734,7 @@
       "etag": null,
       "lastModified": "Sat, 14 Feb 2026 20:03:19 GMT",
       "siteUrl": "http://journal.stuffwithstuff.com/",
-      "failingSince": null,
+      "failingSince": "2026-12-29T17:12:44Z",
       "firstSeen": {},
       "entries": [
         {
@@ -1810,8 +1810,8 @@
       ]
     },
     "https://www.ruby-lang.org/en/feeds/news.rss": {
-      "etag": "W/\"6b33215f-23825\"",
-      "lastModified": "Tue, 29 Dec 2026 02:56:31 GMT",
+      "etag": "W/\"6b332166-23825\"",
+      "lastModified": "Tue, 29 Dec 2026 02:56:38 GMT",
       "siteUrl": "https://www.ruby-lang.org/en/feeds/news.rss",
       "failingSince": null,
       "firstSeen": {},
@@ -1889,8 +1889,8 @@
       ]
     },
     "https://blog.python.org/rss.xml": {
-      "etag": "W/\"6b3127dd-5e50\"",
-      "lastModified": "Sun, 27 Dec 2026 14:59:41 GMT",
+      "etag": "W/\"6b3127da-5e50\"",
+      "lastModified": "Sun, 27 Dec 2026 14:59:38 GMT",
       "siteUrl": "https://blog.python.org/",
       "failingSince": null,
       "firstSeen": {},
