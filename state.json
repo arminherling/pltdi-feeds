@@ -641,8 +641,8 @@
       ]
     },
     "https://www.swift.org/atom.xml": {
-      "etag": "\"9fe67-663d90e864ec0\"",
-      "lastModified": "Wed, 30 Dec 2026 12:29:23 GMT",
+      "etag": "\"9fe67-663d8a0da22c0\"",
+      "lastModified": "Wed, 30 Dec 2026 11:58:43 GMT",
       "siteUrl": null,
       "failingSince": null,
       "firstSeen": {},
@@ -1573,8 +1573,8 @@
       ]
     },
     "https://gleam.run/feed.xml": {
-      "etag": "W/\"6b34fecf-59070\"",
-      "lastModified": "Wed, 30 Dec 2026 12:53:35 GMT",
+      "etag": "W/\"6b34fece-59070\"",
+      "lastModified": "Wed, 30 Dec 2026 12:53:34 GMT",
       "siteUrl": "https://gleam.run",
       "failingSince": null,
       "firstSeen": {},
