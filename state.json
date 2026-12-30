@@ -124,8 +124,8 @@
       ]
     },
     "https://blog.llvm.org/index.xml": {
-      "etag": "W/\"6b16e55c-4067b2\"",
-      "lastModified": "Mon, 07 Dec 2026 16:57:00 GMT",
+      "etag": "W/\"6b16e408-4067b2\"",
+      "lastModified": "Mon, 07 Dec 2026 16:51:20 GMT",
       "siteUrl": "https://blog.llvm.org/",
       "failingSince": null,
       "firstSeen": {},
@@ -1573,12 +1573,19 @@
       ]
     },
     "https://gleam.run/feed.xml": {
-      "etag": "W/\"6b28f15d-611e1\"",
-      "lastModified": "Mon, 21 Dec 2026 09:29:01 GMT",
+      "etag": "W/\"6b34fbbd-59070\"",
+      "lastModified": "Wed, 30 Dec 2026 12:40:29 GMT",
       "siteUrl": "https://gleam.run",
       "failingSince": null,
       "firstSeen": {},
       "entries": [
+        {
+          "key": "gleam.run/news/banning-zerover-and-verifying-semver",
+          "title": "Banning ZeroVer and verifying SemVer",
+          "link": "https://gleam.run/news/banning-zerover-and-verifying-semver",
+          "published": "2026-12-30T00:00:00Z",
+          "preview": "Gleam is a type-safe and scalable language for the Erlang virtual machine and JavaScript runtimes. Happy new year everyone! Today Gleam v1.20.0 has been published. Here's what's new. Semantic versioning verification Gleam's package management system relies on semantic versioning to understand what package versions are…"
+        },
         {
           "key": "gleam.run/news/gleam-doesnt-compile-to-erlang-source-anymore",
           "title": "Gleam doesn't compile to Erlang source anymore",
@@ -1641,13 +1648,6 @@
           "link": "https://gleam.run/news/the-happy-holidays-2025-release",
           "published": "2025-12-25T00:00:00Z",
           "preview": "Merry Christmas and happy holidays everyone! Gleam is a type-safe and scalable language for the Erlang virtual machine and JavaScript runtimes. Gleam v1.14.0 is our Xmas gift for you, let's unwrap it and take a look inside. External annotations for external types Gleam doesn't exist in a vacuum, instead builds upon…"
-        },
-        {
-          "key": "gleam.run/news/formalising-external-apis",
-          "title": "Formalising external APIs",
-          "link": "https://gleam.run/news/formalising-external-apis",
-          "published": "2025-10-19T00:00:00Z",
-          "preview": "Gleam is a type-safe and scalable language for the Erlang virtual machine and JavaScript runtimes. Today Gleam v1.13.0 has been published. Let's go over all the highlights now. External API for Gleam data One of Gleam's strengths is that it is part of the BEAM and JavaScript ecosystems, enabling Gleam programs to take…"
         }
       ]
     },
