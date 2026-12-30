@@ -124,8 +124,8 @@
       ]
     },
     "https://blog.llvm.org/index.xml": {
-      "etag": "W/\"6b16e55c-4067b2\"",
-      "lastModified": "Mon, 07 Dec 2026 16:57:00 GMT",
+      "etag": "W/\"6b16e408-4067b2\"",
+      "lastModified": "Mon, 07 Dec 2026 16:51:20 GMT",
       "siteUrl": "https://blog.llvm.org/",
       "failingSince": null,
       "firstSeen": {},
@@ -641,8 +641,8 @@
       ]
     },
     "https://www.swift.org/atom.xml": {
-      "etag": "\"9fe67-663d183dedf00\"",
-      "lastModified": "Wed, 30 Dec 2026 03:29:32 GMT",
+      "etag": "\"9fe67-663d406c42b80\"",
+      "lastModified": "Wed, 30 Dec 2026 06:29:18 GMT",
       "siteUrl": null,
       "failingSince": null,
       "firstSeen": {},
@@ -796,6 +796,20 @@
       "failingSince": null,
       "firstSeen": {},
       "entries": [
+        {
+          "key": "alan.petitepomme.net/cwn/2026.12.29.html",
+          "title": "OCaml Weekly News, 29 Dec 2026",
+          "link": "https://alan.petitepomme.net/cwn/2026.12.29.html",
+          "published": "2026-12-29T12:00:00Z",
+          "preview": "OSEC-2026-27: cohttp_static_handler: Absolute-form path traversal dartea and teagent: an Elm compiler and a sandboxed Elm interpreter in OCaml ocaml-playground: a full OCaml IDE in the browser, opam included Gendarme 1.0.0 Title: One-to-one OCaml tutoring for spring courses and self-learners"
+        },
+        {
+          "key": "anil.recoil.org/notes/thicket",
+          "title": "Tracking lots of repository activity with Ruminant and Thicket",
+          "link": "https://anil.recoil.org/notes/thicket",
+          "published": "2026-12-29T00:00:00Z",
+          "preview": "Thicket.dev now covers multiple communities across GitHub and Tangled, with self-hosted LLM summaries, Atom and Markdown versions of every page, and AI disclosure tags."
+        },
         {
           "key": "anil.recoil.org/notes/2026w52",
           "title": ".plan-26-52: Keep those patches rollin' rollin' rollin'",
@@ -1131,20 +1145,6 @@
           "link": "https://tarides.com/blog/2026-11-12-fixing-a-stack-overflow-shrank-js-of-ocaml-output-by-16",
           "published": "2026-11-12T00:00:00Z",
           "preview": "Fixing a stack overflow in js_of_ocaml cut local variables by 91% and compressed output by 16%, via variable coalescing and constant sinking."
-        },
-        {
-          "key": "alan.petitepomme.net/cwn/2026.11.10.html",
-          "title": "OCaml Weekly News, 10 Nov 2026",
-          "link": "https://alan.petitepomme.net/cwn/2026.11.10.html",
-          "published": "2026-11-10T12:00:00Z",
-          "preview": "neocaml 0.11 OSEC-2026-30: OCaml runtime \"ephemeron data is freed while still referenced\" OSEC-2026-28: github.com/ocaml/ocaml.org: Unauthenticated arbitrary file read via path traversal in ~/conferences/ocaml/**~ OCaml 4.14.5 released rocq-typescript-extraction (experimental): Extract Rocq definitions to TypeScript…"
-        },
-        {
-          "key": "patrick.sirref.org/ocaml-roundup-october-2026",
-          "title": "OCaml Roundup: October 2026",
-          "link": "https://patrick.sirref.org/ocaml-roundup-october-2026/",
-          "published": "2026-11-10T00:00:00Z",
-          "preview": "Lots going in October, including: Attending SOOCon26 in BelfastMerging derivers in ppxlibUpdating Graft to Forester 6.0Building a playground for Michael's…"
         }
       ]
     },
@@ -1734,7 +1734,7 @@
       "etag": null,
       "lastModified": "Sat, 14 Feb 2026 20:03:19 GMT",
       "siteUrl": "http://journal.stuffwithstuff.com/",
-      "failingSince": null,
+      "failingSince": "2026-12-30T06:45:31Z",
       "firstSeen": {},
       "entries": [
         {
