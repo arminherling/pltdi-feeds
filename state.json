@@ -483,8 +483,8 @@
       ]
     },
     "https://blog.rust-lang.org/feed.xml": {
-      "etag": "W/\"6b3266ae-2f8df\"",
-      "lastModified": "Mon, 28 Dec 2026 13:39:58 GMT",
+      "etag": "W/\"6b3266ac-2f8df\"",
+      "lastModified": "Mon, 28 Dec 2026 13:39:56 GMT",
       "siteUrl": "https://blog.rust-lang.org/",
       "failingSince": null,
       "firstSeen": {},
@@ -641,8 +641,8 @@
       ]
     },
     "https://www.swift.org/atom.xml": {
-      "etag": "\"9fe67-663de1657b440\"",
-      "lastModified": "Wed, 30 Dec 2026 18:29:29 GMT",
+      "etag": "\"9fe67-663dda798dfc0\"",
+      "lastModified": "Wed, 30 Dec 2026 17:58:31 GMT",
       "siteUrl": null,
       "failingSince": null,
       "firstSeen": {},
@@ -1573,8 +1573,8 @@
       ]
     },
     "https://gleam.run/feed.xml": {
-      "etag": "W/\"6b34fece-59070\"",
-      "lastModified": "Wed, 30 Dec 2026 12:53:34 GMT",
+      "etag": "W/\"6b34fecf-59070\"",
+      "lastModified": "Wed, 30 Dec 2026 12:53:35 GMT",
       "siteUrl": "https://gleam.run",
       "failingSince": null,
       "firstSeen": {},
@@ -1652,8 +1652,8 @@
       ]
     },
     "https://bernsteinbear.com/feed.xml": {
-      "etag": "W/\"6b3556b5-64879\"",
-      "lastModified": "Wed, 30 Dec 2026 19:08:37 GMT",
+      "etag": "W/\"6b3564fd-64879\"",
+      "lastModified": "Wed, 30 Dec 2026 20:09:33 GMT",
       "siteUrl": "https://bernsteinbear.com",
       "failingSince": null,
       "firstSeen": {},
@@ -1734,7 +1734,7 @@
       "etag": null,
       "lastModified": "Sat, 14 Feb 2026 20:03:19 GMT",
       "siteUrl": "http://journal.stuffwithstuff.com/",
-      "failingSince": "2026-12-30T19:39:02Z",
+      "failingSince": null,
       "firstSeen": {},
       "entries": [
         {
@@ -1810,8 +1810,8 @@
       ]
     },
     "https://www.ruby-lang.org/en/feeds/news.rss": {
-      "etag": "W/\"6b349ed6-23825\"",
-      "lastModified": "Wed, 30 Dec 2026 06:04:06 GMT",
+      "etag": "W/\"6b349ed1-23825\"",
+      "lastModified": "Wed, 30 Dec 2026 06:04:01 GMT",
       "siteUrl": "https://www.ruby-lang.org/en/feeds/news.rss",
       "failingSince": null,
       "firstSeen": {},
@@ -1889,8 +1889,8 @@
       ]
     },
     "https://blog.python.org/rss.xml": {
-      "etag": "W/\"6b3127da-5e50\"",
-      "lastModified": "Sun, 27 Dec 2026 14:59:38 GMT",
+      "etag": "W/\"6b3127dd-5e50\"",
+      "lastModified": "Sun, 27 Dec 2026 14:59:41 GMT",
       "siteUrl": "https://blog.python.org/",
       "failingSince": null,
       "firstSeen": {},
