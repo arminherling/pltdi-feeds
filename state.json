@@ -641,8 +641,8 @@
       ]
     },
     "https://www.swift.org/atom.xml": {
-      "etag": "\"9fe67-663dda798dfc0\"",
-      "lastModified": "Wed, 30 Dec 2026 17:58:31 GMT",
+      "etag": "\"9fe67-663de1657b440\"",
+      "lastModified": "Wed, 30 Dec 2026 18:29:29 GMT",
       "siteUrl": null,
       "failingSince": null,
       "firstSeen": {},
@@ -1734,7 +1734,7 @@
       "etag": null,
       "lastModified": "Sat, 14 Feb 2026 20:03:19 GMT",
       "siteUrl": "http://journal.stuffwithstuff.com/",
-      "failingSince": null,
+      "failingSince": "2026-12-30T20:39:14Z",
       "firstSeen": {},
       "entries": [
         {
@@ -1810,8 +1810,8 @@
       ]
     },
     "https://www.ruby-lang.org/en/feeds/news.rss": {
-      "etag": "W/\"6b349ed1-23825\"",
-      "lastModified": "Wed, 30 Dec 2026 06:04:01 GMT",
+      "etag": "W/\"6b349ed6-23825\"",
+      "lastModified": "Wed, 30 Dec 2026 06:04:06 GMT",
       "siteUrl": "https://www.ruby-lang.org/en/feeds/news.rss",
       "failingSince": null,
       "firstSeen": {},
