@@ -641,8 +641,8 @@
       ]
     },
     "https://www.swift.org/atom.xml": {
-      "etag": "\"9fe67-663db92413ac0\"",
-      "lastModified": "Wed, 30 Dec 2026 15:29:23 GMT",
+      "etag": "\"9fe67-663db23ceb180\"",
+      "lastModified": "Wed, 30 Dec 2026 14:58:30 GMT",
       "siteUrl": null,
       "failingSince": null,
       "firstSeen": {},
@@ -1573,8 +1573,8 @@
       ]
     },
     "https://gleam.run/feed.xml": {
-      "etag": "W/\"6b34fecf-59070\"",
-      "lastModified": "Wed, 30 Dec 2026 12:53:35 GMT",
+      "etag": "W/\"6b34fece-59070\"",
+      "lastModified": "Wed, 30 Dec 2026 12:53:34 GMT",
       "siteUrl": "https://gleam.run",
       "failingSince": null,
       "firstSeen": {},
@@ -1652,8 +1652,8 @@
       ]
     },
     "https://bernsteinbear.com/feed.xml": {
-      "etag": "W/\"6b3500db-545de\"",
-      "lastModified": "Wed, 30 Dec 2026 13:02:19 GMT",
+      "etag": "W/\"6b3500d6-545de\"",
+      "lastModified": "Wed, 30 Dec 2026 13:02:14 GMT",
       "siteUrl": "https://bernsteinbear.com",
       "failingSince": null,
       "firstSeen": {},
