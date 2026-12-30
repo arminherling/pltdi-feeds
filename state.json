@@ -641,8 +641,8 @@
       ]
     },
     "https://www.swift.org/atom.xml": {
-      "etag": "\"9fe67-663dda798dfc0\"",
-      "lastModified": "Wed, 30 Dec 2026 17:58:31 GMT",
+      "etag": "\"9fe67-663de1657b440\"",
+      "lastModified": "Wed, 30 Dec 2026 18:29:29 GMT",
       "siteUrl": null,
       "failingSince": null,
       "firstSeen": {},
@@ -1652,12 +1652,19 @@
       ]
     },
     "https://bernsteinbear.com/feed.xml": {
-      "etag": "W/\"6b3500d6-545de\"",
-      "lastModified": "Wed, 30 Dec 2026 13:02:14 GMT",
+      "etag": "W/\"6b3556b5-64879\"",
+      "lastModified": "Wed, 30 Dec 2026 19:08:37 GMT",
       "siteUrl": "https://bernsteinbear.com",
       "failingSince": null,
       "firstSeen": {},
       "entries": [
+        {
+          "key": "bernsteinbear.com/blog/tiny-proof?utm_source=rss",
+          "title": "Building a tiny proof checker",
+          "link": "https://bernsteinbear.com/blog/tiny-proof/?utm_source=rss",
+          "published": "2026-12-30T00:00:00Z",
+          "preview": "Everyone is constantly talking about Lean these days. Something about needing to generate large volumes of software and keep it correct. Lean is a programming language that doubles as a proof checker. For example, here is a proof that implication is transitive (if A implies B and B implies C, then A implies C)…"
+        },
         {
           "key": "bernsteinbear.com/blog/looking-at-ir-is-good-actually?utm_source=rss",
           "title": "Looking at IR is good, actually",
@@ -1720,13 +1727,6 @@
           "link": "https://bernsteinbear.com/blog/more-partial-ssi/?utm_source=rss",
           "published": "2026-08-13T00:00:00Z",
           "preview": "See the previous post for context and explanation of SSI. After reading Chris Fallin’s aegraph post, new ZJIT contributor dak2 landed a block-local version of the canonicalize function in #16828. The pseudocode of the block-local canonicalize function looks like this: for block in function.reverse_post_order()…"
-        },
-        {
-          "key": "bernsteinbear.com/blog/zkp?utm_source=rss",
-          "title": "A quick look at zero-knowledge proofs",
-          "link": "https://bernsteinbear.com/blog/zkp/?utm_source=rss",
-          "published": "2026-08-07T00:00:00Z",
-          "preview": "NB: This isn’t about crypto. I don’t care about crypto. Chris messaged me the other week asking if I wanted to implement zero-knowledge proofs. I initially was not interested, but then he said: What if I told you there’s a version of them that has nothing to do with cryptocurrencies? What if I told you it involves…"
         }
       ]
     },
