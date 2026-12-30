@@ -1734,7 +1734,7 @@
       "etag": null,
       "lastModified": "Sat, 14 Feb 2026 20:03:19 GMT",
       "siteUrl": "http://journal.stuffwithstuff.com/",
-      "failingSince": "2026-12-30T06:45:31Z",
+      "failingSince": null,
       "firstSeen": {},
       "entries": [
         {
@@ -1810,8 +1810,8 @@
       ]
     },
     "https://www.ruby-lang.org/en/feeds/news.rss": {
-      "etag": "W/\"6b349ed6-23825\"",
-      "lastModified": "Wed, 30 Dec 2026 06:04:06 GMT",
+      "etag": "W/\"6b349ed1-23825\"",
+      "lastModified": "Wed, 30 Dec 2026 06:04:01 GMT",
       "siteUrl": "https://www.ruby-lang.org/en/feeds/news.rss",
       "failingSince": null,
       "firstSeen": {},
