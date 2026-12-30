@@ -48,7 +48,7 @@
       "etag": "\"1294d25350060a5475dfba0cb34c2de7\"",
       "lastModified": "Tue, 17 Nov 2026 09:00:55 GMT",
       "siteUrl": "https://blog.sigplan.org",
-      "failingSince": "2026-12-30T04:15:46Z",
+      "failingSince": null,
       "firstSeen": {},
       "entries": [
         {
@@ -483,8 +483,8 @@
       ]
     },
     "https://blog.rust-lang.org/feed.xml": {
-      "etag": "W/\"6b3266ac-2f8df\"",
-      "lastModified": "Mon, 28 Dec 2026 13:39:56 GMT",
+      "etag": "W/\"6b3266ae-2f8df\"",
+      "lastModified": "Mon, 28 Dec 2026 13:39:58 GMT",
       "siteUrl": "https://blog.rust-lang.org/",
       "failingSince": null,
       "firstSeen": {},
@@ -1652,8 +1652,8 @@
       ]
     },
     "https://bernsteinbear.com/feed.xml": {
-      "etag": "W/\"6b33af6c-545de\"",
-      "lastModified": "Tue, 29 Dec 2026 13:02:36 GMT",
+      "etag": "W/\"6b33af67-545de\"",
+      "lastModified": "Tue, 29 Dec 2026 13:02:31 GMT",
       "siteUrl": "https://bernsteinbear.com",
       "failingSince": null,
       "firstSeen": {},
@@ -1734,7 +1734,7 @@
       "etag": null,
       "lastModified": "Sat, 14 Feb 2026 20:03:19 GMT",
       "siteUrl": "http://journal.stuffwithstuff.com/",
-      "failingSince": "2026-12-30T04:38:52Z",
+      "failingSince": null,
       "firstSeen": {},
       "entries": [
         {
@@ -1810,8 +1810,8 @@
       ]
     },
     "https://www.ruby-lang.org/en/feeds/news.rss": {
-      "etag": "W/\"6b3454bc-23825\"",
-      "lastModified": "Wed, 30 Dec 2026 00:47:56 GMT",
+      "etag": "W/\"6b3454bd-23825\"",
+      "lastModified": "Wed, 30 Dec 2026 00:47:57 GMT",
       "siteUrl": "https://www.ruby-lang.org/en/feeds/news.rss",
       "failingSince": null,
       "firstSeen": {},
@@ -1889,8 +1889,8 @@
       ]
     },
     "https://blog.python.org/rss.xml": {
-      "etag": "W/\"6b3127dd-5e50\"",
-      "lastModified": "Sun, 27 Dec 2026 14:59:41 GMT",
+      "etag": "W/\"6b3127da-5e50\"",
+      "lastModified": "Sun, 27 Dec 2026 14:59:38 GMT",
       "siteUrl": "https://blog.python.org/",
       "failingSince": null,
       "firstSeen": {},
