@@ -124,8 +124,8 @@
       ]
     },
     "https://blog.llvm.org/index.xml": {
-      "etag": "W/\"6b16e408-4067b2\"",
-      "lastModified": "Mon, 07 Dec 2026 16:51:20 GMT",
+      "etag": "W/\"6b16e55c-4067b2\"",
+      "lastModified": "Mon, 07 Dec 2026 16:57:00 GMT",
       "siteUrl": "https://blog.llvm.org/",
       "failingSince": null,
       "firstSeen": {},
@@ -1652,8 +1652,8 @@
       ]
     },
     "https://bernsteinbear.com/feed.xml": {
-      "etag": "W/\"6b365265-64879\"",
-      "lastModified": "Thu, 31 Dec 2026 13:02:29 GMT",
+      "etag": "W/\"6b36525f-64879\"",
+      "lastModified": "Thu, 31 Dec 2026 13:02:23 GMT",
       "siteUrl": "https://bernsteinbear.com",
       "failingSince": null,
       "firstSeen": {},
@@ -1732,11 +1732,18 @@
     },
     "https://journal.stuffwithstuff.com/rss.xml": {
       "etag": null,
-      "lastModified": "Sat, 14 Feb 2026 20:03:19 GMT",
+      "lastModified": "Thu, 31 Dec 2026 20:37:37 GMT",
       "siteUrl": "http://journal.stuffwithstuff.com/",
       "failingSince": null,
       "firstSeen": {},
       "entries": [
+        {
+          "key": "journal.stuffwithstuff.com/2026/12/31/no-one-knows-whats-coming",
+          "title": "No One Knows What’s Coming",
+          "link": "http://journal.stuffwithstuff.com/2026/12/31/no-one-knows-whats-coming/",
+          "published": "2026-12-31T08:00:00Z",
+          "preview": "I envy the tech people in my life who are leaping into an AI-driven world confident that it will make their life, career, and the world at large better in a million different ways. I do believe that good things may come out of AI. But right now it’s swinging a wrecking ball through my personal psychology and sense of…"
+        },
         {
           "key": "journal.stuffwithstuff.com/2026/01/24/the-value-of-things",
           "title": "The Value of Things",
@@ -1799,13 +1806,6 @@
           "link": "http://journal.stuffwithstuff.com/2021/07/29/640-pages-in-15-months/",
           "published": "2021-07-29T07:00:00Z",
           "preview": "My book Crafting Interpreters on programming languages is done. OK, OK. I know I said it was done like fifteen months ago. But now it’s really done. And by that I mean, the print, e-book and PDF versions are done. You can buy it. You can hold it in your hands. And I do mean “hands” plural. Because this little…"
-        },
-        {
-          "key": "journal.stuffwithstuff.com/2020/04/05/crafting-crafting-interpreters",
-          "title": "Crafting “Crafting Interpreters”",
-          "link": "http://journal.stuffwithstuff.com/2020/04/05/crafting-crafting-interpreters/",
-          "published": "2020-04-05T07:00:00Z",
-          "preview": "It took three years and 200,000 words more than I expected, but my second book, Crafting Interpreters, is complete. I finished the third draft of the last chapter today, marking the last of around 1,400 days of continuous writing. This book was much harder than my first book, along every axis. It’s larger, more…"
         }
       ]
     },
