@@ -48,7 +48,7 @@
       "etag": "\"1294d25350060a5475dfba0cb34c2de7\"",
       "lastModified": "Tue, 17 Nov 2026 09:00:55 GMT",
       "siteUrl": "https://blog.sigplan.org",
-      "failingSince": "2026-12-31T07:14:24Z",
+      "failingSince": null,
       "firstSeen": {},
       "entries": [
         {
@@ -483,8 +483,8 @@
       ]
     },
     "https://blog.rust-lang.org/feed.xml": {
-      "etag": "W/\"6b3266ae-2f8df\"",
-      "lastModified": "Mon, 28 Dec 2026 13:39:58 GMT",
+      "etag": "W/\"6b3266ac-2f8df\"",
+      "lastModified": "Mon, 28 Dec 2026 13:39:56 GMT",
       "siteUrl": "https://blog.rust-lang.org/",
       "failingSince": null,
       "firstSeen": {},
@@ -641,8 +641,8 @@
       ]
     },
     "https://www.swift.org/atom.xml": {
-      "etag": "\"9fe67-663e8248c4940\"",
-      "lastModified": "Thu, 31 Dec 2026 06:29:17 GMT",
+      "etag": "\"9fe67-663e7b7973840\"",
+      "lastModified": "Thu, 31 Dec 2026 05:58:49 GMT",
       "siteUrl": null,
       "failingSince": null,
       "firstSeen": {},
@@ -1573,8 +1573,8 @@
       ]
     },
     "https://gleam.run/feed.xml": {
-      "etag": "W/\"6b34fecf-59070\"",
-      "lastModified": "Wed, 30 Dec 2026 12:53:35 GMT",
+      "etag": "W/\"6b34fece-59070\"",
+      "lastModified": "Wed, 30 Dec 2026 12:53:34 GMT",
       "siteUrl": "https://gleam.run",
       "failingSince": null,
       "firstSeen": {},
@@ -1652,8 +1652,8 @@
       ]
     },
     "https://bernsteinbear.com/feed.xml": {
-      "etag": "W/\"6b3564fd-64879\"",
-      "lastModified": "Wed, 30 Dec 2026 20:09:33 GMT",
+      "etag": "W/\"6b356500-64879\"",
+      "lastModified": "Wed, 30 Dec 2026 20:09:36 GMT",
       "siteUrl": "https://bernsteinbear.com",
       "failingSince": null,
       "firstSeen": {},
@@ -1734,7 +1734,7 @@
       "etag": null,
       "lastModified": "Sat, 14 Feb 2026 20:03:19 GMT",
       "siteUrl": "http://journal.stuffwithstuff.com/",
-      "failingSince": "2026-12-31T07:14:24Z",
+      "failingSince": null,
       "firstSeen": {},
       "entries": [
         {
@@ -1889,8 +1889,8 @@
       ]
     },
     "https://blog.python.org/rss.xml": {
-      "etag": "W/\"6b3127da-5e50\"",
-      "lastModified": "Sun, 27 Dec 2026 14:59:38 GMT",
+      "etag": "W/\"6b3127dd-5e50\"",
+      "lastModified": "Sun, 27 Dec 2026 14:59:41 GMT",
       "siteUrl": "https://blog.python.org/",
       "failingSince": null,
       "firstSeen": {},
