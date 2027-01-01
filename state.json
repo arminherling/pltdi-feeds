@@ -483,8 +483,8 @@
       ]
     },
     "https://blog.rust-lang.org/feed.xml": {
-      "etag": "W/\"6b3266ae-2f8df\"",
-      "lastModified": "Mon, 28 Dec 2026 13:39:58 GMT",
+      "etag": "W/\"6b3266ac-2f8df\"",
+      "lastModified": "Mon, 28 Dec 2026 13:39:56 GMT",
       "siteUrl": "https://blog.rust-lang.org/",
       "failingSince": null,
       "firstSeen": {},
@@ -1652,8 +1652,8 @@
       ]
     },
     "https://bernsteinbear.com/feed.xml": {
-      "etag": "W/\"6b365265-64879\"",
-      "lastModified": "Thu, 31 Dec 2026 13:02:29 GMT",
+      "etag": "W/\"6b36525f-64879\"",
+      "lastModified": "Thu, 31 Dec 2026 13:02:23 GMT",
       "siteUrl": "https://bernsteinbear.com",
       "failingSince": null,
       "firstSeen": {},
@@ -1810,8 +1810,8 @@
       ]
     },
     "https://www.ruby-lang.org/en/feeds/news.rss": {
-      "etag": "W/\"6b349ed1-23825\"",
-      "lastModified": "Wed, 30 Dec 2026 06:04:01 GMT",
+      "etag": "W/\"6b349ed6-23825\"",
+      "lastModified": "Wed, 30 Dec 2026 06:04:06 GMT",
       "siteUrl": "https://www.ruby-lang.org/en/feeds/news.rss",
       "failingSince": null,
       "firstSeen": {},
