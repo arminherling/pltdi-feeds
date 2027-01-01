@@ -124,8 +124,8 @@
       ]
     },
     "https://blog.llvm.org/index.xml": {
-      "etag": "W/\"6b16e409-4067b2\"",
-      "lastModified": "Mon, 07 Dec 2026 16:51:21 GMT",
+      "etag": "W/\"6b16e408-4067b2\"",
+      "lastModified": "Mon, 07 Dec 2026 16:51:20 GMT",
       "siteUrl": "https://blog.llvm.org/",
       "failingSince": null,
       "firstSeen": {},
@@ -483,8 +483,8 @@
       ]
     },
     "https://blog.rust-lang.org/feed.xml": {
-      "etag": "W/\"6b3266ac-2f8df\"",
-      "lastModified": "Mon, 28 Dec 2026 13:39:56 GMT",
+      "etag": "W/\"6b3266ae-2f8df\"",
+      "lastModified": "Mon, 28 Dec 2026 13:39:58 GMT",
       "siteUrl": "https://blog.rust-lang.org/",
       "failingSince": null,
       "firstSeen": {},
@@ -1652,8 +1652,8 @@
       ]
     },
     "https://bernsteinbear.com/feed.xml": {
-      "etag": "W/\"6b37a3d7-64879\"",
-      "lastModified": "Fri, 01 Jan 2027 13:02:15 GMT",
+      "etag": "W/\"6b37a3d4-64879\"",
+      "lastModified": "Fri, 01 Jan 2027 13:02:12 GMT",
       "siteUrl": "https://bernsteinbear.com",
       "failingSince": null,
       "firstSeen": {},
@@ -1734,7 +1734,7 @@
       "etag": null,
       "lastModified": "Fri, 01 Jan 2027 00:05:48 GMT",
       "siteUrl": "http://journal.stuffwithstuff.com/",
-      "failingSince": null,
+      "failingSince": "2027-01-01T17:39:00Z",
       "firstSeen": {},
       "entries": [
         {
