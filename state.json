@@ -48,7 +48,7 @@
       "etag": "\"1294d25350060a5475dfba0cb34c2de7\"",
       "lastModified": "Tue, 17 Nov 2026 09:00:55 GMT",
       "siteUrl": "https://blog.sigplan.org",
-      "failingSince": null,
+      "failingSince": "2027-01-01T01:14:41Z",
       "firstSeen": {},
       "entries": [
         {
@@ -641,8 +641,8 @@
       ]
     },
     "https://www.swift.org/atom.xml": {
-      "etag": "\"9fe67-663f6cd6029c0\"",
-      "lastModified": "Thu, 31 Dec 2026 23:58:39 GMT",
+      "etag": "\"9fe67-663f73c7a8bc0\"",
+      "lastModified": "Fri, 01 Jan 2027 00:29:43 GMT",
       "siteUrl": null,
       "failingSince": null,
       "firstSeen": {},
@@ -1573,8 +1573,8 @@
       ]
     },
     "https://gleam.run/feed.xml": {
-      "etag": "W/\"6b34fece-59070\"",
-      "lastModified": "Wed, 30 Dec 2026 12:53:34 GMT",
+      "etag": "W/\"6b34fecf-59070\"",
+      "lastModified": "Wed, 30 Dec 2026 12:53:35 GMT",
       "siteUrl": "https://gleam.run",
       "failingSince": null,
       "firstSeen": {},
@@ -1652,8 +1652,8 @@
       ]
     },
     "https://bernsteinbear.com/feed.xml": {
-      "etag": "W/\"6b365264-64879\"",
-      "lastModified": "Thu, 31 Dec 2026 13:02:28 GMT",
+      "etag": "W/\"6b36525f-64879\"",
+      "lastModified": "Thu, 31 Dec 2026 13:02:23 GMT",
       "siteUrl": "https://bernsteinbear.com",
       "failingSince": null,
       "firstSeen": {},
@@ -1734,7 +1734,7 @@
       "etag": null,
       "lastModified": "Fri, 01 Jan 2027 00:05:48 GMT",
       "siteUrl": "http://journal.stuffwithstuff.com/",
-      "failingSince": null,
+      "failingSince": "2027-01-01T01:14:41Z",
       "firstSeen": {},
       "entries": [
         {
@@ -1810,8 +1810,8 @@
       ]
     },
     "https://www.ruby-lang.org/en/feeds/news.rss": {
-      "etag": "W/\"6b349ed1-23825\"",
-      "lastModified": "Wed, 30 Dec 2026 06:04:01 GMT",
+      "etag": "W/\"6b349ed6-23825\"",
+      "lastModified": "Wed, 30 Dec 2026 06:04:06 GMT",
       "siteUrl": "https://www.ruby-lang.org/en/feeds/news.rss",
       "failingSince": null,
       "firstSeen": {},
