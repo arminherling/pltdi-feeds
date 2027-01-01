@@ -48,7 +48,7 @@
       "etag": "\"1294d25350060a5475dfba0cb34c2de7\"",
       "lastModified": "Tue, 17 Nov 2026 09:00:55 GMT",
       "siteUrl": "https://blog.sigplan.org",
-      "failingSince": "2027-01-01T01:14:41Z",
+      "failingSince": null,
       "firstSeen": {},
       "entries": [
         {
@@ -641,8 +641,8 @@
       ]
     },
     "https://www.swift.org/atom.xml": {
-      "etag": "\"9fe67-663f73c7a8bc0\"",
-      "lastModified": "Fri, 01 Jan 2027 00:29:43 GMT",
+      "etag": "\"9fe67-663f950a103c0\"",
+      "lastModified": "Fri, 01 Jan 2027 02:58:31 GMT",
       "siteUrl": null,
       "failingSince": null,
       "firstSeen": {},
@@ -1734,7 +1734,7 @@
       "etag": null,
       "lastModified": "Fri, 01 Jan 2027 00:05:48 GMT",
       "siteUrl": "http://journal.stuffwithstuff.com/",
-      "failingSince": "2027-01-01T02:17:59Z",
+      "failingSince": null,
       "firstSeen": {},
       "entries": [
         {
