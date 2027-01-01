@@ -124,8 +124,8 @@
       ]
     },
     "https://blog.llvm.org/index.xml": {
-      "etag": "W/\"6b16e408-4067b2\"",
-      "lastModified": "Mon, 07 Dec 2026 16:51:20 GMT",
+      "etag": "W/\"6b16e55c-4067b2\"",
+      "lastModified": "Mon, 07 Dec 2026 16:57:00 GMT",
       "siteUrl": "https://blog.llvm.org/",
       "failingSince": null,
       "firstSeen": {},
@@ -641,8 +641,8 @@
       ]
     },
     "https://www.swift.org/atom.xml": {
-      "etag": "\"9fe67-663fbd43d6b40\"",
-      "lastModified": "Fri, 01 Jan 2027 05:58:29 GMT",
+      "etag": "\"9fe67-663fc42aff480\"",
+      "lastModified": "Fri, 01 Jan 2027 06:29:22 GMT",
       "siteUrl": null,
       "failingSince": null,
       "firstSeen": {},
@@ -1035,18 +1035,18 @@
           "preview": "The good news this week is that day10 now downloads each source archive just once on each host. Otherwise, the week was mostly about getting OCaml 4.14.5 out to the workers and comparing what’s in the OBuilder and day10 base images, until a crawler made ocaml.org very slow on Sunday afternoon."
         },
         {
-          "key": "anil.recoil.org/notes/2026w48",
-          "title": ".plan-26-48: Smells like token spirit",
-          "link": "https://anil.recoil.org/notes/2026w48",
-          "published": "2026-11-29T00:00:00Z",
-          "preview": "Cambridge gets a local LLM service, a paper on displaced production accepted, reporting to MacArthur, presenting Tessera at Wolfson, and hardening more OCaml code."
-        },
-        {
           "key": "ocsigen.org/blog/posts/eliom-13-ocsigen-start-9-ocsigen-toolkit-5.html",
           "title": "Eliom 13, Ocsigen Start 9 and Ocsigen Toolkit 5",
           "link": "https://ocsigen.org/blog/posts/eliom-13-ocsigen-start-9-ocsigen-toolkit-5.html",
           "published": "2026-11-29T00:00:00Z",
           "preview": "Eliom 13, Ocsigen Start 9 and Ocsigen Toolkit 5 are out. They are released together, as one modernized stack: hierarchical module names everywhere, a shared build system, new project templates, persistent data stored as JSON instead of Mars…"
+        },
+        {
+          "key": "anil.recoil.org/notes/2026w48",
+          "title": ".plan-26-48: Smells like token spirit",
+          "link": "https://anil.recoil.org/notes/2026w48",
+          "published": "2026-11-29T00:00:00Z",
+          "preview": "Cambridge gets a local LLM service, a paper on displaced production accepted, reporting to MacArthur, presenting Tessera at Wolfson, and hardening more OCaml code."
         },
         {
           "key": "tarides.com/blog/2026-11-26-wax",
@@ -1112,18 +1112,18 @@
           "preview": "day10 now builds on every platform obuilder does: Linux, Windows, macOS and FreeBSD; CephFS spent the week being slow; monteverde’s replacement drive has the same fault as the one it replaced; and Greenland is nearly done."
         },
         {
-          "key": "anil.recoil.org/notes/2026w46",
-          "title": ".plan-26-46: I bless the rains down in Madagascar",
-          "link": "https://anil.recoil.org/notes/2026w46",
-          "published": "2026-11-15T00:00:00Z",
-          "preview": "Tessera reaches Madagascar, gave an IUCN mitigation webinar, the Haven forest protocol soft-launches, started working a UK hydrology model, and making OxCaml more deployable with self-hosted ATProto pipelines."
-        },
-        {
           "key": "lambdafoo.com/posts/2026-11-15-curry-mode.html",
           "title": "curry: a modern Emacs mode for Haskell",
           "link": "https://lambdafoo.com/posts/2026-11-15-curry-mode.html",
           "published": "2026-11-15T00:00:00Z",
           "preview": "Back in April I wrote about a month of Elisp and finished by mentioning that, having experienced neocaml (a modern Emacs mode for OCaml), I'd started writing a tree-sitter powered Emacs package for Haskell. That package is curry-mode, and I'm releasing version 0.1.0. curry-mode is a major mode for Haskell built on…"
+        },
+        {
+          "key": "anil.recoil.org/notes/2026w46",
+          "title": ".plan-26-46: I bless the rains down in Madagascar",
+          "link": "https://anil.recoil.org/notes/2026w46",
+          "published": "2026-11-15T00:00:00Z",
+          "preview": "Tessera reaches Madagascar, gave an IUCN mitigation webinar, the Haven forest protocol soft-launches, started working a UK hydrology model, and making OxCaml more deployable with self-hosted ATProto pipelines."
         },
         {
           "key": "signals-threads.simplecast.com/episodes/trading-at-the-speed-of-chat-with-chloe-casale-EM2186Gc",
