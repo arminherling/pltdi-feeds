@@ -641,8 +641,8 @@
       ]
     },
     "https://www.swift.org/atom.xml": {
-      "etag": "\"9fe67-6640d6ed3f140\"",
-      "lastModified": "Sat, 02 Jan 2027 02:58:37 GMT",
+      "etag": "\"9fe67-6640ddccc6880\"",
+      "lastModified": "Sat, 02 Jan 2027 03:29:22 GMT",
       "siteUrl": null,
       "failingSince": null,
       "firstSeen": {},
@@ -1652,8 +1652,8 @@
       ]
     },
     "https://bernsteinbear.com/feed.xml": {
-      "etag": "W/\"6b3831c7-64879\"",
-      "lastModified": "Fri, 01 Jan 2027 23:07:51 GMT",
+      "etag": "W/\"6b3831c3-64879\"",
+      "lastModified": "Fri, 01 Jan 2027 23:07:47 GMT",
       "siteUrl": "https://bernsteinbear.com",
       "failingSince": null,
       "firstSeen": {},
@@ -1889,8 +1889,8 @@
       ]
     },
     "https://blog.python.org/rss.xml": {
-      "etag": "W/\"6b3127da-5e50\"",
-      "lastModified": "Sun, 27 Dec 2026 14:59:38 GMT",
+      "etag": "W/\"6b3127dd-5e50\"",
+      "lastModified": "Sun, 27 Dec 2026 14:59:41 GMT",
       "siteUrl": "https://blog.python.org/",
       "failingSince": null,
       "firstSeen": {},
