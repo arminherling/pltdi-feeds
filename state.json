@@ -48,7 +48,7 @@
       "etag": "\"1294d25350060a5475dfba0cb34c2de7\"",
       "lastModified": "Tue, 17 Nov 2026 09:00:55 GMT",
       "siteUrl": "https://blog.sigplan.org",
-      "failingSince": null,
+      "failingSince": "2027-01-02T05:12:37Z",
       "firstSeen": {},
       "entries": [
         {
@@ -483,8 +483,8 @@
       ]
     },
     "https://blog.rust-lang.org/feed.xml": {
-      "etag": "W/\"6b385af9-2f8df\"",
-      "lastModified": "Sat, 02 Jan 2027 02:03:37 GMT",
+      "etag": "W/\"6b385af8-2f8df\"",
+      "lastModified": "Sat, 02 Jan 2027 02:03:36 GMT",
       "siteUrl": "https://blog.rust-lang.org/",
       "failingSince": null,
       "firstSeen": {},
@@ -1734,7 +1734,7 @@
       "etag": null,
       "lastModified": "Fri, 01 Jan 2027 00:05:48 GMT",
       "siteUrl": "http://journal.stuffwithstuff.com/",
-      "failingSince": null,
+      "failingSince": "2027-01-02T05:12:37Z",
       "firstSeen": {},
       "entries": [
         {
@@ -1810,8 +1810,8 @@
       ]
     },
     "https://www.ruby-lang.org/en/feeds/news.rss": {
-      "etag": "W/\"6b349ed1-23825\"",
-      "lastModified": "Wed, 30 Dec 2026 06:04:01 GMT",
+      "etag": "W/\"6b349ed6-23825\"",
+      "lastModified": "Wed, 30 Dec 2026 06:04:06 GMT",
       "siteUrl": "https://www.ruby-lang.org/en/feeds/news.rss",
       "failingSince": null,
       "firstSeen": {},
